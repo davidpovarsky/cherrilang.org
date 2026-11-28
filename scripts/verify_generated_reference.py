@@ -22,7 +22,7 @@ import time
 sys.dont_write_bytecode = True
 import smoke_test_snippets as smoke
 
-COMPILER_SHA = "9eed0d556c6b11c78100c99daf8e0a73bb864a26"
+COMPILER_SHA = "1c3a29f89a3c7eaa514bfba60d1391d526ca176a"
 DOCS_ORIGIN = "https://github.com/davidpovarsky/cherrilang.org"
 PACKAGE = "github.com/electrikmilk/cherri/tools/language-docs"
 PARENTS = (
