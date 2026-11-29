@@ -420,11 +420,17 @@ return answer
 A native stop or error may prevent timer completion. This construct does not
 provide try/finally or cancellation cleanup.
 
-### Scalar cache and TTL
+### Typed cache values and TTL
 
-The implemented cache archive supports present Text, Number and Bool. The
-literal TTL is a finite nonnegative number of seconds. A hit skips the body;
-a miss runs it once. TTL zero bypasses storage and clocks.
+The cache archive supports present Text, Number, Bool and Date in both
+dialects. V2 also supports source-proven Map and List shapes with recursive
+Text, Number and Bool leaves, subject to the restrictions below, and definite
+JSON null. V2 additionally accepts present homogeneous values whose type is
+a pure chain of Lists ending in Text, Number or Bool, such as
+`List<List<Number>>`. The complete element type must be known.
+
+The literal TTL is a finite nonnegative number of seconds. A hit skips the
+body; a miss runs it once. TTL zero bypasses storage and clocks.
 
 ```cherri
 shortcut "Scalar cache" { version: "27" }
@@ -435,10 +441,22 @@ return cached
 ```
 
 Positive TTL uses version-27 Stored Content actions. Their missing-key,
-persistence, clock and device behavior require native qualification. The scalar
-archive does not implement complex-object or File/Date persistence, atomic
-concurrent updates or catchable storage errors. Sensitive values require explicit
-author marking and opt-in; the compiler does not discover secrets automatically.
+persistence, clock and device behavior require native qualification. Date
+archives retain the existing exact conversion guards. V2 structural archives
+validate the complete recursive type, element counts and canonical text before
+reuse. Map keys must be nonempty, path-free text; Unicode keys are supported.
+If a runtime key or leaf is not representable, the body value is returned
+without persisting an altered value.
+
+Optional values and `none`, mixed or unknown shapes, Record, Legacy
+containers and File remain outside the cache contract. Collection leaves
+cannot be JSON null, Date or File. A cached type that contains a Map cannot
+also contain a List directly inside another List; the new nested-list scope
+is limited to pure List chains. These restrictions do not restrict the
+separate local List/Optional storage described above.
+Atomic concurrent updates and catchable native parser or storage errors are
+also outside this contract. Sensitive values require explicit author marking
+and opt-in; the compiler does not discover secrets automatically.
 
 ### Bounded pagination and a page callback
 
@@ -466,8 +484,69 @@ execution. The callback is Void; yielded, returned or implicit final values are
 rejected instead of silently discarded. Its parameter is lexical, captured
 writes retain zero-or-many behavior, and zero budgets execute no callback.
 
-Typed item selectors/returned callback items, Link/response-status recovery,
-redirect policy and generic cancellation remain separate work. General
-`retry` is not an implemented exception handler for arbitrary native actions.
-Neither these source examples nor unsigned output establish complete pagination
-or signed Apple runtime acceptance.
+### Explicit types on inline block parameters
+
+A page header may state its supplied type explicitly:
+`{ page: Map<Text, AnyContent> in ... }`. A V2 type alias that resolves to that
+same type is accepted as well:
+
+```cherri
+type Page = Map<Text, AnyContent>
+var validatedPages = 0
+paginate("https://example.invalid/items.json") { page: Page in
+    validatedPages += 1
+    getVariable(page)
+    wait(0)
+}
+return validatedPages
+```
+
+The annotation checks the actual page input; it does not convert it. The
+parameter is immutable and local to the body. An outer binding with the same
+name remains a separate binding. Legacy spells the corresponding native type
+`dictionary`: `{ page: dictionary in ... }`.
+
+These inputs are always supplied when their body executes. An optional
+parameter marker, a default value, an Optional page type, or an annotation such
+as `Text`, `AnyContent` or `Map<Text, Number>` does not match the page contract.
+The optional trailing body on `paginate` means the entire body may be omitted;
+it does not make its page input optional.
+
+| Construct | Inputs to its body | When its body runs | Normal completion |
+|-----------|--------------------|--------------------|-------------------|
+| `measure` | None | Once | The body value, or Void for effects only |
+| `cache` | None | Once on a miss; skipped on a hit | One supported cache value |
+| `paginate` | One immutable page | Once per validated page; possibly never | Void |
+
+A `measure` or `cache` header cannot invent an input parameter. These are
+inline lexical bodies tied to their compiler construct. The parameter syntax
+does not create a callable value, an escaping closure, or a guarantee of cleanup
+after a native stop or error. Named-function defaults retain their separate
+function-call contract.
+
+### Selecting a typed field from each item
+
+The optional literal `itemKey` selects a required Dictionary field from each
+validated item. `itemType` accepts `"dictionary"` (the default), `"text"`,
+`"number"` or `"bool"`. Selected values retain their original native references:
+
+```cherri
+let titles = paginate(
+    "https://example.invalid/items.json",
+    itemKey: "title",
+    itemType: "text"
+)
+return count(titles)
+```
+
+This selection is separate from the page callback, which still receives the
+whole page and returns Void. Empty or absent selected values and standalone
+nested Lists are not declared lossless result shapes. Number and Boolean modes
+stop before the first GET if the native runtime cannot distinguish the required
+Boolean and Number witnesses.
+
+Returned callback items, Link/response-status recovery, redirect policy and
+generic cancellation remain separate work. General `retry` is not an
+implemented exception handler for arbitrary native actions. Neither these
+source examples nor unsigned output establish complete pagination or signed
+Apple runtime acceptance.
