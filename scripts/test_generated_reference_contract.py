@@ -131,6 +131,20 @@ class GeneratedGoInventoryTests(unittest.TestCase):
         "return_type", "macro_identity", "missing_category", "extra_section",
     )
 
+    HISTORICAL_MUTATIONS = (
+        "optional_primary", "typed_default", "callable_identity", "wire_key",
+        "return_type", "macro_identity", "scoped_dialect", "scoped_void_result",
+        "missing_category", "extra_section",
+    )
+
+    @classmethod
+    def verify_historical(cls, raw, process):
+        # The immutable S708 fixture retains its original fourteen identities.
+        # This pure inventory check never grants current compiler acceptance.
+        expected = frozenset(verifier.PARENTS + tuple(
+            cls.PARENT + "/" + name for name in cls.HISTORICAL_MUTATIONS))
+        return verifier._verify_go_events(raw, process, expected, cls.HISTORICAL_MUTATIONS)
+
     @classmethod
     def setUpClass(cls):
         fixture = ROOT / "scripts/fixtures"
@@ -162,7 +176,7 @@ class GeneratedGoInventoryTests(unittest.TestCase):
         # compiler/source identity is enforced by verifier.main in the CI step.
         self.assertEqual(self.process["stdout"]["sha256"],
                          hashlib.sha256(self.raw).hexdigest())
-        result = verifier.verify_go_events(self.raw, self.process)
+        result = self.verify_historical(self.raw, self.process)
         original = {
             "TestGeneratedReferenceIncludesSeparateMacroContracts",
             "TestP15D01PrimaryParameterContract",
@@ -182,7 +196,7 @@ class GeneratedGoInventoryTests(unittest.TestCase):
             with self.subTest(name=name):
                 events = [event for event in self.events if event.get("Test") != self.child(name)]
                 with self.assertRaisesRegex(RuntimeError, "parent passed before required child"):
-                    verifier.verify_go_events(self.encode(events), self.process)
+                    self.verify_historical(self.encode(events), self.process)
 
     def test_foreign_scoped_child_rejected(self):
         for name in self.SCOPED:
@@ -191,7 +205,7 @@ class GeneratedGoInventoryTests(unittest.TestCase):
                           if event.get("Test") == self.child(name) else dict(event)
                           for event in self.events]
                 with self.assertRaisesRegex(RuntimeError, "unexpected Go test identity"):
-                    verifier.verify_go_events(self.encode(events), self.process)
+                    self.verify_historical(self.encode(events), self.process)
 
     def test_duplicate_scoped_run_rejected(self):
         for name in self.SCOPED:
@@ -201,7 +215,7 @@ class GeneratedGoInventoryTests(unittest.TestCase):
                              if event.get("Test") == self.child(name) and event["Action"] == "run")
                 events.insert(index + 1, dict(events[index]))
                 with self.assertRaisesRegex(RuntimeError, "duplicate/reordered Go test run"):
-                    verifier.verify_go_events(self.encode(events), self.process)
+                    self.verify_historical(self.encode(events), self.process)
 
     def test_parent_cannot_pass_before_scoped_child(self):
         for name in self.SCOPED:
@@ -214,7 +228,135 @@ class GeneratedGoInventoryTests(unittest.TestCase):
                                       if event.get("Test") == self.child(name) and event["Action"] == "pass")
                 events.insert(child_terminal, parent_event)
                 with self.assertRaisesRegex(RuntimeError, "parent passed before required child"):
-                    verifier.verify_go_events(self.encode(events), self.process)
+                    self.verify_historical(self.encode(events), self.process)
+
+
+class CurrentGeneratedGoInventoryTests(unittest.TestCase):
+    """Synthetic current streams extend, but never relabel, original S708 data."""
+    PACKAGE = "github.com/electrikmilk/cherri/tools/language-docs"
+    PARENT = "TestP15D01CheckGateProducesAndRejectsFaults"
+    PARENTS = (
+        "TestGeneratedReferenceIncludesSeparateMacroContracts",
+        "TestP15D01PrimaryParameterContract",
+        "TestP15D01AllGeneratedSignaturesAndCategories",
+        PARENT,
+    )
+    MUTATIONS = (
+        "optional_primary", "typed_default", "callable_identity", "wire_key",
+        "return_type", "macro_identity", "scoped_dialect", "scoped_void_result",
+        "block_header", "block_input_type", "block_optionality",
+        "missing_category", "extra_section",
+    )
+    ADDED = ("block_header", "block_input_type", "block_optionality")
+
+    @classmethod
+    def setUpClass(cls):
+        fixture = ROOT / "scripts/fixtures"
+        cls.raw_path = fixture / "generated-reference-s708-go-controls.jsonl"
+        cls.process_path = fixture / "generated-reference-s708-go-process.json"
+        cls.original_raw = cls.raw_path.read_bytes()
+        cls.original_process = cls.process_path.read_bytes()
+        if hashlib.sha256(cls.original_raw).hexdigest() != "96bd2bac51ece5f7d18793038e23bb1da12500894315339f5b98307e885b82ae":
+            raise RuntimeError("original S708 Go stream changed")
+        if hashlib.sha256(cls.original_process).hexdigest() != "34be61664c09971b43229c64c1ca7a70ebf01ee19a070bc87b6b014d4147fe59":
+            raise RuntimeError("original S708 process receipt changed")
+        cls.process = json.loads(cls.original_process)
+        original = [json.loads(line) for line in cls.original_raw.splitlines()]
+        terminals = [index for index, event in enumerate(original)
+                     if event.get("Test") == cls.PARENT and event["Action"] == "pass"]
+        if len(terminals) != 1:
+            raise RuntimeError("historical parent terminal is not unique")
+        index = terminals[0]
+        # These six records are synthetic validator inputs, not observed Go
+        # execution. Keep their separate bytes and the historical originals.
+        added = []
+        for name in cls.ADDED:
+            event = {"Time": original[index]["Time"], "Package": cls.PACKAGE,
+                     "Test": cls.PARENT + "/" + name}
+            added.extend((dict(event, Action="run"),
+                          dict(event, Action="pass", Elapsed=0.0)))
+        cls.events = original[:index] + added + original[index:]
+        cls.raw = cls.encode(cls.events)
+        if cls.raw == cls.original_raw:
+            raise RuntimeError("synthetic current control did not change input")
+
+    @classmethod
+    def tearDownClass(cls):
+        if (cls.raw_path.read_bytes() != cls.original_raw or
+                cls.process_path.read_bytes() != cls.original_process):
+            raise RuntimeError("current controls changed historical originals")
+
+    @staticmethod
+    def encode(events):
+        return b"".join(json.dumps(event, separators=(",", ":")).encode() + b"\n"
+                        for event in events)
+
+    def child(self, name):
+        return self.PARENT + "/" + name
+
+    def test_current_exact_seventeen_identities(self):
+        self.assertEqual(verifier.PARENTS, self.PARENTS)
+        self.assertEqual(verifier.MUTATIONS, self.MUTATIONS)
+        expected = frozenset(self.PARENTS + tuple(self.child(name) for name in self.MUTATIONS))
+        self.assertEqual(len(expected), 17)
+        self.assertEqual(verifier.EXPECTED_TESTS, expected)
+        result = verifier.verify_go_events(self.raw, self.process)
+        self.assertEqual(set(result["run_once"]), expected)
+        self.assertEqual(set(result["passed_once"]), expected)
+        self.assertEqual(result["mutations"], list(self.MUTATIONS))
+        self.assertTrue(result["package_pass"])
+        self.assertEqual(result["skipped"], 0)
+
+    def test_historical_fourteen_cannot_satisfy_current_inventory(self):
+        with self.assertRaisesRegex(RuntimeError, "parent passed before required child"):
+            verifier.verify_go_events(self.original_raw, self.process)
+
+    def test_new_block_children_are_exact_and_ordered(self):
+        for name in self.ADDED:
+            child = self.child(name)
+            for fault in ("missing", "foreign", "duplicate_run", "missing_run", "early_parent"):
+                with self.subTest(name=name, fault=fault):
+                    events = [dict(event) for event in self.events]
+                    if fault == "missing":
+                        events = [event for event in events if event.get("Test") != child]
+                        error = "parent passed before required child"
+                    elif fault == "foreign":
+                        events = [dict(event, Test=self.child("foreign_" + name))
+                                  if event.get("Test") == child else event for event in events]
+                        error = "unexpected Go test identity"
+                    elif fault == "duplicate_run":
+                        index = next(index for index, event in enumerate(events)
+                                     if event.get("Test") == child and event["Action"] == "run")
+                        events.insert(index + 1, dict(events[index]))
+                        error = "duplicate/reordered Go test run"
+                    elif fault == "missing_run":
+                        events = [event for event in events
+                                  if not (event.get("Test") == child and event["Action"] == "run")]
+                        error = "Go test pass without unique run"
+                    else:
+                        parent = next(index for index, event in enumerate(events)
+                                      if event.get("Test") == self.PARENT and event["Action"] == "pass")
+                        terminal = events.pop(parent)
+                        child_terminal = next(index for index, event in enumerate(events)
+                                              if event.get("Test") == child and event["Action"] == "pass")
+                        events.insert(child_terminal, terminal)
+                        error = "parent passed before required child"
+                    raw = self.encode(events)
+                    self.assertNotEqual(raw, self.raw, "fault did not change synthetic stream")
+                    with self.assertRaisesRegex(RuntimeError, error):
+                        verifier.verify_go_events(raw, self.process)
+
+    def test_new_block_child_failure_and_skip_rejected(self):
+        for name in self.ADDED:
+            for action in ("fail", "skip"):
+                with self.subTest(name=name, action=action):
+                    events = [dict(event, Action=action)
+                              if event.get("Test") == self.child(name) and event["Action"] == "pass"
+                              else dict(event) for event in self.events]
+                    raw = self.encode(events)
+                    self.assertNotEqual(raw, self.raw, "fault did not change synthetic stream")
+                    with self.assertRaisesRegex(RuntimeError, "failed/skipped/unknown Go event"):
+                        verifier.verify_go_events(raw, self.process)
 
 
 if __name__ == "__main__":

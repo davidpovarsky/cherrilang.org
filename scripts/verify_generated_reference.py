@@ -34,6 +34,7 @@ PARENTS = (
 MUTATIONS = (
     "optional_primary", "typed_default", "callable_identity", "wire_key",
     "return_type", "macro_identity", "scoped_dialect", "scoped_void_result",
+    "block_header", "block_input_type", "block_optionality",
     "missing_category", "extra_section",
 )
 EXPECTED_TESTS = frozenset(PARENTS + tuple(PARENTS[-1] + "/" + name for name in MUTATIONS))
@@ -290,7 +291,10 @@ def cache_state(processes, phase, cache):
     return {"receipt": receipt, "receipt_file": receipt_file, "binary": binary_file}
 
 
-def verify_go_events(raw, process):
+def _verify_go_events(raw, process, expected_tests, mutations):
+    """Validate one explicitly bound inventory; current CI uses verify_go_events."""
+    require(expected_tests == frozenset(PARENTS + tuple(PARENTS[-1] + "/" + name for name in mutations)),
+            "Go inventory binding differs")
     run, passed = Counter(), Counter()
     package_start = package_pass = 0
     start, finish = utc(process["started_utc"]), utc(process["finished_utc"])
@@ -308,14 +312,14 @@ def verify_go_events(raw, process):
                     "invalid Go elapsed value")
         if "Test" in event:
             name = event["Test"]
-            require(isinstance(name, str) and name in EXPECTED_TESTS and package_start == 1,
+            require(isinstance(name, str) and name in expected_tests and package_start == 1,
                     "unexpected Go test identity")
             if action == "run":
                 require(run[name] == 0 and passed[name] == 0, "duplicate/reordered Go test run")
                 run[name] += 1
             elif action == "pass":
                 require(run[name] == 1 and passed[name] == 0, "Go test pass without unique run")
-                require(all(passed[child] == 1 for child in EXPECTED_TESTS if child.startswith(name + "/")),
+                require(all(passed[child] == 1 for child in expected_tests if child.startswith(name + "/")),
                         "parent passed before required child")
                 passed[name] += 1
             else:
@@ -325,15 +329,20 @@ def verify_go_events(raw, process):
             package_start += 1
             require(package_start == 1 and not run, "duplicate/reordered package start")
         elif action == "pass":
-            require(package_start == 1 and set(run) == set(passed) == EXPECTED_TESTS and
-                    all(run[name] == passed[name] == 1 for name in EXPECTED_TESTS), "incomplete fixed Go inventory")
+            require(package_start == 1 and set(run) == set(passed) == expected_tests and
+                    all(run[name] == passed[name] == 1 for name in expected_tests), "incomplete fixed Go inventory")
             package_pass += 1
         else:
             require(action == "output" and package_start == 1, "invalid package event")
-    require(package_start == package_pass == 1 and len(run) == 14 and len(passed) == 14,
-            "missing complete package/14-test execution")
-    return {"package": PACKAGE, "parents": list(PARENTS), "mutations": list(MUTATIONS),
+    require(package_start == package_pass == 1 and len(run) == len(expected_tests) and len(passed) == len(expected_tests),
+            "missing complete package/fixed-test execution")
+    return {"package": PACKAGE, "parents": list(PARENTS), "mutations": list(mutations),
             "run_once": sorted(run), "passed_once": sorted(passed), "package_pass": True, "skipped": 0}
+
+
+def verify_go_events(raw, process):
+    """Require all current four parents and thirteen causal children."""
+    return _verify_go_events(raw, process, EXPECTED_TESTS, MUTATIONS)
 
 
 def verify_reference(generated, canonical, docs):
