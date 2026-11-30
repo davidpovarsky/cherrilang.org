@@ -22,7 +22,7 @@ import time
 sys.dont_write_bytecode = True
 import smoke_test_snippets as smoke
 
-COMPILER_SHA = "3d2be73f531ff6816b2f12a751885d0a113b1c64"
+COMPILER_SHA = "10fb71d70414509aceeeaf12c0e26f26992c5b8e"
 DOCS_ORIGIN = "https://github.com/davidpovarsky/cherrilang.org"
 PACKAGE = "github.com/electrikmilk/cherri/tools/language-docs"
 PARENTS = (
@@ -35,6 +35,7 @@ MUTATIONS = (
     "optional_primary", "typed_default", "callable_identity", "wire_key",
     "return_type", "macro_identity", "scoped_dialect", "scoped_void_result",
     "block_header", "block_input_type", "block_optionality",
+    "selector_cardinality", "selector_dialect",
     "missing_category", "extra_section",
 )
 EXPECTED_TESTS = frozenset(PARENTS + tuple(PARENTS[-1] + "/" + name for name in MUTATIONS))
@@ -43,7 +44,7 @@ EXPECTED_MACROS = (
     b"cache", b"debugAssert", b"debugClearLogs", b"debugExport", b"debugExportTrace",
     b"debugFinish", b"debugLog", b"debugLogPrevious", b"debugShowLogs",
     b"debugStartTimer", b"debugStopTimer", b"debugTrace", b"debugTraceEvent",
-    b"measure", b"paginate", b"require",
+    b"measure", b"paginate", b"paginateSelect", b"require",
 )
 FRONTMATTER = (b"---\ntitle: Actions Reference\nparent: Language v2.0\nlayout: default\n"
                b"nav_order: 2\npermalink: /fork-language/actions\n---\n\n")
@@ -358,7 +359,7 @@ def verify_reference(generated, canonical, docs):
     require(len(native_names) == 505 and macro_names == list(EXPECTED_MACROS) and
             len(set(native_names + macro_names)) == 505 + len(EXPECTED_MACROS),
             "reference heading inventory differs")
-    require(b"**Total Actions:** 505  \n" in native and b"**Compiler Macros:** 16\n" in macros,
+    require(b"**Total Actions:** 505  \n" in native and b"**Compiler Macros:** 17\n" in macros,
             "reference count headers differ")
     return {"native_actions": 505, "compiler_macros": len(EXPECTED_MACROS),
             "headings": 505 + len(EXPECTED_MACROS),

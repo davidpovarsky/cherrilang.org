@@ -530,15 +530,15 @@ provide try/finally or cancellation cleanup.
 
 ### Typed cache values and TTL
 
-The cache archive supports present Text, Number, Bool and Date in both
-dialects. V2 also supports source-proven Map and List shapes with recursive
-Text, Number and Bool leaves, subject to the restrictions below, and definite
-JSON null. V2 additionally accepts present homogeneous values whose type is
-a pure chain of Lists ending in Text, Number or Bool, such as
-`List<List<Number>>`. The complete element type must be known.
+The cache supports present Text, Number, Bool and Date in both dialects.
+V2 also supports source-proven recursive Lists and Maps with Text keys,
+`Optional<T>`, and JSON null. Supported recursive leaves are Text, Number,
+Bool and JsonNull. The complete type and storage layout must be known;
+an annotation does not grant an arbitrary native value a cache codec.
 
 The literal TTL is a finite nonnegative number of seconds. A hit skips the
-body; a miss runs it once. TTL zero bypasses storage and clocks.
+body; a miss runs it once. TTL zero bypasses storage and clocks. Existing
+scalar/Date and structural archive versions keep their original identities.
 
 ```cherri
 shortcut "Scalar cache" { version: "27" }
@@ -548,23 +548,56 @@ let cached = cache(key: "docs.scalar", ttl: 60) {
 return cached
 ```
 
-Positive TTL uses version-27 Stored Content actions. Their missing-key,
-persistence, clock and device behavior require native qualification. Date
-archives retain the existing exact conversion guards. V2 structural archives
-validate the complete recursive type, element counts and canonical text before
-reuse. Map keys must be nonempty, path-free text; Unicode keys are supported.
-If a runtime key or leaf is not representable, the body value is returned
-without persisting an altered value.
+Optional presence is independent of its payload: present false, zero, empty
+Text, an empty List or Map, and JSON null are distinct from `none`. An
+explicit Optional type gives an absent value its persistent type:
 
-Optional values and `none`, mixed or unknown shapes, Record, Legacy
-containers and File remain outside the cache contract. Collection leaves
-cannot be JSON null, Date or File. A cached type that contains a Map cannot
-also contain a List directly inside another List; the new nested-list scope
-is limited to pure List chains. These restrictions do not restrict the
-separate local List/Optional storage described above.
-Atomic concurrent updates and catchable native parser or storage errors are
-also outside this contract. Sensitive values require explicit author marking
-and opt-in; the compiler does not discover secrets automatically.
+```cherri
+shortcut "Optional cache" { version: "27" }
+let cached = cache(key: "docs.optional", ttl: 60) {
+    let value: Optional<Bool> = none
+    yield value
+}
+var present = 0
+if cached != none { present = 1 }
+return present
+```
+
+Supported V2 recursive shapes include `List<Optional<Bool>>`,
+`Map<Text, Optional<List<Number>>>`, and `List<List<Map<Text, Number>>>`.
+Declared contracts and captured aliases retain their type and presence across
+later writes. Use typed consumers; private storage cells are not a public
+Dictionary format or permission to pass the result to an arbitrary native action.
+
+Legacy uses positional cache arguments. It admits homogeneous literal
+containers whose complete element types follow from their immutable source.
+An empty child can inherit a concrete sibling's type:
+
+```cherri-legacy-run
+#define name Literal cache
+#define version 27
+const cached = cache("docs.literal", 60) {
+    yield {"empty": [], "values": [0]}
+}
+```
+
+Legacy also accepts source-owned `paginateSelect` results with their proven
+recursive layout. Coarse `array` or `dictionary` types alone do not establish
+that layout, and Legacy does not acquire V2 Optional annotations.
+
+Positive TTL uses version-27 Stored Content actions. Missing-key,
+persistence, clock and device behavior require native qualification. Date
+archives retain their exact conversion guards. Structural archives validate
+the complete recursive type, layout and reconstruction before reuse. Map keys
+must be nonempty, path-free text; Unicode keys are supported. If a runtime key
+or leaf cannot be represented, the body value is returned without persisting
+an altered value.
+
+File, Date collection or Optional leaves, untyped None, Record, untagged
+unions, unknown native values and arbitrary JsonValue remain outside the
+cache contract. Native parser/conversion/storage errors and atomic concurrent
+updates are separate limitations. Sensitive values require explicit author
+marking and opt-in; the compiler does not discover secrets automatically.
 
 ### Bounded pagination and a page callback
 
@@ -625,6 +658,7 @@ it does not make its page input optional.
 | `measure` | None | Once | The body value, or Void for effects only |
 | `cache` | None | Once on a miss; skipped on a hit | One supported cache value |
 | `paginate` | One immutable page | Once per validated page; possibly never | Void |
+| `paginateSelect` | One immutable validated item | Once per admitted item; possibly never | One typed result per item |
 
 A `measure` or `cache` header cannot invent an input parameter. These are
 inline lexical bodies tied to their compiler construct. The parameter syntax
@@ -653,8 +687,52 @@ nested Lists are not declared lossless result shapes. Number and Boolean modes
 stop before the first GET if the native runtime cannot distinguish the required
 Boolean and Number witnesses.
 
-Returned callback items, Link/response-status recovery, redirect policy and
+### Selecting one typed result per item
+
+Use `paginateSelect` when each validated item must produce one logical
+result. It shares the bounded traversal and URL, cursor, page and offset modes
+with `paginate`, but requires an item selector instead of the Void page
+callback. The result is `List<T>`, where the authored selector determines
+`T`.
+
+```cherri
+let rows = paginateSelect(
+    "https://example.invalid/pages/one.json", maxPages: 3, maxItems: 20
+) { item in
+    yield [false]
+}
+return count(rows)
+```
+
+Each admitted item evaluates the selector once. A selected false, zero, empty
+Text, None or nested empty List still occupies one logical result position.
+This example selects one List per item, so `count(rows)` counts selected
+items rather than flattened Boolean elements.
+
+Legacy uses its positional arguments and `nil` spelling for absence.
+Nested literal Lists retain their recursive shape:
+
+```cherri-legacy-run
+const rows = paginateSelect(
+    "https://example.invalid/pages/one.json", "items", "next", 3, 20
+) { item in
+    yield [[], [0, 2], []]
+}
+const selectedCount = count(rows)
+getVariable(selectedCount)
+```
+
+The item parameter is immutable and local. Every normal selector path must
+yield a compatible result; an enclosing return, or break/continue that would
+escape the selector, is rejected. Nested authored loops retain their own
+control flow and effects. Zero budgets issue no request and execute no
+selector. Source-owned layouts remain attached through supported List
+consumers and cache operations; a type annotation cannot erase conflicting
+layouts or authenticate an opaque native value.
+
+The optional page callback remains available only on `paginate` and stays
+Void. Link/response-status recovery, redirect policy, transport timeout and
 generic cancellation remain separate work. General `retry` is not an
-implemented exception handler for arbitrary native actions. Neither these
-source examples nor unsigned output establish complete pagination or signed
-Apple runtime acceptance.
+implemented exception handler for arbitrary native actions. Arbitrary native
+or File conversion needs its own contract. These source examples and unsigned
+output do not establish signed Apple runtime acceptance.

@@ -21,7 +21,7 @@ MACROS = (
     "cache", "debugAssert", "debugClearLogs", "debugExport", "debugExportTrace",
     "debugFinish", "debugLog", "debugLogPrevious", "debugShowLogs",
     "debugStartTimer", "debugStopTimer", "debugTrace", "debugTraceEvent",
-    "measure", "paginate", "require",
+    "measure", "paginate", "paginateSelect", "require",
 )
 
 
@@ -39,7 +39,7 @@ class GeneratedReferenceContractTests(unittest.TestCase):
                            rb"\r\n]+)" + bytes([96]) + rb"$",
                            cls.macros, re.MULTILINE)
         if names != [name.encode() for name in MACROS]:
-            raise RuntimeError("actual fixture does not have the selected canonical16 macro inventory")
+            raise RuntimeError("actual fixture does not have the selected canonical17 macro inventory")
 
     @classmethod
     def tearDownClass(cls):
@@ -57,8 +57,8 @@ class GeneratedReferenceContractTests(unittest.TestCase):
     def test_actual_reference_is_accepted(self):
         result = self.consistent(self.reference)
         self.assertEqual(result["native_actions"], 505)
-        self.assertEqual(result["compiler_macros"], 16)
-        self.assertEqual(result["headings"], 521)
+        self.assertEqual(result["compiler_macros"], 17)
+        self.assertEqual(result["headings"], 522)
         self.assertEqual(result["reference_sha256"],
                          hashlib.sha256(self.reference).hexdigest())
         self.assertTrue(result["complete_byte_equality"])
@@ -67,12 +67,16 @@ class GeneratedReferenceContractTests(unittest.TestCase):
         tick = bytes([96])
         heading = lambda name: b"### " + tick + name + tick + b"\n"
         chunks = re.split(rb"(?=^### )", self.macros, flags=re.MULTILINE)
-        self.assertEqual(len(chunks), 17)
+        self.assertEqual(len(chunks), 18)
         changed = (
             ("foreign", self.macros.replace(heading(b"cache"), heading(b"foreignMacro"), 1)),
             ("duplicate", self.macros.replace(heading(b"cache"), heading(b"require"), 1)),
             ("missing", b"".join([chunks[0]] + chunks[2:])),
             ("reordered", b"".join(chunks[:1] + [chunks[2], chunks[1]] + chunks[3:])),
+            ("selector_missing", b"".join(chunk for chunk in chunks
+                                          if not chunk.startswith(heading(b"paginateSelect")))),
+            ("selector_foreign", self.macros.replace(heading(b"paginateSelect"),
+                                                     heading(b"foreignSelector"), 1)),
         )
         for name, tail in changed:
             with self.subTest(name=name):
@@ -93,8 +97,11 @@ class GeneratedReferenceContractTests(unittest.TestCase):
         for name, changed, diagnostic in (
             ("duplicate_section", self.reference + b"\n## Compiler macros\n",
              "missing/duplicate macro section"),
-            ("old_macro_count", self.reference.replace(b"**Compiler Macros:** 16\n",
-                                                       b"**Compiler Macros:** 15\n", 1),
+            ("old_macro_count", self.reference.replace(b"**Compiler Macros:** 17\n",
+                                                       b"**Compiler Macros:** 16\n", 1),
+             "reference count headers differ"),
+            ("historical_macro_count", self.reference.replace(b"**Compiler Macros:** 17\n",
+                                                              b"**Compiler Macros:** 15\n", 1),
              "reference count headers differ"),
             ("wrong_native_count", self.reference.replace(b"**Total Actions:** 505  \n",
                                                           b"**Total Actions:** 504  \n", 1),
@@ -325,9 +332,11 @@ class CurrentGeneratedGoInventoryTests(unittest.TestCase):
         "optional_primary", "typed_default", "callable_identity", "wire_key",
         "return_type", "macro_identity", "scoped_dialect", "scoped_void_result",
         "block_header", "block_input_type", "block_optionality",
+        "selector_cardinality", "selector_dialect",
         "missing_category", "extra_section",
     )
-    ADDED = ("block_header", "block_input_type", "block_optionality")
+    ADDED = ("block_header", "block_input_type", "block_optionality",
+             "selector_cardinality", "selector_dialect")
 
     @classmethod
     def setUpClass(cls):
@@ -347,7 +356,7 @@ class CurrentGeneratedGoInventoryTests(unittest.TestCase):
         if len(terminals) != 1:
             raise RuntimeError("historical parent terminal is not unique")
         index = terminals[0]
-        # These six records are synthetic validator inputs, not observed Go
+        # These ten records are synthetic validator inputs, not observed Go
         # execution. Keep their separate bytes and the historical originals.
         added = []
         for name in cls.ADDED:
@@ -375,10 +384,12 @@ class CurrentGeneratedGoInventoryTests(unittest.TestCase):
         return self.PARENT + "/" + name
 
     def test_current_exact_seventeen_identities(self):
+        # Preserve the original test identity while extending its exact set to
+        # the two existing selector children in the current compiler parent.
         self.assertEqual(verifier.PARENTS, self.PARENTS)
         self.assertEqual(verifier.MUTATIONS, self.MUTATIONS)
         expected = frozenset(self.PARENTS + tuple(self.child(name) for name in self.MUTATIONS))
-        self.assertEqual(len(expected), 17)
+        self.assertEqual(len(expected), 19)
         self.assertEqual(verifier.EXPECTED_TESTS, expected)
         result = verifier.verify_go_events(self.raw, self.process)
         self.assertEqual(set(result["run_once"]), expected)
