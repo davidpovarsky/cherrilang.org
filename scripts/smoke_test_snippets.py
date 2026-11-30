@@ -166,12 +166,12 @@ def check_legacy_example(cherri_bin, snippet):
         source.write_text(snippet + "\n", encoding="utf-8", newline="\n")
         record = {"sourceSha256": digest(source), "dialect": "legacy",
                   "validation": "actual Legacy compiler parse and compile"}
+        output = work / "snippet_unsigned.shortcut"
         compiled = command([cherri_bin, "compile", str(source), "--mode=legacy",
-                            "--skip-sign", "--no-ansi"], cwd=work, check=False)
+                            "--skip-sign", "--no-ansi", "--output", str(output)], cwd=work, check=False)
         record["compileExit"] = compiled.returncode
         if compiled.returncode != 0:
             return False, f"Legacy compile failed (exit {compiled.returncode}):\n{compiled.stdout}\n{compiled.stderr}", record
-        output = work / "snippet_unsigned.shortcut"
         try:
             document = plistlib.loads(output.read_bytes())
         except (OSError, ValueError, plistlib.InvalidFileException) as error:

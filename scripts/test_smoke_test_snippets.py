@@ -336,6 +336,18 @@ class SmokeProductionTests(unittest.TestCase):
         self.assertEqual(len(receipt["unsignedSha256"]), 64)
         self.assertNotIn("checkExit", receipt)
 
+    def test_named_legacy_uses_explicit_output_path(self):
+        # A real authored name changes Legacy's default basename. The smoke
+        # harness must request and validate its own exact unsigned plist path.
+        source = '#define name Named docs output\n#define version 27\ntext("Named output control")'
+        ok, detail, receipt = smoke.check_legacy_example(str(self.binary), source)
+        self.assertTrue(ok, detail)
+        self.assertEqual(receipt["compileExit"], 0)
+        self.assertEqual(receipt["dialect"], "legacy")
+        self.assertGreater(receipt["actionCount"], 0)
+        self.assertEqual(len(receipt["unsignedSha256"]), 64)
+        self.assertNotIn("checkExit", receipt)
+
     def test_invalid_legacy_trigger_does_not_pass(self):
         ok, detail, receipt = smoke.check_legacy_example(
             str(self.binary), '#trigger notification {"apps":["com.example.notifications"],"unknown":true}\ntext("invalid")')
