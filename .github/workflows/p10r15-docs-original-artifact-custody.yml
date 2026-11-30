@@ -1,0 +1,99 @@
+name: P10R15 original docs artifact custody
+on:
+  create:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  original-bytes:
+    if: >-
+      github.repository == 'davidpovarsky/cherrilang.org' &&
+      github.event_name == 'create' &&
+      github.event.ref_type == 'branch' &&
+      github.event.ref == 'probe/cherri-p10r15-docs-original-custody-20261130'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Read the exact immutable failed-run artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64,hashlib,json,os,signal,sys,time,urllib.request,urllib.error,urllib.parse
+          START=time.monotonic()
+          SOURCE="141ca10d549af339e17def2b0c3bb6a45ec65d86"
+          RUN=46527982816
+          ARTIFACT=15429433817
+          EXPECTED_BYTES=27388
+          EXPECTED_SHA="2ec764b33b4fabd9d9b5bec3988a606983f073f986eeac421a5a05126b878d5a"
+          REPO="davidpovarsky/cherrilang.org"
+          stage="admission"
+          def require(ok,code):
+              if not ok: raise RuntimeError(code)
+          def alarm(signum,frame):
+              raise TimeoutError("CUSTODY_WHOLE90")
+          signal.signal(signal.SIGALRM,alarm);signal.alarm(90)
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          token=os.environ.pop("GH_TOKEN")
+          def api(path,cap=262144):
+              require(time.monotonic()-START<75,"NETWORK_FINAL_RESERVE")
+              url="https://api.github.com/repos/"+REPO+path
+              req=urllib.request.Request(url,headers={"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","User-Agent":"cherri-original-artifact-custody"})
+              with opener.open(req,timeout=15) as response:
+                  require(response.status==200,"API_STATUS")
+                  raw=response.read(cap+1)
+              require(len(raw)<=cap,"API_BODY_CAP")
+              return json.loads(raw),raw
+          try:
+              require(os.environ["GITHUB_REPOSITORY"]==REPO and os.environ["GITHUB_EVENT_NAME"]=="create","REAL_GITHUB_REPOSITORY_EVENT")
+              with open(os.environ["GITHUB_EVENT_PATH"],encoding="utf-8") as stream:event=json.load(stream)
+              require(event.get("ref_type")=="branch" and event.get("ref")=="probe/cherri-p10r15-docs-original-custody-20261130","EXACT_CREATE_REF")
+              stage="original-run-metadata"
+              run,run_raw=api("/actions/runs/"+str(RUN))
+              require(run["id"]==RUN and run["head_sha"]==SOURCE and run["run_attempt"]==1 and run["status"]=="completed" and run["conclusion"]=="failure" and run["event"]=="push","EXACT_ORIGINAL_FAILED_RUN")
+              require(run["repository"]["full_name"]==REPO,"ORIGINAL_REPOSITORY")
+              stage="original-artifact-metadata"
+              artifact,artifact_raw=api("/actions/artifacts/"+str(ARTIFACT))
+              require(artifact["id"]==ARTIFACT and artifact["name"]=="docs-snippet-evidence" and artifact["size_in_bytes"]==EXPECTED_BYTES and artifact["digest"]=="sha256:"+EXPECTED_SHA and artifact["expired"]is False,"EXACT_ORIGINAL_ARTIFACT")
+              require(artifact["workflow_run"]["id"]==RUN and artifact["workflow_run"]["head_sha"]==SOURCE,"ARTIFACT_RUN_JOIN")
+              stage="artifact-download-location"
+              req=urllib.request.Request("https://api.github.com/repos/"+REPO+"/actions/artifacts/"+str(ARTIFACT)+"/zip",headers={"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"})
+              require(time.monotonic()-START<75,"NETWORK_FINAL_RESERVE")
+              try:
+                  response=opener.open(req,timeout=15)
+              except urllib.error.HTTPError as error:
+                  require(error.code in (301,302,303,307,308),"ARTIFACT_REDIRECT_STATUS")
+                  location=error.headers.get("Location","");error.close()
+              else:
+                  response.close();raise RuntimeError("EXPECTED_SIGNED_ARTIFACT_REDIRECT")
+              del req,token
+              parsed=urllib.parse.urlsplit(location)
+              require(parsed.scheme=="https" and not parsed.username and not parsed.password and parsed.port in (None,443),"SIGNED_HTTPS_ARTIFACT_LOCATION")
+              require(parsed.hostname and any(parsed.hostname.endswith(suffix) for suffix in (".blob.core.windows.net",".actions.githubusercontent.com",".githubusercontent.com",".amazonaws.com")),"KNOWN_ARTIFACT_STORAGE_ORIGIN")
+              stage="original-zip-bytes"
+              # No GitHub Authorization header follows the provider's cross-origin URL.
+              require(time.monotonic()-START<75,"NETWORK_FINAL_RESERVE")
+              with opener.open(urllib.request.Request(location,headers={"User-Agent":"cherri-original-artifact-custody"}),timeout=15) as response:
+                  require(response.status==200,"ZIP_RESPONSE_STATUS")
+                  raw=response.read(EXPECTED_BYTES+1)
+              del location
+              require(len(raw)==EXPECTED_BYTES and hashlib.sha256(raw).hexdigest()==EXPECTED_SHA,"COMPLETE_ORIGINAL_ZIP_BYTES")
+              encoded=base64.b64encode(raw).decode("ascii")
+              chunks=[encoded[i:i+4096] for i in range(0,len(encoded),4096)]
+              require(len(chunks)==9,"EXACT_BOUNDED_CHUNK_COUNT")
+              header={"schema":"cherri-original-docs-artifact-byte-custody/1","status":"PASS_ORIGINAL_BYTES_ONLY","source":SOURCE,"sourceRun":RUN,"sourceAttempt":1,"artifactId":ARTIFACT,"bytes":len(raw),"sha256":EXPECTED_SHA,"base64Bytes":len(encoded),"chunks":len(chunks),"relayRun":os.environ["GITHUB_RUN_ID"],"relayAttempt":os.environ["GITHUB_RUN_ATTEMPT"],"relayHead":os.environ["GITHUB_SHA"],"runMetadataSHA256":hashlib.sha256(run_raw).hexdigest(),"artifactMetadataSHA256":hashlib.sha256(artifact_raw).hexdigest(),"testExecutions":0,"runtimeExecutions":0}
+              print("CHERRI_ORIGINAL_ZIP_V1_HEADER "+json.dumps(header,sort_keys=True),flush=True)
+              for index,chunk in enumerate(chunks):
+                  print("CHERRI_ORIGINAL_ZIP_V1_CHUNK "+str(index)+" "+chunk,flush=True)
+              print("CHERRI_ORIGINAL_ZIP_V1_FOOTER "+json.dumps({"status":"PASS_ORIGINAL_BYTES_ONLY","sha256":EXPECTED_SHA,"bytes":len(raw),"chunks":len(chunks),"elapsedSeconds":time.monotonic()-START},sort_keys=True),flush=True)
+              signal.alarm(0)
+          except BaseException as error:
+              signal.alarm(0)
+              # Signed storage URLs and credentials are deliberately absent from errors.
+              print("CHERRI_ORIGINAL_ZIP_V1_FAILURE "+json.dumps({"status":"FAIL","stage":stage,"type":type(error).__name__,"httpStatus":getattr(error,"code",None),"elapsedSeconds":time.monotonic()-START},sort_keys=True),flush=True)
+              raise SystemExit(1)
+          
+          PY
