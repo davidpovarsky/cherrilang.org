@@ -327,6 +327,22 @@ class SmokeProductionTests(unittest.TestCase):
         self.assertNotEqual(receipt["compileExit"],0)
         self.assertNotIn("unsignedSha256",receipt)
 
+    def test_executable_legacy_trigger_is_compiled_in_legacy_mode(self):
+        source = """#trigger notification {"apps":["com.example.notifications"]}\nrun("Receive request", NotificationInput['Associated Content'])"""
+        ok, detail, receipt = smoke.check_legacy_example(str(self.binary), source)
+        self.assertTrue(ok, detail)
+        self.assertEqual(receipt["dialect"], "legacy")
+        self.assertGreater(receipt["actionCount"], 0)
+        self.assertEqual(len(receipt["unsignedSha256"]), 64)
+        self.assertNotIn("checkExit", receipt)
+
+    def test_invalid_legacy_trigger_does_not_pass(self):
+        ok, detail, receipt = smoke.check_legacy_example(
+            str(self.binary), '#trigger notification {"apps":["com.example.notifications"],"unknown":true}\ntext("invalid")')
+        self.assertFalse(ok)
+        self.assertNotEqual(receipt["compileExit"], 0)
+        self.assertNotIn("unsignedSha256", receipt)
+
     def test_wrong_expected_diagnostic_does_not_pass(self):
         ok,detail,_=smoke.check_example(str(self.binary),'let count = 0\ncount = 1',["E_UNDEFINED_SYMBOL"])
         self.assertFalse(ok)

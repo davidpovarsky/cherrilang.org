@@ -20,9 +20,13 @@ class PageText(HTMLParser):
         self.start_links = []
         self.navigation_links = []
         self.in_navigation = 0
+        self.headings = []
+        self.heading = None
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "h2":
+            self.heading = {"id": attrs.get("id", ""), "parts": []}
         if tag == "nav":
             self.in_navigation += 1
         if tag == "a" and "href" in attrs:
@@ -37,11 +41,16 @@ class PageText(HTMLParser):
             self.resources.append(attrs["href"])
 
     def handle_endtag(self, tag):
+        if tag == "h2" and self.heading is not None:
+            self.headings.append((self.heading["id"], "".join(self.heading["parts"]).strip()))
+            self.heading = None
         if tag == "nav":
             self.in_navigation = max(0, self.in_navigation - 1)
 
     def handle_data(self, data):
         self.parts.append(data)
+        if self.heading is not None:
+            self.heading["parts"].append(data)
 
 
 def sha256(path):
@@ -141,6 +150,45 @@ def verify_current_entry_points(site, root, search, baseurl):
             "verifiedLocalLinks": checked_links, "historicalSearchEntries": 0}
 
 
+
+def verify_trigger_page(site, root, search):
+    reference = root / "fork-language/triggers.md"
+    source = reference.read_text(encoding="utf-8")
+    route = re.search(r"^permalink:\s*(/\S+)\s*$", source, re.MULTILINE)
+    fingerprints = re.findall(r"^\*\*Trigger Fingerprint:\*\* ([0-9a-f]{64})$", source, re.MULTILINE)
+    families = re.findall(r"^## ([A-Za-z][A-Za-z0-9]*)$", source, re.MULTILINE)
+    if not route or len(fingerprints) != 1 or len(families) != 28 or families != sorted(set(families)):
+        raise RuntimeError("Generated trigger reference has incomplete metadata")
+    route = route.group(1).rstrip("/")
+    page = built_page(site, route)
+    rows = [row for row in search.values()
+            if isinstance(row, dict) and urlsplit(str(row.get("relUrl", ""))).path.rstrip("/") == route]
+    if not rows:
+        raise RuntimeError("Trigger reference is absent from Jekyll search")
+    parsed = inspect_page(page)
+    page_text = " ".join(parsed.parts)
+    search_text = " ".join(str(row.get(field, "")) for row in rows for field in ("title", "content"))
+    for label, text in (("rendered trigger page", page_text), ("trigger search index", search_text)):
+        if fingerprints[0] not in text:
+            raise RuntimeError(label + " lost canonical trigger metadata")
+    # A substring is insufficient: the family "app" also occurs in other
+    # families' "apps" parameters. Bind each actual heading to its search row.
+    anchors = [anchor for anchor, _ in parsed.headings]
+    if ([name for _, name in parsed.headings] != families
+            or any(not anchor for anchor in anchors) or len(set(anchors)) != len(anchors)):
+        raise RuntimeError("rendered trigger page lost canonical trigger metadata: family headings")
+    for anchor, family in parsed.headings:
+        matches = [row for row in rows if str(row.get("title", "")).strip() == family]
+        if (len(matches) != 1
+                or unquote(urlsplit(str(matches[0].get("relUrl", ""))).fragment) != anchor):
+            raise RuntimeError("trigger search index lost canonical trigger metadata: family entries")
+    return {"sourceTriggerReferenceSha256": sha256(reference),
+            "renderedTriggerPage": page.relative_to(site).as_posix(),
+            "renderedTriggerPageSha256": sha256(page),
+            "triggerFingerprint": fingerprints[0], "triggerFamilyCount": len(families),
+            "triggerSearchEntries": len(rows)}
+
+
 def verify(site, root, baseurl="/cherrilang.org"):
     baseurl = baseurl.rstrip("/")
     if not baseurl.startswith("/") or "?" in baseurl or "#" in baseurl or ".." in baseurl:
@@ -166,6 +214,7 @@ def verify(site, root, baseurl="/cherrilang.org"):
     if not isinstance(search, dict) or not search:
         raise RuntimeError("Jekyll search index is empty or malformed")
     entry_points = verify_current_entry_points(site, root, search, baseurl)
+    triggers = verify_trigger_page(site, root, search)
     action_rows = []
     for row in search.values():
         if not isinstance(row, dict):
@@ -207,6 +256,7 @@ def verify(site, root, baseurl="/cherrilang.org"):
     return {
         "formatVersion": 2,
         **entry_points,
+        **triggers,
         "docsCommit": docs_commit,
         "compilerCommit": compiler_commit,
         "sourceTreeClean": True,

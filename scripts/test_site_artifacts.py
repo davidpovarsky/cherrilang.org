@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 sys.dont_write_bytecode = True
 import verify_site_artifacts as verifier
@@ -76,6 +77,34 @@ def main():
     rejected("damaged-canonical-action-fingerprint", action,
              lambda raw: raw.replace(fingerprint,b"0"*64),
              "rendered action page lost canonical metadata")
+    trigger = site / baseline["renderedTriggerPage"]
+    trigger_fingerprint = baseline["triggerFingerprint"].encode()
+    rejected("damaged-canonical-trigger-fingerprint", trigger,
+             lambda raw: raw.replace(trigger_fingerprint, b"0"*64),
+             "rendered trigger page lost canonical trigger metadata")
+    def missing_rendered_trigger_family(raw):
+        # Remove the whole short-name family, retaining the unrelated "apps"
+        # occurrences that defeated a substring-only inventory.
+        changed, count = re.subn(rb'<h2\b[^>]*\bid="app"[^>]*>.*?(?=<h2\b|\Z)',
+                                 b"", raw, count=1, flags=re.DOTALL)
+        if count != 1 or b"apps" not in changed:
+            raise RuntimeError("Short-family deletion did not retain overlapping parameter text")
+        return changed
+    rejected("missing-rendered-trigger-family", trigger, missing_rendered_trigger_family,
+             "rendered trigger page lost canonical trigger metadata")
+    def missing_trigger_family(raw):
+        data = json.loads(raw)
+        keys = [key for key, row in data.items()
+                if row.get("relUrl", "").split("#")[0].rstrip("/") == "/fork-language/triggers"
+                and str(row.get("title", "")).strip() == "app"]
+        if len(keys) != 1:
+            raise RuntimeError("Expected one actual app family search entry")
+        del data[keys[0]]
+        if not any("apps" in str(row.get("content", "")) for row in data.values()):
+            raise RuntimeError("Short-family deletion lost the overlapping parameter text")
+        return json.dumps(data).encode()
+    rejected("missing-search-trigger-family", search, missing_trigger_family,
+             "trigger search index lost canonical trigger metadata")
     if inventory(site) != before:
         raise RuntimeError("Negative controls did not restore the exact built artifacts")
     restored = verifier.verify(site, root, args.baseurl)

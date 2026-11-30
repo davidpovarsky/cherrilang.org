@@ -55,12 +55,13 @@ DOCS_FILES = (
     "scripts/test_generated_reference_contract.py",
     "scripts/fixtures/generated-reference-s708-go-controls.jsonl",
     "scripts/fixtures/generated-reference-s708-go-process.json",
-    "fork-language/actions.md",
+    "fork-language/actions.md", "fork-language/triggers.md",
 )
 COMPILER_FILES = (
     "go.mod", "go.sum", "tools/language-docs/main.go",
     "tools/language-docs/macro_metadata_test.go", "tools/language-docs/p15_contract_test.go",
-    "docs/language-v2/actions-reference.md",
+    "docs/language-v2/actions-reference.md", "tools/language-docs/triggers.go",
+    "internal/language/schema/trigger_catalog.go", "docs/language-v2/triggers-reference.md",
 )
 
 
@@ -365,6 +366,41 @@ def verify_reference(generated, canonical, docs):
             "reference_sha256": hashlib.sha256(generated).hexdigest()}
 
 
+
+TRIGGER_FRONTMATTER = (b"---\ntitle: Trigger Reference\nparent: Language v2.0\nlayout: default\n"
+                       b"nav_order: 3\npermalink: /fork-language/triggers\n---\n\n")
+
+
+def verify_trigger_reference(generated, canonical, docs, capabilities):
+    require(docs.startswith(TRIGGER_FRONTMATTER), "Trigger Docs frontmatter bytes differ")
+    require(generated == canonical == docs[len(TRIGGER_FRONTMATTER):],
+            "generated/source/Docs trigger reference bytes differ")
+    catalog = capabilities.get("triggers")
+    fingerprint = capabilities.get("triggerFingerprint")
+    require(isinstance(catalog, list) and len(catalog) == 28 and
+            all(isinstance(row, dict) and isinstance(row.get("family"), str) and
+                isinstance(row.get("identifier"), str) for row in catalog),
+            "capabilities lack the complete trigger catalog")
+    families = [row["family"] for row in catalog]
+    identifiers = [row["identifier"] for row in catalog]
+    require(families == sorted(set(families)) and len(set(identifiers)) == len(catalog),
+            "capabilities trigger identities are duplicated or unordered")
+    require(isinstance(fingerprint, str) and re.fullmatch(r"[0-9a-f]{64}", fingerprint),
+            "capabilities lack an exact trigger fingerprint")
+    observed_fingerprints = re.findall(rb"^\*\*Trigger Fingerprint:\*\* ([0-9a-f]{64})$", generated, re.MULTILINE)
+    require(observed_fingerprints == [fingerprint.encode()],
+            "trigger reference fingerprint differs from compiler capabilities")
+    observed_families = re.findall(rb"^## ([A-Za-z][A-Za-z0-9]*)$", generated, re.MULTILINE)
+    observed_identifiers = re.findall(rb"^Native identifier: `([^`\r\n]+)`\.$", generated, re.MULTILINE)
+    require(observed_families == [name.encode() for name in families] and
+            observed_identifiers == [name.encode() for name in identifiers],
+            "trigger reference identity inventory differs")
+    return {"trigger_families": len(families), "families": families,
+            "fingerprint": fingerprint, "frontmatter_bytes": len(TRIGGER_FRONTMATTER),
+            "complete_byte_equality": True, "capabilities_match": True,
+            "reference_sha256": hashlib.sha256(generated).hexdigest()}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache", type=Path, required=True)
@@ -383,7 +419,8 @@ def main(argv=None):
     processes = Processes(output)
     report = {"schema": "cherri.docs-generated-reference-ci/v1", "passed": False,
               "compiler_source": COMPILER_SHA, "docs_source": args.docs_sha, "started_utc": stamp(),
-              "commands": {"generation": "NOT_RUN", "check": "NOT_RUN", "go_controls": "NOT_RUN"},
+              "commands": {name: "NOT_RUN" for name in ("generation", "check", "go_controls",
+                            "trigger_capabilities", "trigger_generation", "trigger_check")},
               "processes": processes.rows, "formal_acceptance_granted": False, "apple_runtime_proved": False,
               "scope": "Actual pinned CLI generation, unchanged --check and fixed Go controls; no publication or full179 claim."}
     report_path = output / "generation-report.json"
@@ -426,12 +463,32 @@ def main(argv=None):
         canonical, _ = read_original(source / "docs/language-v2/actions-reference.md", MAX_REFERENCE)
         docs_reference, _ = read_original(docs / "fork-language/actions.md", MAX_REFERENCE)
         report["reference"] = verify_reference(generated, canonical, docs_reference)
+        row, raw, _ = processes.run("trigger-capabilities", [str(cache / "cherri"), "--capabilities-json"], source, 15)
+        report["commands"]["trigger_capabilities"] = row
+        capabilities = strict_json(raw)
+        require(isinstance(capabilities, dict), "compiler capabilities are not an object")
+        target = output / "triggers-reference.generated.md"
+        row, _, _ = processes.run("trigger-generate", ["go", "run", "-p=2", "./tools/language-docs",
+                                      "--triggers", str(target)], source, 180)
+        report["commands"]["trigger_generation"] = row
+        generated, report["trigger_generated"] = read_original(target, MAX_REFERENCE)
+        row, _, _ = processes.run("trigger-check", ["go", "run", "-p=2", "./tools/language-docs",
+                                      "--triggers", "--check", str(target)], source, 180)
+        report["commands"]["trigger_check"] = row
+        checked, checked_witness = read_original(target, MAX_REFERENCE)
+        require(checked == generated and checked_witness == report["trigger_generated"],
+                "trigger --check changed its owned target")
+        canonical, _ = read_original(source / "docs/language-v2/triggers-reference.md", MAX_REFERENCE)
+        docs_reference, _ = read_original(docs / "fork-language/triggers.md", MAX_REFERENCE)
+        report["trigger_reference"] = verify_trigger_reference(generated, canonical, docs_reference, capabilities)
     except BaseException as error:
         report["error"] = type(error).__name__ + ": " + str(error)
     finally:
         # Failed/timed-out processes remain actual executions in the summary.
         # A process that raised before returning is never relabeled NOT_RUN.
-        for field, label in (("generation", "generate"), ("check", "check"), ("go_controls", "go-controls")):
+        for field, label in (("generation", "generate"), ("check", "check"), ("go_controls", "go-controls"),
+                             ("trigger_capabilities", "trigger-capabilities"),
+                             ("trigger_generation", "trigger-generate"), ("trigger_check", "trigger-check")):
             recorded = [row for row in processes.rows if row["label"] == label]
             if recorded:
                 report["commands"][field] = recorded[0]
@@ -444,7 +501,8 @@ def main(argv=None):
             except BaseException as error:
                 report["postflight_error"] = type(error).__name__ + ": " + str(error)
         report["passed"] = ("error" not in report and "postflight_error" not in report and
-                            report.get("sources_unchanged") is True and "go_events" in report and "reference" in report)
+                            report.get("sources_unchanged") is True and "go_events" in report and "reference" in report
+                            and "trigger_reference" in report)
         report["finished_utc"] = stamp()
         processes.write(report_path, report)
         signal.signal(signal.SIGTERM, old_handler)

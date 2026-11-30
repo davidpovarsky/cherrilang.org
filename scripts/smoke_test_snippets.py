@@ -20,7 +20,7 @@ import tempfile
 PINNED_CHERRI_REPO = "https://github.com/davidpovarsky/cherri.git"
 PINNED_CHERRI_COMMIT = "1c3a29f89a3c7eaa514bfba60d1391d526ca176a"
 CACHE_RECEIPT = "compiler-receipt.json"
-FENCES = re.compile(r"^```(?P<kind>cherri(?:-[a-z]+)?)\s*\r?\n(?P<code>.*?)^```\s*$", re.MULTILINE | re.DOTALL)
+FENCES = re.compile(r"^```(?P<kind>cherri(?:-[a-z]+)*)\s*\r?\n(?P<code>.*?)^```\s*$", re.MULTILINE | re.DOTALL)
 EXPECTATION = re.compile(r"<!--\s*cherri-test:\s*(.*?)\s*-->\s*$")
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -156,6 +156,32 @@ def check_example(cherri_bin, snippet, expected_errors=()):
         return True, "checked and compiled to a native workflow plist", record
 
 
+
+def check_legacy_example(cherri_bin, snippet):
+    # Legacy has no standalone structured check command. Its real compilation
+    # performs parsing/validation; never send this source through V2 check.
+    with tempfile.TemporaryDirectory(prefix="cherri_doc_legacy_") as work:
+        work = Path(work)
+        source = work / "snippet.cherri"
+        source.write_text(snippet + "\n", encoding="utf-8", newline="\n")
+        record = {"sourceSha256": digest(source), "dialect": "legacy",
+                  "validation": "actual Legacy compiler parse and compile"}
+        compiled = command([cherri_bin, "compile", str(source), "--mode=legacy",
+                            "--skip-sign", "--no-ansi"], cwd=work, check=False)
+        record["compileExit"] = compiled.returncode
+        if compiled.returncode != 0:
+            return False, f"Legacy compile failed (exit {compiled.returncode}):\n{compiled.stdout}\n{compiled.stderr}", record
+        output = work / "snippet_unsigned.shortcut"
+        try:
+            document = plistlib.loads(output.read_bytes())
+        except (OSError, ValueError, plistlib.InvalidFileException) as error:
+            return False, f"Legacy unsigned output is not a decodable plist: {error}", record
+        if not isinstance(document, dict) or not isinstance(document.get("WFWorkflowActions"), list):
+            return False, "Legacy unsigned output has no native workflow action array", record
+        record.update(unsignedSha256=digest(output), actionCount=len(document["WFWorkflowActions"]))
+        return True, "Legacy source compiled to a native workflow plist", record
+
+
 def check_snippet(cherri_bin: str, snippet: str) -> tuple[bool, str]:
     passed, detail, _ = check_example(cherri_bin, snippet)
     return passed, detail
@@ -188,7 +214,7 @@ def test_file(cherri_bin: str, md_path: str, records=None) -> bool:
                             "sourceSha256":hashlib.sha256(code.encode()).hexdigest(), "executed":False})
             references += 1
             continue
-        if kind != "cherri":
+        if kind not in ("cherri", "cherri-legacy-run"):
             raise RuntimeError(f"{path}:{index}: unknown Cherri block classification {kind}")
         annotation = EXPECTATION.search(content[:match.start()])
         expected = []
@@ -198,7 +224,12 @@ def test_file(cherri_bin: str, md_path: str, records=None) -> bool:
                 raise RuntimeError(f"{path}:{index}: invalid diagnostic annotation {annotation[1]!r}")
             expected = fields[1:]
         # Deliberate legacy diagnostics are executed, rather than hidden by lint.
-        ok, detail, record = check_example(cherri_bin, code, expected)
+        if kind == "cherri-legacy-run":
+            if expected:
+                raise RuntimeError(f"{path}:{index}: Legacy execution does not accept V2 diagnostic annotations")
+            ok, detail, record = check_legacy_example(cherri_bin, code)
+        else:
+            ok, detail, record = check_example(cherri_bin, code, expected)
         record.update(file=str(path), block=index, classification="diagnostic" if expected else "runnable", executed=True, passed=ok)
         records.append(record)
         if ok:
@@ -222,6 +253,7 @@ def main() -> int:
         REPO_ROOT / "fork-language" / "guide.md",
         REPO_ROOT / "fork-language" / "migration.md",
         REPO_ROOT / "fork-language" / "actions.md",
+        REPO_ROOT / "fork-language" / "triggers.md",
         REPO_ROOT / "language" / "functions.md",
         REPO_ROOT / "language" / "variables-constants-globals.md",
     ]
@@ -239,7 +271,7 @@ def main() -> int:
         "runnable":sum(r["classification"] == "runnable" for r in executed),
         "diagnostic":sum(r["classification"] == "diagnostic" for r in executed),
         "referenceOnly":len(records)-len(executed), "records":records,
-        "scope":"Actual structured checks and unsigned plist compilation; no Apple runtime or published-site claim.",
+        "scope":"Actual V2 structured checks and V2/Legacy unsigned plist compilation; no Apple runtime or published-site claim.",
     }
     if args.evidence_out:
         args.evidence_out.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")

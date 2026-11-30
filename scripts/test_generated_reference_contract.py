@@ -121,6 +121,86 @@ class GeneratedReferenceContractTests(unittest.TestCase):
             verifier.verify_reference(self.reference, self.reference, changed + self.reference)
 
 
+
+class GeneratedTriggerReferenceContractTests(unittest.TestCase):
+    """Causal validator controls over the actual generated body, not runtime evidence."""
+    @classmethod
+    def setUpClass(cls):
+        cls.path = ROOT / "fork-language/triggers.md"
+        cls.before = cls.path.read_bytes()
+        cls.reference = cls.before[len(verifier.TRIGGER_FRONTMATTER):]
+        cls.families = re.findall(rb"^## ([A-Za-z][A-Za-z0-9]*)$", cls.reference, re.MULTILINE)
+        identifiers = re.findall(rb"^Native identifier: `([^`\r\n]+)`\.$", cls.reference, re.MULTILINE)
+        fingerprint = re.findall(rb"^\*\*Trigger Fingerprint:\*\* ([0-9a-f]{64})$", cls.reference, re.MULTILINE)
+        if len(cls.families) != 28 or len(identifiers) != 28 or len(fingerprint) != 1:
+            raise RuntimeError("trigger control fixture lacks the actual complete generated reference")
+        # This is an explicitly modeled capabilities input for pure validator
+        # controls. Production main always obtains capabilities from the pinned CLI.
+        cls.capabilities = {"triggerFingerprint": fingerprint[0].decode(),
+                            "triggers": [{"family": family.decode(), "identifier": identifier.decode()}
+                                         for family, identifier in zip(cls.families, identifiers)]}
+
+    @classmethod
+    def tearDownClass(cls):
+        if cls.path.read_bytes() != cls.before:
+            raise RuntimeError("trigger controls changed the actual reference")
+
+    def consistent(self, body, capabilities=None):
+        return verifier.verify_trigger_reference(body, body, verifier.TRIGGER_FRONTMATTER + body,
+                                                  capabilities or self.capabilities)
+
+    def test_complete_trigger_reference_matches_selected_catalog(self):
+        result = self.consistent(self.reference)
+        self.assertEqual(result["trigger_families"], 28)
+        self.assertTrue(result["complete_byte_equality"])
+        self.assertTrue(result["capabilities_match"])
+
+    def test_trigger_identities_and_order_cannot_drift(self):
+        chunks = re.split(rb"(?=^## )", self.reference, flags=re.MULTILINE)
+        for name, body in (
+            ("missing", b"".join(chunks[:1] + chunks[2:])),
+            ("duplicate", self.reference + chunks[1]),
+            ("reordered", b"".join(chunks[:1] + [chunks[2], chunks[1]] + chunks[3:])),
+            ("native_identifier", self.reference.replace(b"`WFNotificationTrigger`", b"`WFUnknownTrigger`", 1)),
+        ):
+            with self.subTest(name=name), self.assertRaisesRegex(RuntimeError, "identity inventory differs"):
+                self.consistent(body)
+
+    def test_trigger_fingerprint_cannot_be_dropped_duplicated_or_changed(self):
+        fingerprint = self.capabilities["triggerFingerprint"].encode()
+        line = b"**Trigger Fingerprint:** " + fingerprint + b"\n"
+        for name, body in (
+            ("missing", self.reference.replace(line, b"", 1)),
+            ("duplicate", self.reference + line),
+            ("changed", self.reference.replace(fingerprint, b"0" * 64, 1)),
+        ):
+            with self.subTest(name=name), self.assertRaisesRegex(RuntimeError, "fingerprint differs"):
+                self.consistent(body)
+
+    def test_trigger_bytes_and_frontmatter_remain_exact(self):
+        for name, canonical, docs in (
+            ("canonical", self.reference + b"changed", self.before),
+            ("docs", self.reference, self.before + b"changed"),
+        ):
+            with self.subTest(name=name), self.assertRaisesRegex(RuntimeError, "trigger reference bytes differ"):
+                verifier.verify_trigger_reference(self.reference, canonical, docs, self.capabilities)
+        with self.assertRaisesRegex(RuntimeError, "frontmatter bytes differ"):
+            verifier.verify_trigger_reference(self.reference, self.reference,
+                                               self.before.replace(b"nav_order: 3", b"nav_order: 4", 1),
+                                               self.capabilities)
+
+    def test_trigger_capabilities_are_complete_and_bound(self):
+        for name, caps in (
+            ("missing", {"triggers": self.capabilities["triggers"][:-1],
+                         "triggerFingerprint": self.capabilities["triggerFingerprint"]}),
+            ("duplicated", {"triggers": self.capabilities["triggers"][:-1] + self.capabilities["triggers"][:1],
+                            "triggerFingerprint": self.capabilities["triggerFingerprint"]}),
+            ("wrong_fingerprint", dict(self.capabilities, triggerFingerprint="0" * 64)),
+        ):
+            with self.subTest(name=name), self.assertRaises(RuntimeError):
+                self.consistent(self.reference, caps)
+
+
 class GeneratedGoInventoryTests(unittest.TestCase):
     """Exercise sealed historical S708 streams independently of active compiler pins."""
     PACKAGE = "github.com/electrikmilk/cherri/tools/language-docs"

@@ -302,6 +302,114 @@ shortcut "Network Routine" {
 }
 ```
 
+### Native automation triggers
+
+The [generated Trigger Reference]({{ '/fork-language/triggers' | relative_url }})
+lists the same 28 families and typed options exposed by the compiler's
+`--capabilities-json` response. Both dialects use the shared trigger codecs.
+Authoring support describes the generated workflow; Apple controls which events
+are available, how automations are installed, and when they may run.
+
+An app-close automation can call an installed shortcut by its name:
+
+```cherri
+shortcut "Notes closed" {
+    trigger app(event: .closed, apps: ["com.apple.mobilenotes"])
+}
+run("Notebook Notes Sync")
+```
+
+Apps may be specified as bundle identifiers or typed records containing
+`bundleIdentifier`, optional `name` and optional `teamIdentifier`. Use the
+identifier of the installed app; a display name alone does not identify it.
+
+A notification automation receives a native notification object. Its
+**Associated Content** property carries the original request or entity:
+
+```cherri
+shortcut "Notebook notification continuation" {
+    trigger notification(apps: ["com.davidpovarsky.NotebookHebrew"])
+}
+run("Notebook Notes Resume", input: NotificationInput["Associated Content"])
+```
+
+Do not substitute notification title/body text or `ShortcutInput` for that
+native property. `NotificationInput` is supplied by a matching notification
+automation, not by an ordinary manual run. Install the named receiving shortcut,
+configure the personal automation in Apple Shortcuts and grant the requested
+permissions before testing it on the target device. The Notebook dispatcher
+owns the request/acknowledgment protocol; the automation forwards the original
+value without converting it to text or JSON.
+
+The equivalent Legacy source uses one JSON trigger directive per line and the
+existing positional action arguments:
+
+```cherri-legacy-run
+#trigger notification {"apps":["com.davidpovarsky.NotebookHebrew"]}
+run("Notebook Notes Resume", NotificationInput['Associated Content'])
+```
+
+Compile that example with `cherri compile example.cherri --mode=legacy`.
+Executable Legacy fences in this guide are compiled through the Legacy
+compiler; historical `cherri-legacy` fragments elsewhere remain reference-only.
+
+#### Platform clocks and stable identities
+
+The default `platform: "ios"` emits Apple's hour/minute component values.
+Select `platform: "macos"` explicitly when authoring native macOS Date
+parameters. The choice depends on the intended workflow, not the machine that
+runs the compiler.
+
+```cherri
+shortcut "Morning automation" {
+    trigger timeOfDay(time: "08:30")
+}
+text("Morning automation")
+```
+
+For macOS, `"08:30"` denotes the explicit 2001-01-01 08:30 UTC reference
+instant. A full RFC3339 date preserves a native imported date, including
+subsecond precision:
+
+```cherri
+shortcut "Imported Mac time" {
+    trigger timeOfDay(
+        platform: "macos",
+        time: "2026-11-30T08:30:15.25Z",
+        uuid: "12345678-1234-4234-8234-123456789abc"
+    )
+}
+text("Imported Mac time")
+```
+
+Apple applies its own timezone and event rules. An absolute date is not a
+promise of a recurring local wall-clock schedule. Use the recurrence options in
+the generated reference for the selected family and verify the automation in
+Apple Shortcuts. An optional `uuid` preserves an imported trigger identity;
+each trigger in one workflow must have a distinct valid UUID.
+
+File, folder and disk-mount selectors require `configureOnDevice: true`.
+Choose the local resource and authorize access on that device. Portable source
+does not grant filesystem permissions or supply a transferable security-scoped
+bookmark.
+
+#### Importing triggers as editable source
+
+Use semantic import for natural typed declarations in either dialect:
+
+```bash
+cherri import automation.shortcut --fidelity=semantic --mode=v2 --output automation.cherri
+cherri import automation.shortcut --fidelity=semantic --mode=legacy --output automation-legacy.cherri
+```
+
+A natural import retains the trigger UUIDs and accepts only parameters that the
+shared codec can reproduce exactly. Unknown fields or unsupported native
+variants cause semantic import to fail. Hybrid and lossless imports preserve
+unsupported data in their separate compatibility representation; preserved
+payloads are not evidence of natural trigger support. Compile and sign an
+edited workflow with the existing Cherri signing service, then verify import
+and event execution separately in Apple Shortcuts.
+
 ### Setup Questions
 ```cherri
 setup apiKey: Text {
