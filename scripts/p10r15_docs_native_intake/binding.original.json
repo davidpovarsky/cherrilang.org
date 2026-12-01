@@ -1,0 +1,74 @@
+{
+  "acquirer": {
+    "bytes": 6898,
+    "sha256": "629e4165c3693a7990d62021d9e068f5f31336af2afa4f150d083ee7e2c09539"
+  },
+  "inputs": {
+    "artifacts.provider.original.json": {
+      "bytes": 2834,
+      "sha256": "9922f2dd43bf5c53fe28d515ddbb00fee137eaeade9a13f01c972d5c84b7e135"
+    },
+    "compiler-commit.provider.original.json": {
+      "bytes": 5622,
+      "sha256": "a4ffc2f42f9966b239520fc9d09fb669f35e19b151f95e98e9ef3480430bd036"
+    },
+    "docs-commit.provider.original.json": {
+      "bytes": 4606,
+      "sha256": "80d00e73375a253937aab4a70062ee45b80502a3a0cad34e35afc78e9bdfe297"
+    },
+    "jobs.provider.original.json": {
+      "bytes": 4873,
+      "sha256": "66561304c06f4d59c32e84903dba601f2f587b1ad28ba391e8e1564c04d70a61"
+    },
+    "original_pure_predicates.py": {
+      "bytes": 23481,
+      "sha256": "bd16eabd0d65a620845987e3601c4e1e678de30ccec9cb1eefd8f99b4b2e9394"
+    },
+    "predicate-provenance.original.json": {
+      "bytes": 7028,
+      "sha256": "5ff000071019587f28ab88bfd611b4508e8e4cdedfc4690e97ccd268e7c67726"
+    },
+    "python-control-inventories.original.json": {
+      "bytes": 5641,
+      "sha256": "e2b1076064abdfffac0c204fb787568d63ea011ae75d464f7fd926c36e508ede"
+    },
+    "run.provider.original.json": {
+      "bytes": 30045,
+      "sha256": "e63cde47ff5e4dc739167d843988ff34c03a65c33dc09661461a010e5902692d"
+    },
+    "site.log.original": {
+      "bytes": 28823,
+      "sha256": "157e76f6c44d2bd592240618727dcb87c6f3da14f9f93513ecf5cd0d2125fd66"
+    },
+    "smoke.log.original": {
+      "bytes": 59864,
+      "sha256": "baacce7858ef0d75852f61a7b30b3ed311eb3a9c2a2420252667aeaf2e541ec8"
+    },
+    "source-authorities.original.json": {
+      "bytes": 2782549,
+      "sha256": "141590a9de09b6d4ec89745178916ef6ac9325191113afb93ed1794d369e96c2"
+    }
+  },
+  "owner": {
+    "bytes": 47406,
+    "sha256": "f106b506353e1c9edcc54132bed48ce8e098418ce44de35c9958425c15b94a58"
+  },
+  "profile": {
+    "cleanupSeconds": 8,
+    "diskFloorBytes": 2181038080,
+    "finalReserveSeconds": 20,
+    "memberCountCap": 10000,
+    "memoryFloorBytes": 2147483648,
+    "metadataMemberCapBytes": 16777216,
+    "outputCapBytes": 33554432,
+    "siteMemberCapBytes": 33554432,
+    "totalInflatedBytesCap": 268435456,
+    "wholeSeconds": 300
+  },
+  "review": {
+    "bytes": 29353,
+    "sha256": "04fd74fd56943c11fc4c8e88763d144f1a5dd1a8f21d34282e7c306aea19d012"
+  },
+  "schema": "cherri-current-docs-native-intake-binding/1",
+  "status": "BOUND"
+}

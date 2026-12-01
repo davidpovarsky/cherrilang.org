@@ -1,0 +1,392 @@
+﻿2026-11-30T22:43:56.0508537Z Current runner version: '2.338.2'
+2026-11-30T22:43:56.0533793Z ##[group]Runner Image Provisioner
+2026-11-30T22:43:56.0534671Z Hosted Compute Agent
+2026-11-30T22:43:56.0535299Z Version: 20261111.635
+2026-11-30T22:43:56.0536025Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-30T22:43:56.0536976Z Build Date: 2026-11-11T01:49:01Z
+2026-11-30T22:43:56.0537707Z Worker ID: {244059e1-b758-4194-ac1e-c7555621854b}
+2026-11-30T22:43:56.0538574Z Region: westus
+2026-11-30T22:43:56.0539151Z Cloud: Azure
+2026-11-30T22:43:56.0539757Z ##[endgroup]
+2026-11-30T22:43:56.0541507Z ##[group]Operating System
+2026-11-30T22:43:56.0542239Z Ubuntu
+2026-11-30T22:43:56.0542802Z 26.04.1
+2026-11-30T22:43:56.0543351Z LTS
+2026-11-30T22:43:56.0544277Z ##[endgroup]
+2026-11-30T22:43:56.0544862Z ##[group]Runner Image
+2026-11-30T22:43:56.0545468Z Image: ubuntu-26.04
+2026-11-30T22:43:56.0546347Z Version: 20261122.9.1
+2026-11-30T22:43:56.0547626Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-11-30T22:43:56.0549295Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-11-30T22:43:56.0550344Z ##[endgroup]
+2026-11-30T22:43:56.0551476Z ##[group]GITHUB_TOKEN Permissions
+2026-11-30T22:43:56.0553734Z Contents: read
+2026-11-30T22:43:56.0554394Z Metadata: read
+2026-11-30T22:43:56.0554961Z ##[endgroup]
+2026-11-30T22:43:56.0557410Z Secret source: Actions
+2026-11-30T22:43:56.0558420Z Cache mode: write
+2026-11-30T22:43:56.0559454Z Prepare workflow directory
+2026-11-30T22:43:56.1031599Z Prepare all required actions
+2026-11-30T22:43:56.1101494Z Getting action download info
+2026-11-30T22:43:56.5203119Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-30T22:43:56.6215761Z Download action repository 'ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4' (SHA:4a9ddd6f338a97768b8006bf671dfbad383215f4)
+2026-11-30T22:43:56.9886385Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-30T22:43:57.1764069Z Complete job name: Build documentation and search index
+2026-11-30T22:43:57.2664924Z ##[group]Run actions/checkout@v4
+2026-11-30T22:43:57.2665934Z with:
+2026-11-30T22:43:57.2666717Z   repository: davidpovarsky/cherrilang.org
+2026-11-30T22:43:57.2670714Z   token: ***
+2026-11-30T22:43:57.2671157Z   ssh-strict: true
+2026-11-30T22:43:57.2671594Z   ssh-user: git
+2026-11-30T22:43:57.2672049Z   persist-credentials: true
+2026-11-30T22:43:57.2672540Z   clean: true
+2026-11-30T22:43:57.2672988Z   sparse-checkout-cone-mode: true
+2026-11-30T22:43:57.2673511Z   fetch-depth: 1
+2026-11-30T22:43:57.2673944Z   fetch-tags: false
+2026-11-30T22:43:57.2674389Z   show-progress: true
+2026-11-30T22:43:57.2674837Z   lfs: false
+2026-11-30T22:43:57.2675261Z   submodules: false
+2026-11-30T22:43:57.2675715Z   set-safe-directory: true
+2026-11-30T22:43:57.2676339Z   allow-unsafe-pr-checkout: false
+2026-11-30T22:43:57.2677212Z env:
+2026-11-30T22:43:57.2677631Z   BUNDLE_FROZEN: true
+2026-11-30T22:43:57.2678139Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:43:57.2678636Z ##[endgroup]
+2026-11-30T22:43:57.6004035Z Syncing repository: davidpovarsky/cherrilang.org
+2026-11-30T22:43:57.6007001Z ##[group]Getting Git version info
+2026-11-30T22:43:57.6008307Z Working directory is '/home/runner/work/cherrilang.org/cherrilang.org'
+2026-11-30T22:43:57.6010335Z [command]/usr/bin/git version
+2026-11-30T22:43:57.6029887Z git version 2.56.1
+2026-11-30T22:43:57.6051569Z ##[endgroup]
+2026-11-30T22:43:57.6070267Z Temporarily overriding HOME='/home/runner/work/_temp/2a9051a3-5de6-457c-9e39-2fe1ce9f1be6' before making global git config changes
+2026-11-30T22:43:57.6072956Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-30T22:43:57.6076923Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cherrilang.org/cherrilang.org
+2026-11-30T22:43:57.6182102Z Deleting the contents of '/home/runner/work/cherrilang.org/cherrilang.org'
+2026-11-30T22:43:57.6188037Z ##[group]Initializing the repository
+2026-11-30T22:43:57.6191648Z [command]/usr/bin/git init /home/runner/work/cherrilang.org/cherrilang.org
+2026-11-30T22:43:57.6341556Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-30T22:43:57.6343449Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-30T22:43:57.6345173Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-30T22:43:57.6346745Z hint: call:
+2026-11-30T22:43:57.6347522Z hint:
+2026-11-30T22:43:57.6348484Z hint: 	git config --global init.defaultBranch <name>
+2026-11-30T22:43:57.6349745Z hint:
+2026-11-30T22:43:57.6350995Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-30T22:43:57.6352840Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-30T22:43:57.6354374Z hint:
+2026-11-30T22:43:57.6355348Z hint: 	git branch -m <name>
+2026-11-30T22:43:57.6356604Z hint:
+2026-11-30T22:43:57.6357973Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-30T22:43:57.6360392Z Initialized empty Git repository in /home/runner/work/cherrilang.org/cherrilang.org/.git/
+2026-11-30T22:43:57.6370103Z [command]/usr/bin/git remote add origin https://github.com/davidpovarsky/cherrilang.org
+2026-11-30T22:43:57.6447763Z ##[endgroup]
+2026-11-30T22:43:57.6449226Z ##[group]Disabling automatic garbage collection
+2026-11-30T22:43:57.6450475Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-30T22:43:57.6497139Z ##[endgroup]
+2026-11-30T22:43:57.6498223Z ##[group]Setting up auth
+2026-11-30T22:43:57.6506532Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-30T22:43:57.6554688Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-30T22:43:57.7114052Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-30T22:43:57.7158671Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-30T22:43:57.7445188Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-30T22:43:57.7483063Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-30T22:43:57.7764887Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-30T22:43:57.7808071Z ##[endgroup]
+2026-11-30T22:43:57.7809146Z ##[group]Fetching the repository
+2026-11-30T22:43:57.7818698Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +da6abe06b37a98de7aabf2d4c33c157d7ef32b40:refs/remotes/origin/agent/cherri-p10r15-docs-10fb71d-20261130
+2026-11-30T22:43:58.7143567Z From https://github.com/davidpovarsky/cherrilang.org
+2026-11-30T22:43:58.7147055Z  * [new ref]         da6abe06b37a98de7aabf2d4c33c157d7ef32b40 -> origin/agent/cherri-p10r15-docs-10fb71d-20261130
+2026-11-30T22:43:58.7152376Z ##[endgroup]
+2026-11-30T22:43:58.7153763Z ##[group]Determining the checkout info
+2026-11-30T22:43:58.7155644Z ##[endgroup]
+2026-11-30T22:43:58.7157603Z [command]/usr/bin/git sparse-checkout disable
+2026-11-30T22:43:58.7247195Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-30T22:43:58.7280219Z ##[group]Checking out the ref
+2026-11-30T22:43:58.7293934Z [command]/usr/bin/git checkout --progress --force -B agent/cherri-p10r15-docs-10fb71d-20261130 refs/remotes/origin/agent/cherri-p10r15-docs-10fb71d-20261130
+2026-11-30T22:43:58.7762167Z Switched to a new branch 'agent/cherri-p10r15-docs-10fb71d-20261130'
+2026-11-30T22:43:58.7768593Z branch 'agent/cherri-p10r15-docs-10fb71d-20261130' set up to track 'origin/agent/cherri-p10r15-docs-10fb71d-20261130'.
+2026-11-30T22:43:58.7783415Z ##[endgroup]
+2026-11-30T22:43:58.7836594Z [command]/usr/bin/git log -1 --format=%H
+2026-11-30T22:43:58.7862411Z da6abe06b37a98de7aabf2d4c33c157d7ef32b40
+2026-11-30T22:43:58.8205007Z ##[group]Run ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4
+2026-11-30T22:43:58.8206998Z with:
+2026-11-30T22:43:58.8207931Z   ruby-version: 3.3
+2026-11-30T22:43:58.8208936Z   bundler: 2.5.11
+2026-11-30T22:43:58.8209909Z   bundler-cache: false
+2026-11-30T22:43:58.8210896Z env:
+2026-11-30T22:43:58.8211754Z   BUNDLE_FROZEN: true
+2026-11-30T22:43:58.8212817Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:43:58.8213938Z ##[endgroup]
+2026-11-30T22:43:58.9869161Z ##[group]Modifying PATH
+2026-11-30T22:43:58.9871674Z Entries added to PATH to use selected Ruby:
+2026-11-30T22:43:58.9876487Z (node:2437) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:43:58.9881465Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:43:58.9884655Z   /opt/hostedtoolcache/Ruby/3.3.14/x64/bin
+2026-11-30T22:43:58.9891327Z ##[endgroup]
+2026-11-30T22:43:58.9893342Z ##[group]Print Ruby version
+2026-11-30T22:43:58.9951297Z [command]/opt/hostedtoolcache/Ruby/3.3.14/x64/bin/ruby --version
+2026-11-30T22:43:59.3977121Z ruby 3.3.14 (2026-11-19 revision f4c37f481b) [x86_64-linux]
+2026-11-30T22:43:59.4048064Z Took   0.42 seconds
+2026-11-30T22:43:59.4049406Z ##[endgroup]
+2026-11-30T22:43:59.4050007Z ##[group]Installing Bundler
+2026-11-30T22:43:59.4057918Z [command]/opt/hostedtoolcache/Ruby/3.3.14/x64/bin/gem install bundler -v 2.5.11
+2026-11-30T22:44:01.3177759Z Successfully installed bundler-2.5.11
+2026-11-30T22:44:01.3179111Z 1 gem installed
+2026-11-30T22:44:01.3235836Z Took   1.92 seconds
+2026-11-30T22:44:01.3236802Z ##[endgroup]
+2026-11-30T22:44:01.3383419Z ##[group]Run bundle install --jobs 2 --retry 3
+2026-11-30T22:44:01.3383846Z [36;1mbundle install --jobs 2 --retry 3[0m
+2026-11-30T22:44:01.3422370Z shell: /usr/bin/bash -e {0}
+2026-11-30T22:44:01.3422637Z env:
+2026-11-30T22:44:01.3422830Z   BUNDLE_FROZEN: true
+2026-11-30T22:44:01.3423066Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:44:01.3423384Z   BUNDLE_PATH: /home/runner/work/_temp/cherri-docs-bundle
+2026-11-30T22:44:01.3423730Z ##[endgroup]
+2026-11-30T22:44:03.5374657Z Fetching gem metadata from https://rubygems.org/..........
+2026-11-30T22:44:03.5415741Z Fetching rake 13.3.1
+2026-11-30T22:44:03.6440073Z Installing rake 13.3.1
+2026-11-30T22:44:03.6585781Z Fetching public_suffix 7.0.5
+2026-11-30T22:44:03.6587704Z Fetching base64 0.3.0
+2026-11-30T22:44:03.6665884Z Installing base64 0.3.0
+2026-11-30T22:44:03.6700284Z Installing public_suffix 7.0.5
+2026-11-30T22:44:03.6723490Z Fetching bigdecimal 3.3.1
+2026-11-30T22:44:03.6814040Z Fetching colorator 1.1.0
+2026-11-30T22:44:03.6823719Z Installing bigdecimal 3.3.1 with native extensions
+2026-11-30T22:44:03.6882707Z Installing colorator 1.1.0
+2026-11-30T22:44:03.6948931Z Fetching concurrent-ruby 1.3.5
+2026-11-30T22:44:03.7108148Z Installing concurrent-ruby 1.3.5
+2026-11-30T22:44:03.7418019Z Fetching csv 3.3.5
+2026-11-30T22:44:03.7530797Z Installing csv 3.3.5
+2026-11-30T22:44:03.7633064Z Fetching eventmachine 1.2.7
+2026-11-30T22:44:03.7862566Z Installing eventmachine 1.2.7 with native extensions
+2026-11-30T22:44:14.0569088Z Fetching http_parser.rb 0.8.0
+2026-11-30T22:44:14.0769470Z Installing http_parser.rb 0.8.0 with native extensions
+2026-11-30T22:44:15.3344460Z Fetching ffi 1.17.2 (x86_64-linux-gnu)
+2026-11-30T22:44:15.3580536Z Installing ffi 1.17.2 (x86_64-linux-gnu)
+2026-11-30T22:44:15.3998582Z Fetching forwardable-extended 2.6.0
+2026-11-30T22:44:15.4047166Z Installing forwardable-extended 2.6.0
+2026-11-30T22:44:15.4073751Z Fetching rb-fsevent 0.11.2
+2026-11-30T22:44:15.4139979Z Installing rb-fsevent 0.11.2
+2026-11-30T22:44:15.4223630Z Fetching json 2.15.2.1
+2026-11-30T22:44:15.4303689Z Installing json 2.15.2.1 with native extensions
+2026-11-30T22:44:20.8103402Z Fetching rexml 3.4.4
+2026-11-30T22:44:20.8238329Z Installing rexml 3.4.4
+2026-11-30T22:44:20.8388379Z Fetching liquid 4.0.4
+2026-11-30T22:44:20.8452021Z Installing liquid 4.0.4
+2026-11-30T22:44:20.8632253Z Fetching mercenary 0.4.0
+2026-11-30T22:44:20.8671990Z Installing mercenary 0.4.0
+2026-11-30T22:44:20.8733822Z Fetching rouge 4.6.1
+2026-11-30T22:44:20.8958774Z Installing rouge 4.6.1
+2026-11-30T22:44:20.9853268Z Fetching safe_yaml 1.0.5
+2026-11-30T22:44:20.9907557Z Installing safe_yaml 1.0.5
+2026-11-30T22:44:21.0042828Z Fetching unicode-display_width 2.6.0
+2026-11-30T22:44:21.0087076Z Installing unicode-display_width 2.6.0
+2026-11-30T22:44:21.0122515Z Fetching webrick 1.9.1
+2026-11-30T22:44:21.0209563Z Installing webrick 1.9.1
+2026-11-30T22:44:21.0360448Z Fetching addressable 2.9.0
+2026-11-30T22:44:21.0421920Z Installing addressable 2.9.0
+2026-11-30T22:44:21.0480184Z Fetching i18n 1.14.7
+2026-11-30T22:44:21.0544114Z Installing i18n 1.14.7
+2026-11-30T22:44:21.0676730Z Fetching google-protobuf 4.33.0 (x86_64-linux-gnu)
+2026-11-30T22:44:21.1096682Z Installing google-protobuf 4.33.0 (x86_64-linux-gnu)
+2026-11-30T22:44:21.1582896Z Fetching rb-inotify 0.11.1
+2026-11-30T22:44:21.1657111Z Installing rb-inotify 0.11.1
+2026-11-30T22:44:21.1716689Z Fetching pathutil 0.16.2
+2026-11-30T22:44:21.1766015Z Installing pathutil 0.16.2
+2026-11-30T22:44:21.1804292Z Fetching em-websocket 0.5.3
+2026-11-30T22:44:21.1875737Z Installing em-websocket 0.5.3
+2026-11-30T22:44:21.2016999Z Fetching kramdown 2.5.1
+2026-11-30T22:44:21.2175114Z Installing kramdown 2.5.1
+2026-11-30T22:44:21.3711921Z Fetching terminal-table 3.0.2
+2026-11-30T22:44:21.3792989Z Installing terminal-table 3.0.2
+2026-11-30T22:44:21.3904918Z Fetching sass-embedded 1.77.8
+2026-11-30T22:44:21.4215076Z Installing sass-embedded 1.77.8 with native extensions
+2026-11-30T22:44:21.6956259Z Fetching listen 3.9.0
+2026-11-30T22:44:21.7005999Z Installing listen 3.9.0
+2026-11-30T22:44:21.7093706Z Fetching kramdown-parser-gfm 1.1.0
+2026-11-30T22:44:21.7137629Z Installing kramdown-parser-gfm 1.1.0
+2026-11-30T22:44:21.7216735Z Fetching jekyll-watch 2.2.1
+2026-11-30T22:44:21.7261950Z Installing jekyll-watch 2.2.1
+2026-11-30T22:44:22.0845932Z Fetching jekyll-sass-converter 3.1.0
+2026-11-30T22:44:22.0893556Z Installing jekyll-sass-converter 3.1.0
+2026-11-30T22:44:22.0921328Z Fetching jekyll 4.4.1
+2026-11-30T22:44:22.1039164Z Installing jekyll 4.4.1
+2026-11-30T22:44:22.1267017Z Fetching jekyll-include-cache 0.2.1
+2026-11-30T22:44:22.1268274Z Fetching jekyll-seo-tag 2.8.0
+2026-11-30T22:44:22.1337161Z Installing jekyll-include-cache 0.2.1
+2026-11-30T22:44:22.1374821Z Installing jekyll-seo-tag 2.8.0
+2026-11-30T22:44:22.1458105Z Fetching just-the-docs 0.10.1
+2026-11-30T22:44:22.1537131Z Installing just-the-docs 0.10.1
+2026-11-30T22:44:22.1737776Z Bundle complete! 3 Gemfile dependencies, 38 gems now installed.
+2026-11-30T22:44:22.1738960Z Bundled gems are installed into `/home/runner/work/_temp/cherri-docs-bundle`
+2026-11-30T22:44:22.2294288Z ##[group]Run bundle exec jekyll build --disable-disk-cache --baseurl "/cherrilang.org" --destination "$RUNNER_TEMP/cherri-docs-site"
+2026-11-30T22:44:22.2295363Z [36;1mbundle exec jekyll build --disable-disk-cache --baseurl "/cherrilang.org" --destination "$RUNNER_TEMP/cherri-docs-site"[0m
+2026-11-30T22:44:22.2330312Z shell: /usr/bin/bash -e {0}
+2026-11-30T22:44:22.2330577Z env:
+2026-11-30T22:44:22.2330782Z   BUNDLE_FROZEN: true
+2026-11-30T22:44:22.2331026Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:44:22.2331365Z   BUNDLE_PATH: /home/runner/work/_temp/cherri-docs-bundle
+2026-11-30T22:44:22.2331722Z   JEKYLL_ENV: production
+2026-11-30T22:44:22.2331960Z ##[endgroup]
+2026-11-30T22:44:22.8753267Z Configuration file: /home/runner/work/cherrilang.org/cherrilang.org/_config.yml
+2026-11-30T22:44:22.9065469Z             Source: /home/runner/work/cherrilang.org/cherrilang.org
+2026-11-30T22:44:22.9066589Z        Destination: /home/runner/work/_temp/cherri-docs-site
+2026-11-30T22:44:22.9067426Z  Incremental build: disabled. Enable with --incremental
+2026-11-30T22:44:22.9068005Z       Generating... 
+2026-11-30T22:44:24.8348376Z [33m    Liquid Warning: Liquid syntax error (line 81): Unexpected character ` in "{{` and `}}" in fork-language/guide.md[0m
+2026-11-30T22:44:25.7192468Z                     done in 2.813 seconds.
+2026-11-30T22:44:25.7193132Z  Auto-regeneration: disabled. Use --watch to enable.
+2026-11-30T22:44:25.7563721Z ##[group]Run python3 scripts/verify_site_artifacts.py --site "$RUNNER_TEMP/cherri-docs-site" --evidence-out "$RUNNER_TEMP/cherri-docs-site-evidence.json"
+2026-11-30T22:44:25.7564884Z [36;1mpython3 scripts/verify_site_artifacts.py --site "$RUNNER_TEMP/cherri-docs-site" --evidence-out "$RUNNER_TEMP/cherri-docs-site-evidence.json"[0m
+2026-11-30T22:44:25.7598073Z shell: /usr/bin/bash -e {0}
+2026-11-30T22:44:25.7598327Z env:
+2026-11-30T22:44:25.7598515Z   BUNDLE_FROZEN: true
+2026-11-30T22:44:25.7598747Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:44:25.7598990Z ##[endgroup]
+2026-11-30T22:44:26.2629582Z {
+2026-11-30T22:44:26.2629995Z   "formatVersion": 2,
+2026-11-30T22:44:26.2630437Z   "baseUrl": "/cherrilang.org",
+2026-11-30T22:44:26.2630997Z   "publicationOrigin": "https://davidpovarsky.github.io",
+2026-11-30T22:44:26.2631528Z   "currentSearchRoutes": [
+2026-11-30T22:44:26.2631872Z     "/cherrilang.org",
+2026-11-30T22:44:26.2632202Z     "/cherrilang.org/fork-language",
+2026-11-30T22:44:26.2632683Z     "/cherrilang.org/fork-language/actions",
+2026-11-30T22:44:26.2633134Z     "/cherrilang.org/fork-language/guide",
+2026-11-30T22:44:26.2633633Z     "/cherrilang.org/fork-language/migration",
+2026-11-30T22:44:26.2634096Z     "/cherrilang.org/fork-language/triggers"
+2026-11-30T22:44:26.2634491Z   ],
+2026-11-30T22:44:26.2634771Z   "verifiedLocalLinks": 111,
+2026-11-30T22:44:26.2635159Z   "historicalSearchEntries": 0,
+2026-11-30T22:44:26.2635957Z   "sourceTriggerReferenceSha256": "ebcae40c8a15a69fd9d59173ae784cba03adc68eece0457e144b7082b0ce729b",
+2026-11-30T22:44:26.2637305Z   "renderedTriggerPage": "fork-language/triggers.html",
+2026-11-30T22:44:26.2638360Z   "renderedTriggerPageSha256": "21b7451eb3bdbb3ae9a2178e385d5ec139ec0a0f9eef34032aca4865d8f342fa",
+2026-11-30T22:44:26.2639538Z   "triggerFingerprint": "c99846df7e907e8a3d005642d65a7367ea86de751a9c4559fc427465021b952a",
+2026-11-30T22:44:26.2640261Z   "triggerFamilyCount": 28,
+2026-11-30T22:44:26.2640662Z   "triggerSearchEntries": 30,
+2026-11-30T22:44:26.2641157Z   "docsCommit": "da6abe06b37a98de7aabf2d4c33c157d7ef32b40",
+2026-11-30T22:44:26.2641827Z   "compilerCommit": "10fb71d70414509aceeeaf12c0e26f26992c5b8e",
+2026-11-30T22:44:26.2642365Z   "sourceTreeClean": true,
+2026-11-30T22:44:26.2643032Z   "sourceReferenceSha256": "687a9cfc7cc3e233aeff799169e2eff28ef1feb36233a94020ed853c328760ee",
+2026-11-30T22:44:26.2643985Z   "renderedActionPage": "fork-language/actions.html",
+2026-11-30T22:44:26.2644878Z   "renderedActionPageSha256": "39ed061659024b0637e49e5bef5060dce09bf97e0ff737a6692c1519d02d4c57",
+2026-11-30T22:44:26.2645929Z   "searchIndexSha256": "fdff7738768e8c8009b7f5c004043dea06a996895983faad1ea9f163959a239e",
+2026-11-30T22:44:26.2646888Z   "schemaFingerprints": [
+2026-11-30T22:44:26.2647425Z     "378d23912e98d11fe5da550de96f1715407f0754a2f29cd3593a2c7f4dd4b8c5",
+2026-11-30T22:44:26.2648223Z     "3fad0d0043c6a91e57d440e1dae4f9a2419701a99ff0aad6b6a632c6b766509b"
+2026-11-30T22:44:26.2648878Z   ],
+2026-11-30T22:44:26.2649204Z   "nativeActionCount": 505,
+2026-11-30T22:44:26.2649639Z   "renderedReferenceSignatures": 522,
+2026-11-30T22:44:26.2650100Z   "searchEntries": 81,
+2026-11-30T22:44:26.2650484Z   "actionSearchEntries": 21,
+2026-11-30T22:44:26.2650902Z   "sitePublished": false
+2026-11-30T22:44:26.2651259Z }
+2026-11-30T22:44:26.2769754Z ##[group]Run python3 scripts/test_site_artifacts.py --site "$RUNNER_TEMP/cherri-docs-site" --evidence-out "$RUNNER_TEMP/cherri-docs-site-controls.json"
+2026-11-30T22:44:26.2770886Z [36;1mpython3 scripts/test_site_artifacts.py --site "$RUNNER_TEMP/cherri-docs-site" --evidence-out "$RUNNER_TEMP/cherri-docs-site-controls.json"[0m
+2026-11-30T22:44:26.2804368Z shell: /usr/bin/bash -e {0}
+2026-11-30T22:44:26.2804795Z env:
+2026-11-30T22:44:26.2804984Z   BUNDLE_FROZEN: true
+2026-11-30T22:44:26.2805218Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:44:26.2805461Z ##[endgroup]
+2026-11-30T22:44:29.1476408Z {
+2026-11-30T22:44:29.1476792Z   "formatVersion": 1,
+2026-11-30T22:44:29.1477277Z   "docsCommit": "da6abe06b37a98de7aabf2d4c33c157d7ef32b40",
+2026-11-30T22:44:29.1477928Z   "compilerCommit": "10fb71d70414509aceeeaf12c0e26f26992c5b8e",
+2026-11-30T22:44:29.1478481Z   "passed": 9,
+2026-11-30T22:44:29.1478796Z   "failed": 0,
+2026-11-30T22:44:29.1479104Z   "skipped": 0,
+2026-11-30T22:44:29.1479522Z   "artifactsRestoredExactly": true,
+2026-11-30T22:44:29.1479921Z   "controls": [
+2026-11-30T22:44:29.1480201Z     {
+2026-11-30T22:44:29.1480538Z       "name": "historical-route-in-default-search",
+2026-11-30T22:44:29.1481007Z       "rejected": true,
+2026-11-30T22:44:29.1481578Z       "diagnostic": "Default search includes a historical route: /language/raw-actions"
+2026-11-30T22:44:29.1482325Z     },
+2026-11-30T22:44:29.1482651Z     {
+2026-11-30T22:44:29.1483071Z       "name": "search-result-without-project-base",
+2026-11-30T22:44:29.1483590Z       "rejected": true,
+2026-11-30T22:44:29.1484155Z       "diagnostic": "Search result URL does not match its project-base route"
+2026-11-30T22:44:29.1484782Z     },
+2026-11-30T22:44:29.1485068Z     {
+2026-11-30T22:44:29.1485499Z       "name": "client-search-request-without-project-base",
+2026-11-30T22:44:29.1486328Z       "rejected": true,
+2026-11-30T22:44:29.1486978Z       "diagnostic": "Search client does not load and use the verified project URLs"
+2026-11-30T22:44:29.1487652Z     },
+2026-11-30T22:44:29.1487966Z     {
+2026-11-30T22:44:29.1488351Z       "name": "missing-home-authoring-entry",
+2026-11-30T22:44:29.1488833Z       "rejected": true,
+2026-11-30T22:44:29.1489374Z       "diagnostic": "Home page lacks its unique current-guide entry point"
+2026-11-30T22:44:29.1490014Z     },
+2026-11-30T22:44:29.1490276Z     {
+2026-11-30T22:44:29.1490589Z       "name": "missing-home-image",
+2026-11-30T22:44:29.1491038Z       "rejected": true,
+2026-11-30T22:44:29.1491675Z       "diagnostic": "Built site is missing a unique page: /assets/missing-control.png"
+2026-11-30T22:44:29.1492359Z     },
+2026-11-30T22:44:29.1492678Z     {
+2026-11-30T22:44:29.1493099Z       "name": "damaged-canonical-action-fingerprint",
+2026-11-30T22:44:29.1493612Z       "rejected": true,
+2026-11-30T22:44:29.1494726Z       "diagnostic": "rendered action page lost canonical metadata: fingerprints=['378d23912e98d11fe5da550de96f1715407f0754a2f29cd3593a2c7f4dd4b8c5'], signatures=[]"
+2026-11-30T22:44:29.1495906Z     },
+2026-11-30T22:44:29.1496351Z     {
+2026-11-30T22:44:29.1496741Z       "name": "damaged-canonical-trigger-fingerprint",
+2026-11-30T22:44:29.1497260Z       "rejected": true,
+2026-11-30T22:44:29.1497798Z       "diagnostic": "rendered trigger page lost canonical trigger metadata"
+2026-11-30T22:44:29.1498414Z     },
+2026-11-30T22:44:29.1498690Z     {
+2026-11-30T22:44:29.1499054Z       "name": "missing-rendered-trigger-family",
+2026-11-30T22:44:29.1499557Z       "rejected": true,
+2026-11-30T22:44:29.1500202Z       "diagnostic": "rendered trigger page lost canonical trigger metadata: family headings"
+2026-11-30T22:44:29.1500980Z     },
+2026-11-30T22:44:29.1501292Z     {
+2026-11-30T22:44:29.1501637Z       "name": "missing-search-trigger-family",
+2026-11-30T22:44:29.1502085Z       "rejected": true,
+2026-11-30T22:44:29.1502691Z       "diagnostic": "trigger search index lost canonical trigger metadata: family entries"
+2026-11-30T22:44:29.1503345Z     }
+2026-11-30T22:44:29.1503614Z   ]
+2026-11-30T22:44:29.1504312Z }
+2026-11-30T22:44:29.1676448Z ##[group]Run actions/upload-artifact@v4
+2026-11-30T22:44:29.1676777Z with:
+2026-11-30T22:44:29.1676980Z   name: docs-built-site
+2026-11-30T22:44:29.1677658Z   path: /home/runner/work/_temp/cherri-docs-site
+/home/runner/work/_temp/cherri-docs-site-evidence.json
+/home/runner/work/_temp/cherri-docs-site-controls.json
+
+2026-11-30T22:44:29.1678372Z   if-no-files-found: warn
+2026-11-30T22:44:29.1678604Z   compression-level: 6
+2026-11-30T22:44:29.1679045Z   overwrite: false
+2026-11-30T22:44:29.1679267Z   include-hidden-files: false
+2026-11-30T22:44:29.1679501Z env:
+2026-11-30T22:44:29.1679721Z   BUNDLE_FROZEN: true
+2026-11-30T22:44:29.1680009Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:44:29.1680248Z ##[endgroup]
+2026-11-30T22:44:29.3494252Z (node:3017) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:44:29.3495176Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:44:29.3912490Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-11-30T22:44:29.3914368Z The least common ancestor is /home/runner/work/_temp. This will be the root directory of the artifact
+2026-11-30T22:44:29.3915344Z With the provided path, there will be 105 files uploaded
+2026-11-30T22:44:29.3916297Z Artifact name is valid!
+2026-11-30T22:44:29.3916681Z Root directory input is valid!
+2026-11-30T22:44:29.7920748Z Beginning upload of artifact content to blob storage
+2026-11-30T22:44:30.1583744Z (node:3017) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-30T22:44:31.1308438Z Uploaded bytes 7431586
+2026-11-30T22:44:31.2112924Z Finished uploading artifact content to blob storage!
+2026-11-30T22:44:31.2114307Z SHA256 digest of uploaded artifact zip is 6ae4147d4ef7a25df0ae78f591ff6b8eebf229921621541c5421c6e04901c734
+2026-11-30T22:44:31.2115910Z Finalizing artifact upload
+2026-11-30T22:44:31.6333543Z Artifact docs-built-site.zip successfully finalized. Artifact ID 15432020725
+2026-11-30T22:44:31.6335243Z Artifact docs-built-site has been successfully uploaded! Final size is 7431586 bytes. Artifact ID is 15432020725
+2026-11-30T22:44:31.6342348Z Artifact download URL: https://github.com/davidpovarsky/cherrilang.org/actions/runs/46529953201/artifacts/15432020725
+2026-11-30T22:44:31.6705853Z Post job cleanup.
+2026-11-30T22:44:31.7640450Z [command]/usr/bin/git version
+2026-11-30T22:44:31.7692087Z git version 2.56.1
+2026-11-30T22:44:31.7734694Z Temporarily overriding HOME='/home/runner/work/_temp/b6c16e03-4410-4979-b6c3-1c3d2585a169' before making global git config changes
+2026-11-30T22:44:31.7736270Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-30T22:44:31.7742489Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cherrilang.org/cherrilang.org
+2026-11-30T22:44:31.7796582Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-30T22:44:31.7847007Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-30T22:44:31.8205022Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-30T22:44:31.8266004Z http.https://github.com/.extraheader
+2026-11-30T22:44:31.8270106Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-30T22:44:31.8320730Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-30T22:44:31.8727030Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-30T22:44:31.8793908Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-30T22:44:31.9312966Z Cleaning up orphan processes
+2026-11-30T22:44:31.9728388Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4, ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

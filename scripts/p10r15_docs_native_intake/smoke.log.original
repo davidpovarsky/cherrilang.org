@@ -1,0 +1,575 @@
+﻿2026-11-30T22:43:55.2932898Z Current runner version: '2.338.2'
+2026-11-30T22:43:55.2954181Z ##[group]Runner Image Provisioner
+2026-11-30T22:43:55.2955255Z Hosted Compute Agent
+2026-11-30T22:43:55.2955785Z Version: 20261111.635
+2026-11-30T22:43:55.2956407Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-30T22:43:55.2957112Z Build Date: 2026-11-11T01:49:01Z
+2026-11-30T22:43:55.2957533Z Worker ID: {2291f26e-4b60-4bbf-8640-48a821b3d9f5}
+2026-11-30T22:43:55.2958458Z Region: westus3
+2026-11-30T22:43:55.2958825Z Cloud: Azure
+2026-11-30T22:43:55.2959200Z ##[endgroup]
+2026-11-30T22:43:55.2960200Z ##[group]Operating System
+2026-11-30T22:43:55.2960607Z Ubuntu
+2026-11-30T22:43:55.2961030Z 26.04.1
+2026-11-30T22:43:55.2961377Z LTS
+2026-11-30T22:43:55.2961709Z ##[endgroup]
+2026-11-30T22:43:55.2962141Z ##[group]Runner Image
+2026-11-30T22:43:55.2962543Z Image: ubuntu-26.04
+2026-11-30T22:43:55.2962986Z Version: 20261122.9.1
+2026-11-30T22:43:55.2963834Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-11-30T22:43:55.2965053Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-11-30T22:43:55.2965671Z ##[endgroup]
+2026-11-30T22:43:55.2966473Z ##[group]GITHUB_TOKEN Permissions
+2026-11-30T22:43:55.2967944Z Contents: read
+2026-11-30T22:43:55.2968386Z Metadata: read
+2026-11-30T22:43:55.2968754Z ##[endgroup]
+2026-11-30T22:43:55.2970746Z Secret source: Actions
+2026-11-30T22:43:55.2971544Z Cache mode: write
+2026-11-30T22:43:55.2972021Z Prepare workflow directory
+2026-11-30T22:43:55.3255985Z Prepare all required actions
+2026-11-30T22:43:55.3307231Z Getting action download info
+2026-11-30T22:43:55.7016581Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-30T22:43:55.7826132Z Download action repository 'actions/setup-go@v5' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-11-30T22:43:56.3763089Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-11-30T22:43:56.4534435Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-30T22:43:56.6597708Z Complete job name: smoke-test-snippets
+2026-11-30T22:43:56.7261474Z ##[group]Run actions/checkout@v4
+2026-11-30T22:43:56.7262251Z with:
+2026-11-30T22:43:56.7262804Z   repository: davidpovarsky/cherrilang.org
+2026-11-30T22:43:56.7268106Z   token: ***
+2026-11-30T22:43:56.7268620Z   ssh-strict: true
+2026-11-30T22:43:56.7269146Z   ssh-user: git
+2026-11-30T22:43:56.7269690Z   persist-credentials: true
+2026-11-30T22:43:56.7270293Z   clean: true
+2026-11-30T22:43:56.7270844Z   sparse-checkout-cone-mode: true
+2026-11-30T22:43:56.7271478Z   fetch-depth: 1
+2026-11-30T22:43:56.7272003Z   fetch-tags: false
+2026-11-30T22:43:56.7272534Z   show-progress: true
+2026-11-30T22:43:56.7273062Z   lfs: false
+2026-11-30T22:43:56.7273557Z   submodules: false
+2026-11-30T22:43:56.7274102Z   set-safe-directory: true
+2026-11-30T22:43:56.7274921Z   allow-unsafe-pr-checkout: false
+2026-11-30T22:43:56.7275655Z env:
+2026-11-30T22:43:56.7276154Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:43:56.7276751Z   GOMAXPROCS: 2
+2026-11-30T22:43:56.7277317Z   GOFLAGS: -p=2
+2026-11-30T22:43:56.7277871Z ##[endgroup]
+2026-11-30T22:43:56.9914193Z Syncing repository: davidpovarsky/cherrilang.org
+2026-11-30T22:43:56.9917045Z ##[group]Getting Git version info
+2026-11-30T22:43:56.9918235Z Working directory is '/home/runner/work/cherrilang.org/cherrilang.org'
+2026-11-30T22:43:56.9919639Z [command]/usr/bin/git version
+2026-11-30T22:43:56.9920327Z git version 2.56.1
+2026-11-30T22:43:56.9929808Z ##[endgroup]
+2026-11-30T22:43:56.9942873Z Temporarily overriding HOME='/home/runner/work/_temp/14ef32bd-f780-4100-8d39-e67f27a2151a' before making global git config changes
+2026-11-30T22:43:56.9945514Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-30T22:43:56.9947658Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cherrilang.org/cherrilang.org
+2026-11-30T22:43:57.0010898Z Deleting the contents of '/home/runner/work/cherrilang.org/cherrilang.org'
+2026-11-30T22:43:57.0014202Z ##[group]Initializing the repository
+2026-11-30T22:43:57.0017381Z [command]/usr/bin/git init /home/runner/work/cherrilang.org/cherrilang.org
+2026-11-30T22:43:57.0112675Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-30T22:43:57.0114851Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-30T22:43:57.0116648Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-30T22:43:57.0118266Z hint: call:
+2026-11-30T22:43:57.0119052Z hint:
+2026-11-30T22:43:57.0120014Z hint: 	git config --global init.defaultBranch <name>
+2026-11-30T22:43:57.0121235Z hint:
+2026-11-30T22:43:57.0122417Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-30T22:43:57.0124212Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-30T22:43:57.0126473Z hint:
+2026-11-30T22:43:57.0127242Z hint: 	git branch -m <name>
+2026-11-30T22:43:57.0128141Z hint:
+2026-11-30T22:43:57.0129439Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-30T22:43:57.0131992Z Initialized empty Git repository in /home/runner/work/cherrilang.org/cherrilang.org/.git/
+2026-11-30T22:43:57.0151107Z [command]/usr/bin/git remote add origin https://github.com/davidpovarsky/cherrilang.org
+2026-11-30T22:43:57.0246450Z ##[endgroup]
+2026-11-30T22:43:57.0247413Z ##[group]Disabling automatic garbage collection
+2026-11-30T22:43:57.0250743Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-30T22:43:57.0285975Z ##[endgroup]
+2026-11-30T22:43:57.0286921Z ##[group]Setting up auth
+2026-11-30T22:43:57.0292391Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-30T22:43:57.0333166Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-30T22:43:57.0762076Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-30T22:43:57.0796316Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-30T22:43:57.1030114Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-30T22:43:57.1063029Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-30T22:43:57.1301294Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-30T22:43:57.2223069Z ##[endgroup]
+2026-11-30T22:43:57.2224763Z ##[group]Fetching the repository
+2026-11-30T22:43:57.2234811Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +da6abe06b37a98de7aabf2d4c33c157d7ef32b40:refs/remotes/origin/agent/cherri-p10r15-docs-10fb71d-20261130
+2026-11-30T22:43:58.3903663Z From https://github.com/davidpovarsky/cherrilang.org
+2026-11-30T22:43:58.3904821Z  * [new ref]         da6abe06b37a98de7aabf2d4c33c157d7ef32b40 -> origin/agent/cherri-p10r15-docs-10fb71d-20261130
+2026-11-30T22:43:58.3908444Z ##[endgroup]
+2026-11-30T22:43:58.3908759Z ##[group]Determining the checkout info
+2026-11-30T22:43:58.3910670Z ##[endgroup]
+2026-11-30T22:43:58.3915660Z [command]/usr/bin/git sparse-checkout disable
+2026-11-30T22:43:58.3967034Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-30T22:43:58.3996348Z ##[group]Checking out the ref
+2026-11-30T22:43:58.4006431Z [command]/usr/bin/git checkout --progress --force -B agent/cherri-p10r15-docs-10fb71d-20261130 refs/remotes/origin/agent/cherri-p10r15-docs-10fb71d-20261130
+2026-11-30T22:43:58.4434388Z Switched to a new branch 'agent/cherri-p10r15-docs-10fb71d-20261130'
+2026-11-30T22:43:58.4438757Z branch 'agent/cherri-p10r15-docs-10fb71d-20261130' set up to track 'origin/agent/cherri-p10r15-docs-10fb71d-20261130'.
+2026-11-30T22:43:58.4453084Z ##[endgroup]
+2026-11-30T22:43:58.4508318Z [command]/usr/bin/git log -1 --format=%H
+2026-11-30T22:43:58.4533597Z da6abe06b37a98de7aabf2d4c33c157d7ef32b40
+2026-11-30T22:43:58.4798672Z ##[group]Run actions/setup-go@v5
+2026-11-30T22:43:58.4798894Z with:
+2026-11-30T22:43:58.4799058Z   go-version: 1.24
+2026-11-30T22:43:58.4799229Z   check-latest: false
+2026-11-30T22:43:58.4800762Z   token: ***
+2026-11-30T22:43:58.4800916Z   cache: true
+2026-11-30T22:43:58.4801070Z env:
+2026-11-30T22:43:58.4801233Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:43:58.4801421Z   GOMAXPROCS: 2
+2026-11-30T22:43:58.4801587Z   GOFLAGS: -p=2
+2026-11-30T22:43:58.4801747Z ##[endgroup]
+2026-11-30T22:43:58.5808969Z Setup go version spec 1.24
+2026-11-30T22:43:58.5956612Z Attempting to download 1.24...
+2026-11-30T22:43:58.6138259Z (node:2187) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:43:58.6139144Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:43:59.5868814Z matching 1.24...
+2026-11-30T22:43:59.5885943Z Acquiring 1.24.13 from https://github.com/actions/go-versions/releases/download/1.24.13-21696107652/go-1.24.13-linux-x64.tar.gz
+2026-11-30T22:44:00.1158918Z Extracting Go...
+2026-11-30T22:44:00.1277513Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/7fd990ef-8168-4400-a4d9-f79d4bd43840 -f /home/runner/work/_temp/cbac7829-97ff-418a-a239-62334e82154b
+2026-11-30T22:44:01.1365747Z Successfully extracted go to /home/runner/work/_temp/7fd990ef-8168-4400-a4d9-f79d4bd43840
+2026-11-30T22:44:01.1366116Z Adding to the cache ...
+2026-11-30T22:44:05.6409351Z Successfully cached go to /opt/hostedtoolcache/go/1.24.13/x64
+2026-11-30T22:44:05.6410782Z Added go to the path
+2026-11-30T22:44:05.6413138Z Successfully set up Go version 1.24
+2026-11-30T22:44:05.6593488Z [command]/opt/hostedtoolcache/go/1.24.13/x64/bin/go env GOMODCACHE
+2026-11-30T22:44:05.6636873Z [command]/opt/hostedtoolcache/go/1.24.13/x64/bin/go env GOCACHE
+2026-11-30T22:44:05.6680683Z /home/runner/go/pkg/mod
+2026-11-30T22:44:05.6693228Z /home/runner/.cache/go-build
+2026-11-30T22:44:05.6715635Z ##[warning]Restore cache failed: Dependencies file is not found in /home/runner/work/cherrilang.org/cherrilang.org. Supported file pattern: go.sum
+2026-11-30T22:44:05.6737847Z go version go1.24.13 linux/amd64
+2026-11-30T22:44:05.6738015Z 
+2026-11-30T22:44:05.6738205Z ##[group]go env
+2026-11-30T22:44:06.1507507Z AR='ar'
+2026-11-30T22:44:06.1507730Z CC='gcc'
+2026-11-30T22:44:06.1507942Z CGO_CFLAGS='-O2 -g'
+2026-11-30T22:44:06.1508145Z CGO_CPPFLAGS=''
+2026-11-30T22:44:06.1508336Z CGO_CXXFLAGS='-O2 -g'
+2026-11-30T22:44:06.1508530Z CGO_ENABLED='1'
+2026-11-30T22:44:06.1508717Z CGO_FFLAGS='-O2 -g'
+2026-11-30T22:44:06.1508910Z CGO_LDFLAGS='-O2 -g'
+2026-11-30T22:44:06.1509125Z CXX='g++'
+2026-11-30T22:44:06.1509319Z GCCGO='gccgo'
+2026-11-30T22:44:06.1509496Z GO111MODULE=''
+2026-11-30T22:44:06.1509688Z GOAMD64='v1'
+2026-11-30T22:44:06.1509890Z GOARCH='amd64'
+2026-11-30T22:44:06.1510091Z GOAUTH='netrc'
+2026-11-30T22:44:06.1510306Z GOBIN=''
+2026-11-30T22:44:06.1510503Z GOCACHE='/home/runner/.cache/go-build'
+2026-11-30T22:44:06.1510744Z GOCACHEPROG=''
+2026-11-30T22:44:06.1510939Z GODEBUG=''
+2026-11-30T22:44:06.1511130Z GOENV='/home/runner/.config/go/env'
+2026-11-30T22:44:06.1511352Z GOEXE=''
+2026-11-30T22:44:06.1511519Z GOEXPERIMENT=''
+2026-11-30T22:44:06.1511700Z GOFIPS140='off'
+2026-11-30T22:44:06.1511881Z GOFLAGS='-p=2'
+2026-11-30T22:44:06.1512431Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build355133981=/tmp/go-build -gno-record-gcc-switches'
+2026-11-30T22:44:06.1512962Z GOHOSTARCH='amd64'
+2026-11-30T22:44:06.1513144Z GOHOSTOS='linux'
+2026-11-30T22:44:06.1513325Z GOINSECURE=''
+2026-11-30T22:44:06.1513500Z GOMOD='/dev/null'
+2026-11-30T22:44:06.1513938Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-11-30T22:44:06.1514221Z GONOPROXY=''
+2026-11-30T22:44:06.1514398Z GONOSUMDB=''
+2026-11-30T22:44:06.1514795Z GOOS='linux'
+2026-11-30T22:44:06.1515010Z GOPATH='/home/runner/go'
+2026-11-30T22:44:06.1515239Z GOPRIVATE=''
+2026-11-30T22:44:06.1515697Z GOPROXY='https://proxy.golang.org,direct'
+2026-11-30T22:44:06.1515996Z GOROOT='/opt/hostedtoolcache/go/1.24.13/x64'
+2026-11-30T22:44:06.1516250Z GOSUMDB='sum.golang.org'
+2026-11-30T22:44:06.1516458Z GOTELEMETRY='local'
+2026-11-30T22:44:06.1516688Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-11-30T22:44:06.1516947Z GOTMPDIR=''
+2026-11-30T22:44:06.1517122Z GOTOOLCHAIN='auto'
+2026-11-30T22:44:06.1517405Z GOTOOLDIR='/opt/hostedtoolcache/go/1.24.13/x64/pkg/tool/linux_amd64'
+2026-11-30T22:44:06.1517711Z GOVCS=''
+2026-11-30T22:44:06.1517887Z GOVERSION='go1.24.13'
+2026-11-30T22:44:06.1518083Z GOWORK=''
+2026-11-30T22:44:06.1518265Z PKG_CONFIG='pkg-config'
+2026-11-30T22:44:06.1518391Z 
+2026-11-30T22:44:06.1518711Z ##[endgroup]
+2026-11-30T22:44:06.1723466Z ##[group]Run actions/setup-python@v5
+2026-11-30T22:44:06.1723644Z with:
+2026-11-30T22:44:06.1723765Z   python-version: 3.12
+2026-11-30T22:44:06.1723897Z   check-latest: false
+2026-11-30T22:44:06.1725438Z   token: ***
+2026-11-30T22:44:06.1725564Z   update-environment: true
+2026-11-30T22:44:06.1725704Z   allow-prereleases: false
+2026-11-30T22:44:06.1725835Z   freethreaded: false
+2026-11-30T22:44:06.1725960Z env:
+2026-11-30T22:44:06.1726084Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:44:06.1726226Z   GOMAXPROCS: 2
+2026-11-30T22:44:06.1726347Z   GOFLAGS: -p=2
+2026-11-30T22:44:06.1726464Z ##[endgroup]
+2026-11-30T22:44:06.2615738Z ##[group]Installed versions
+2026-11-30T22:44:06.2787561Z (node:2253) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:44:06.2788318Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:44:06.2788781Z Successfully set up CPython (3.12.16)
+2026-11-30T22:44:06.2789361Z ##[endgroup]
+2026-11-30T22:44:06.2956594Z ##[group]Run python3 scripts/smoke_test_snippets.py --evidence-out "$RUNNER_TEMP/cherri-docs-evidence.json"
+2026-11-30T22:44:06.2957361Z [36;1mpython3 scripts/smoke_test_snippets.py --evidence-out "$RUNNER_TEMP/cherri-docs-evidence.json"[0m
+2026-11-30T22:44:06.3009224Z shell: /usr/bin/bash -e {0}
+2026-11-30T22:44:06.3009438Z env:
+2026-11-30T22:44:06.3009596Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:44:06.3009764Z   GOMAXPROCS: 2
+2026-11-30T22:44:06.3009899Z   GOFLAGS: -p=2
+2026-11-30T22:44:06.3010083Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:44:06.3010349Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-11-30T22:44:06.3010608Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:44:06.3010861Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:44:06.3011096Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:44:06.3011519Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-11-30T22:44:06.3011804Z   CHERRI_SMOKE_CACHE_DIR: /home/runner/work/_temp/cherri-docs-compiler
+2026-11-30T22:44:06.3012157Z   GOCACHE: /home/runner/work/_temp/cherri-docs-go-build
+2026-11-30T22:44:06.3012465Z ##[endgroup]
+2026-11-30T22:44:40.8556335Z Fetching pinned Cherri compiler (10fb71d70414509aceeeaf12c0e26f26992c5b8e) from https://github.com/davidpovarsky/cherri.git...
+2026-11-30T22:44:40.8557058Z Building and verifying pinned compiler 10fb71d70414509aceeeaf12c0e26f26992c5b8e...
+2026-11-30T22:44:40.8557519Z Testing 1 classified Cherri blocks in index.md (compiler 10fb71d70414)...
+2026-11-30T22:44:40.8557969Z   [PASS] Block 1: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8558351Z Summary for index.md: 1 passed, 0 failed, 0 reference-only
+2026-11-30T22:44:40.8558752Z Testing 37 classified Cherri blocks in guide.md (compiler 10fb71d70414)...
+2026-11-30T22:44:40.8559189Z   [PASS] Block 1: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8559878Z   [PASS] Block 2: exact diagnostic and compile rejection
+2026-11-30T22:44:40.8560257Z   [PASS] Block 3: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8560652Z   [PASS] Block 4: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8561146Z   [PASS] Block 5: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8561564Z   [PASS] Block 6: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8561950Z   [PASS] Block 7: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8562346Z   [PASS] Block 8: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8562776Z   [PASS] Block 9: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8563175Z   [PASS] Block 10: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8563636Z   [PASS] Block 11: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8564009Z   [PASS] Block 12: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8564262Z   [PASS] Block 13: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8564648Z   [PASS] Block 14: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8564898Z   [PASS] Block 15: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8565147Z   [PASS] Block 16: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8565394Z   [PASS] Block 17: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8565633Z   [PASS] Block 18: exact diagnostic and compile rejection
+2026-11-30T22:44:40.8565874Z   [PASS] Block 19: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8566123Z   [PASS] Block 20: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8566369Z   [PASS] Block 21: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8566626Z   [PASS] Block 22: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8567085Z   [PASS] Block 23: Legacy source compiled to a native workflow plist
+2026-11-30T22:44:40.8567353Z   [PASS] Block 24: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8567609Z   [PASS] Block 25: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8567863Z   [PASS] Block 26: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8568130Z   [PASS] Block 27: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8568394Z   [PASS] Block 28: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8568669Z   [PASS] Block 29: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8568938Z   [PASS] Block 30: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8569210Z   [PASS] Block 31: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8569501Z   [PASS] Block 32: Legacy source compiled to a native workflow plist
+2026-11-30T22:44:40.8569792Z   [PASS] Block 33: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8570083Z   [PASS] Block 34: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8570390Z   [PASS] Block 35: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8570685Z   [PASS] Block 36: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8570964Z   [PASS] Block 37: Legacy source compiled to a native workflow plist
+2026-11-30T22:44:40.8571247Z Summary for guide.md: 37 passed, 0 failed, 0 reference-only
+2026-11-30T22:44:40.8571570Z Testing 9 classified Cherri blocks in migration.md (compiler 10fb71d70414)...
+2026-11-30T22:44:40.8571892Z   [PASS] Block 2: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8572171Z   [PASS] Block 4: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8572441Z   [PASS] Block 6: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8572723Z   [PASS] Block 8: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8573087Z   [PASS] Block 9: exact diagnostic and compile rejection
+2026-11-30T22:44:40.8573365Z Summary for migration.md: 5 passed, 0 failed, 4 reference-only
+2026-11-30T22:44:40.8573675Z Testing 522 classified Cherri blocks in actions.md (compiler 10fb71d70414)...
+2026-11-30T22:44:40.8573969Z Summary for actions.md: 0 passed, 0 failed, 522 reference-only
+2026-11-30T22:44:40.8574253Z Testing 0 classified Cherri blocks in triggers.md (compiler 10fb71d70414)...
+2026-11-30T22:44:40.8574740Z Summary for triggers.md: 0 passed, 0 failed, 0 reference-only
+2026-11-30T22:44:40.8575144Z Testing 12 classified Cherri blocks in functions.md (compiler 10fb71d70414)...
+2026-11-30T22:44:40.8575591Z   [PASS] Block 1: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8575868Z   [PASS] Block 2: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8576126Z   [PASS] Block 3: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8576388Z   [PASS] Block 4: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8576651Z   [PASS] Block 5: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8576908Z   [PASS] Block 6: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8577162Z   [PASS] Block 7: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8577415Z   [PASS] Block 8: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8577664Z   [PASS] Block 9: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8578000Z   [PASS] Block 10: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8578259Z   [PASS] Block 11: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8578520Z   [PASS] Block 12: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8578770Z Summary for functions.md: 12 passed, 0 failed, 0 reference-only
+2026-11-30T22:44:40.8579084Z Testing 2 classified Cherri blocks in variables-constants-globals.md (compiler 10fb71d70414)...
+2026-11-30T22:44:40.8579402Z   [PASS] Block 1: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8579858Z   [PASS] Block 2: checked and compiled to a native workflow plist
+2026-11-30T22:44:40.8580146Z Summary for variables-constants-globals.md: 2 passed, 0 failed, 0 reference-only
+2026-11-30T22:44:40.8770623Z ##[group]Run python3 scripts/test_smoke_test_snippets.py
+2026-11-30T22:44:40.8770915Z [36;1mpython3 scripts/test_smoke_test_snippets.py[0m
+2026-11-30T22:44:40.8799181Z shell: /usr/bin/bash -e {0}
+2026-11-30T22:44:40.8799337Z env:
+2026-11-30T22:44:40.8799470Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:44:40.8799617Z   GOMAXPROCS: 2
+2026-11-30T22:44:40.8799744Z   GOFLAGS: -p=2
+2026-11-30T22:44:40.8799914Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:44:40.8800165Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-11-30T22:44:40.8800409Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:44:40.8800628Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:44:40.8800858Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:44:40.8801080Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-11-30T22:44:40.8801357Z   CHERRI_SMOKE_TEST_CACHE: /home/runner/work/_temp/cherri-docs-compiler
+2026-11-30T22:44:40.8801570Z ##[endgroup]
+2026-11-30T22:45:08.8594714Z test_actual_valid_check_and_native_plist (__main__.SmokeProductionTests.test_actual_valid_check_and_native_plist) ... ok
+2026-11-30T22:45:09.3300033Z CACHE_SOURCE_WITNESS {"binarySha256": "a972df8e7c1c284d507b140eb133389be62ad74085ec0329cb9a0fff64058327", "cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-2c8duej1/cache", "case": "test_corrupt_binary_digest_rejected_and_bytes_preserved", "event": "acquire", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:09.4776292Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-2c8duej1/cache", "case": "test_corrupt_binary_digest_rejected_and_bytes_preserved", "event": "release", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:09.4778365Z test_corrupt_binary_digest_rejected_and_bytes_preserved (__main__.SmokeProductionTests.test_corrupt_binary_digest_rejected_and_bytes_preserved) ... ok
+2026-11-30T22:45:09.6175001Z CACHE_SOURCE_WITNESS {"binarySha256": "a972df8e7c1c284d507b140eb133389be62ad74085ec0329cb9a0fff64058327", "cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-l7i4h26r/cache", "case": "test_dirty_tracked_source_rejected_and_preserved", "event": "acquire", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:09.6811423Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-l7i4h26r/cache", "case": "test_dirty_tracked_source_rejected_and_preserved", "event": "same-byte-replacement-rejected", "path": "go.mod"}
+2026-11-30T22:45:09.6812512Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-l7i4h26r/cache", "case": "test_dirty_tracked_source_rejected_and_preserved", "event": "remove-owned-file", "mutationSha256": "56c021ba19c16e1e9b19b3f1d741acdfdebf90e360a9e7e24c0e2b35baca6197", "path": "go.mod"}
+2026-11-30T22:45:09.6815710Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-l7i4h26r/cache", "case": "test_dirty_tracked_source_rejected_and_preserved", "event": "restore-owned-file", "mutationSha256": "56c021ba19c16e1e9b19b3f1d741acdfdebf90e360a9e7e24c0e2b35baca6197", "path": "go.mod", "restoredSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53"}
+2026-11-30T22:45:09.7668009Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-l7i4h26r/cache", "case": "test_dirty_tracked_source_rejected_and_preserved", "event": "release", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:09.7670410Z test_dirty_tracked_source_rejected_and_preserved (__main__.SmokeProductionTests.test_dirty_tracked_source_rejected_and_preserved) ... ok
+2026-11-30T22:45:09.7972267Z test_exact_invalid_diagnostic_and_no_output (__main__.SmokeProductionTests.test_exact_invalid_diagnostic_and_no_output) ... ok
+2026-11-30T22:45:09.8063766Z test_executable_legacy_trigger_is_compiled_in_legacy_mode (__main__.SmokeProductionTests.test_executable_legacy_trigger_is_compiled_in_legacy_mode) ... ok
+2026-11-30T22:45:09.8201634Z test_failed_fetch_cleans_only_the_owned_stage (__main__.SmokeProductionTests.test_failed_fetch_cleans_only_the_owned_stage) ... ok
+2026-11-30T22:45:09.8251371Z test_invalid_legacy_trigger_does_not_pass (__main__.SmokeProductionTests.test_invalid_legacy_trigger_does_not_pass) ... ok
+2026-11-30T22:45:09.9761166Z Fetching pinned Cherri compiler (10fb71d70414509aceeeaf12c0e26f26992c5b8e) from /tmp/cherri_docs_controls_s6_9qxp1/case-vp0wlbt_/missing-repository...
+2026-11-30T22:45:09.9763609Z CACHE_SOURCE_WITNESS {"binarySha256": "a972df8e7c1c284d507b140eb133389be62ad74085ec0329cb9a0fff64058327", "cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-uxvw6zng/cache", "case": "test_missing_receipt_does_not_rebuild_or_delete_binary", "event": "acquire", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:10.1274329Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-uxvw6zng/cache", "case": "test_missing_receipt_does_not_rebuild_or_delete_binary", "event": "release", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:10.1276193Z test_missing_receipt_does_not_rebuild_or_delete_binary (__main__.SmokeProductionTests.test_missing_receipt_does_not_rebuild_or_delete_binary) ... ok
+2026-11-30T22:45:10.1388125Z test_named_legacy_uses_explicit_output_path (__main__.SmokeProductionTests.test_named_legacy_uses_explicit_output_path) ... ok
+2026-11-30T22:45:10.1394377Z test_occupied_empty_directory_is_not_used (__main__.SmokeProductionTests.test_occupied_empty_directory_is_not_used) ... ok
+2026-11-30T22:45:10.1400621Z test_unmanaged_directory_is_not_deleted_or_modified (__main__.SmokeProductionTests.test_unmanaged_directory_is_not_deleted_or_modified) ... ok
+2026-11-30T22:45:10.2778286Z CACHE_SOURCE_WITNESS {"binarySha256": "a972df8e7c1c284d507b140eb133389be62ad74085ec0329cb9a0fff64058327", "cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-4nzsvr0l/cache", "case": "test_untracked_source_rejected_and_preserved", "event": "acquire", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:10.3422239Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-4nzsvr0l/cache", "case": "test_untracked_source_rejected_and_preserved", "event": "same-byte-replacement-rejected", "path": "docs-cache-local.go"}
+2026-11-30T22:45:10.3423776Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-4nzsvr0l/cache", "case": "test_untracked_source_rejected_and_preserved", "event": "remove-owned-file", "mutationSha256": "df1d036cbbf3df46e2045071e082245ece204c7f53ecf0a4e022bff9bb228f47", "path": "docs-cache-local.go"}
+2026-11-30T22:45:10.3425581Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-4nzsvr0l/cache", "case": "test_untracked_source_rejected_and_preserved", "event": "remove-owned-file", "mutationSha256": "df1d036cbbf3df46e2045071e082245ece204c7f53ecf0a4e022bff9bb228f47", "path": "docs-cache-local.go"}
+2026-11-30T22:45:10.4201016Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-4nzsvr0l/cache", "case": "test_untracked_source_rejected_and_preserved", "event": "release", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:10.4202999Z test_untracked_source_rejected_and_preserved (__main__.SmokeProductionTests.test_untracked_source_rejected_and_preserved) ... ok
+2026-11-30T22:45:10.5658574Z CACHE_SOURCE_WITNESS {"binarySha256": "a972df8e7c1c284d507b140eb133389be62ad74085ec0329cb9a0fff64058327", "cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-ab6gq6wo/cache", "case": "test_valid_cache_reuses_verified_binary_without_rebuild", "event": "acquire", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:10.6891350Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-ab6gq6wo/cache", "case": "test_valid_cache_reuses_verified_binary_without_rebuild", "event": "release", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:10.6893765Z test_valid_cache_reuses_verified_binary_without_rebuild (__main__.SmokeProductionTests.test_valid_cache_reuses_verified_binary_without_rebuild) ... ok
+2026-11-30T22:45:10.7071330Z test_wrong_expected_diagnostic_does_not_pass (__main__.SmokeProductionTests.test_wrong_expected_diagnostic_does_not_pass) ... ok
+2026-11-30T22:45:10.8535900Z CACHE_SOURCE_WITNESS {"binarySha256": "a972df8e7c1c284d507b140eb133389be62ad74085ec0329cb9a0fff64058327", "cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-z4nh076a/cache", "case": "test_wrong_real_binary_rejected_even_with_matching_digest_receipt", "event": "acquire", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:11.1272300Z CACHE_SOURCE_WITNESS {"cache": "/tmp/cherri_docs_controls_s6_9qxp1/case-z4nh076a/cache", "case": "test_wrong_real_binary_rejected_even_with_matching_digest_receipt", "event": "release", "sourceState": {"autocrlf": "false", "goModSha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53", "origin": "https://github.com/davidpovarsky/cherri.git", "revision": "10fb71d70414509aceeeaf12c0e26f26992c5b8e", "status": "", "trackedFlagsSha256": "d581ad647bc48b2af24a6c13460da13c0060588790fc3021145518c508bb4f0e", "trackedStageSha256": "f48ea8ca8a683e3e935b76d3b8aea1c22209a9af853baebf52451348606f091a"}}
+2026-11-30T22:45:11.1274865Z test_wrong_real_binary_rejected_even_with_matching_digest_receipt (__main__.SmokeProductionTests.test_wrong_real_binary_rejected_even_with_matching_digest_receipt) ... ok
+2026-11-30T22:45:11.5502285Z 
+2026-11-30T22:45:11.5502814Z ----------------------------------------------------------------------
+2026-11-30T22:45:11.5503091Z Ran 15 tests in 30.476s
+2026-11-30T22:45:11.5503188Z 
+2026-11-30T22:45:11.5503242Z OK
+2026-11-30T22:45:11.5718562Z ##[group]Run python3 scripts/verify_generated_reference.py --cache "$CHERRI_SMOKE_CACHE_DIR" --docs-sha "$GITHUB_SHA" --output-dir "$RUNNER_TEMP/cherri-docs-generation"
+2026-11-30T22:45:11.5719382Z [36;1mpython3 scripts/verify_generated_reference.py --cache "$CHERRI_SMOKE_CACHE_DIR" --docs-sha "$GITHUB_SHA" --output-dir "$RUNNER_TEMP/cherri-docs-generation"[0m
+2026-11-30T22:45:11.5747641Z shell: /usr/bin/bash -e {0}
+2026-11-30T22:45:11.5747811Z env:
+2026-11-30T22:45:11.5747944Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:45:11.5748105Z   GOMAXPROCS: 2
+2026-11-30T22:45:11.5748243Z   GOFLAGS: -p=2
+2026-11-30T22:45:11.5748407Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:11.5748661Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-11-30T22:45:11.5748923Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:11.5749153Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:11.5749437Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:11.5749673Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-11-30T22:45:11.5749930Z   CHERRI_SMOKE_CACHE_DIR: /home/runner/work/_temp/cherri-docs-compiler
+2026-11-30T22:45:11.5750176Z   GOCACHE: /home/runner/work/_temp/cherri-docs-go-build
+2026-11-30T22:45:11.5750364Z   GIT_NO_REPLACE_OBJECTS: 1
+2026-11-30T22:45:11.5750515Z ##[endgroup]
+2026-11-30T22:45:11.6168738Z DOCS_GENERATOR_START before-cache-1
+2026-11-30T22:45:11.6221549Z DOCS_GENERATOR_END {"label": "before-cache-1", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001971}
+2026-11-30T22:45:11.6222519Z DOCS_GENERATOR_START before-cache-2
+2026-11-30T22:45:11.6551073Z DOCS_GENERATOR_END {"label": "before-cache-2", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.03213}
+2026-11-30T22:45:11.6553950Z DOCS_GENERATOR_START before-cache-3
+2026-11-30T22:45:11.6615321Z DOCS_GENERATOR_END {"label": "before-cache-3", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001865}
+2026-11-30T22:45:11.6617117Z DOCS_GENERATOR_START before-cache-4
+2026-11-30T22:45:11.6658445Z DOCS_GENERATOR_END {"label": "before-cache-4", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.003746}
+2026-11-30T22:45:11.7173053Z DOCS_GENERATOR_START before-compiler-head
+2026-11-30T22:45:11.7195611Z DOCS_GENERATOR_END {"label": "before-compiler-head", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001927}
+2026-11-30T22:45:11.7196856Z DOCS_GENERATOR_START before-compiler-root
+2026-11-30T22:45:11.7216075Z DOCS_GENERATOR_END {"label": "before-compiler-root", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001577}
+2026-11-30T22:45:11.7217797Z DOCS_GENERATOR_START before-compiler-status
+2026-11-30T22:45:11.7561643Z DOCS_GENERATOR_END {"label": "before-compiler-status", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.033792}
+2026-11-30T22:45:11.7562433Z DOCS_GENERATOR_START before-compiler-stage
+2026-11-30T22:45:11.7656623Z DOCS_GENERATOR_END {"label": "before-compiler-stage", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.007899}
+2026-11-30T22:45:11.7657605Z DOCS_GENERATOR_START before-compiler-flags
+2026-11-30T22:45:11.7706280Z DOCS_GENERATOR_END {"label": "before-compiler-flags", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.003762}
+2026-11-30T22:45:11.7797188Z DOCS_GENERATOR_START before-docs-head
+2026-11-30T22:45:11.7880770Z DOCS_GENERATOR_END {"label": "before-docs-head", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001883}
+2026-11-30T22:45:11.7881827Z DOCS_GENERATOR_START before-docs-root
+2026-11-30T22:45:11.7902326Z DOCS_GENERATOR_END {"label": "before-docs-root", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001709}
+2026-11-30T22:45:11.7903736Z DOCS_GENERATOR_START before-docs-status
+2026-11-30T22:45:11.8229080Z DOCS_GENERATOR_END {"label": "before-docs-status", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.031908}
+2026-11-30T22:45:11.8230043Z DOCS_GENERATOR_START before-docs-stage
+2026-11-30T22:45:11.8272694Z DOCS_GENERATOR_END {"label": "before-docs-stage", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.003977}
+2026-11-30T22:45:11.8274038Z DOCS_GENERATOR_START before-docs-flags
+2026-11-30T22:45:11.8294388Z DOCS_GENERATOR_END {"label": "before-docs-flags", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001694}
+2026-11-30T22:45:11.8302632Z DOCS_GENERATOR_START before-docs-origin
+2026-11-30T22:45:11.8322179Z DOCS_GENERATOR_END {"label": "before-docs-origin", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001626}
+2026-11-30T22:45:11.8325813Z DOCS_GENERATOR_START generate
+2026-11-30T22:45:19.8222067Z DOCS_GENERATOR_END {"label": "generate", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 7.98901}
+2026-11-30T22:45:19.8224911Z DOCS_GENERATOR_START check
+2026-11-30T22:45:19.8872411Z DOCS_GENERATOR_END {"label": "check", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.064205}
+2026-11-30T22:45:19.8876218Z DOCS_GENERATOR_START go-controls
+2026-11-30T22:45:22.3113621Z DOCS_GENERATOR_END {"label": "go-controls", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 2.42214}
+2026-11-30T22:45:22.3144272Z DOCS_GENERATOR_START trigger-capabilities
+2026-11-30T22:45:22.3228006Z DOCS_GENERATOR_END {"label": "trigger-capabilities", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.007883}
+2026-11-30T22:45:22.3234283Z DOCS_GENERATOR_START trigger-generate
+2026-11-30T22:45:22.3882602Z DOCS_GENERATOR_END {"label": "trigger-generate", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.064214}
+2026-11-30T22:45:22.3886503Z DOCS_GENERATOR_START trigger-check
+2026-11-30T22:45:22.4536967Z DOCS_GENERATOR_END {"label": "trigger-check", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.064411}
+2026-11-30T22:45:22.4544736Z DOCS_GENERATOR_START after-cache-1
+2026-11-30T22:45:22.4605630Z DOCS_GENERATOR_END {"label": "after-cache-1", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001785}
+2026-11-30T22:45:22.4607390Z DOCS_GENERATOR_START after-cache-2
+2026-11-30T22:45:22.4968014Z DOCS_GENERATOR_END {"label": "after-cache-2", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.035465}
+2026-11-30T22:45:22.4969706Z DOCS_GENERATOR_START after-cache-3
+2026-11-30T22:45:22.5011807Z DOCS_GENERATOR_END {"label": "after-cache-3", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.003868}
+2026-11-30T22:45:22.5013169Z DOCS_GENERATOR_START after-cache-4
+2026-11-30T22:45:22.5054711Z DOCS_GENERATOR_END {"label": "after-cache-4", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.003695}
+2026-11-30T22:45:22.5546058Z DOCS_GENERATOR_START after-compiler-head
+2026-11-30T22:45:22.5567853Z DOCS_GENERATOR_END {"label": "after-compiler-head", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001931}
+2026-11-30T22:45:22.5569036Z DOCS_GENERATOR_START after-compiler-root
+2026-11-30T22:45:22.5588101Z DOCS_GENERATOR_END {"label": "after-compiler-root", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001571}
+2026-11-30T22:45:22.5589929Z DOCS_GENERATOR_START after-compiler-status
+2026-11-30T22:45:22.5922686Z DOCS_GENERATOR_END {"label": "after-compiler-status", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.032584}
+2026-11-30T22:45:22.5923331Z DOCS_GENERATOR_START after-compiler-stage
+2026-11-30T22:45:22.6011825Z DOCS_GENERATOR_END {"label": "after-compiler-stage", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.007862}
+2026-11-30T22:45:22.6012577Z DOCS_GENERATOR_START after-compiler-flags
+2026-11-30T22:45:22.6057646Z DOCS_GENERATOR_END {"label": "after-compiler-flags", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.003688}
+2026-11-30T22:45:22.6120170Z DOCS_GENERATOR_START after-docs-head
+2026-11-30T22:45:22.6193302Z DOCS_GENERATOR_END {"label": "after-docs-head", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001697}
+2026-11-30T22:45:22.6194900Z DOCS_GENERATOR_START after-docs-root
+2026-11-30T22:45:22.6213910Z DOCS_GENERATOR_END {"label": "after-docs-root", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001594}
+2026-11-30T22:45:22.6215127Z DOCS_GENERATOR_START after-docs-status
+2026-11-30T22:45:22.6254353Z DOCS_GENERATOR_END {"label": "after-docs-status", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.00358}
+2026-11-30T22:45:22.6255267Z DOCS_GENERATOR_START after-docs-stage
+2026-11-30T22:45:22.6312939Z DOCS_GENERATOR_END {"label": "after-docs-stage", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001511}
+2026-11-30T22:45:22.6313840Z DOCS_GENERATOR_START after-docs-flags
+2026-11-30T22:45:22.6331851Z DOCS_GENERATOR_END {"label": "after-docs-flags", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001517}
+2026-11-30T22:45:22.6339681Z DOCS_GENERATOR_START after-docs-origin
+2026-11-30T22:45:22.6394829Z DOCS_GENERATOR_END {"label": "after-docs-origin", "passed": true, "returncode": 0, "timed_out": false, "elapsed_seconds": 0.001487}
+2026-11-30T22:45:22.6407607Z {"passed": true, "evidence": "/home/runner/work/_temp/cherri-docs-generation/generation-report.json", "formal_acceptance_granted": false}
+2026-11-30T22:45:22.6521147Z ##[group]Run python3 scripts/test_generated_reference_contract.py
+2026-11-30T22:45:22.6521439Z [36;1mpython3 scripts/test_generated_reference_contract.py[0m
+2026-11-30T22:45:22.6548342Z shell: /usr/bin/bash -e {0}
+2026-11-30T22:45:22.6548484Z env:
+2026-11-30T22:45:22.6548611Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:45:22.6548751Z   GOMAXPROCS: 2
+2026-11-30T22:45:22.6548878Z   GOFLAGS: -p=2
+2026-11-30T22:45:22.6549039Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:22.6549278Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-11-30T22:45:22.6549525Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:22.6549738Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:22.6549956Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:22.6550170Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-11-30T22:45:22.6550353Z ##[endgroup]
+2026-11-30T22:45:22.7268173Z test_current_exact_seventeen_identities (__main__.CurrentGeneratedGoInventoryTests.test_current_exact_seventeen_identities) ... ok
+2026-11-30T22:45:22.7271776Z test_historical_fourteen_cannot_satisfy_current_inventory (__main__.CurrentGeneratedGoInventoryTests.test_historical_fourteen_cannot_satisfy_current_inventory) ... ok
+2026-11-30T22:45:22.7322951Z test_new_block_child_failure_and_skip_rejected (__main__.CurrentGeneratedGoInventoryTests.test_new_block_child_failure_and_skip_rejected) ... ok
+2026-11-30T22:45:22.7445748Z test_new_block_children_are_exact_and_ordered (__main__.CurrentGeneratedGoInventoryTests.test_new_block_children_are_exact_and_ordered) ... ok
+2026-11-30T22:45:22.7452785Z test_actual_fourteen_source_bound_identities (__main__.GeneratedGoInventoryTests.test_actual_fourteen_source_bound_identities) ... ok
+2026-11-30T22:45:22.7461161Z test_duplicate_scoped_run_rejected (__main__.GeneratedGoInventoryTests.test_duplicate_scoped_run_rejected) ... ok
+2026-11-30T22:45:22.7469203Z test_foreign_scoped_child_rejected (__main__.GeneratedGoInventoryTests.test_foreign_scoped_child_rejected) ... ok
+2026-11-30T22:45:22.7478107Z test_missing_scoped_child_rejected (__main__.GeneratedGoInventoryTests.test_missing_scoped_child_rejected) ... ok
+2026-11-30T22:45:22.7486466Z test_parent_cannot_pass_before_scoped_child (__main__.GeneratedGoInventoryTests.test_parent_cannot_pass_before_scoped_child) ... ok
+2026-11-30T22:45:22.7506889Z test_actual_reference_is_accepted (__main__.GeneratedReferenceContractTests.test_actual_reference_is_accepted) ... ok
+2026-11-30T22:45:22.7512556Z test_complete_three_way_bytes_are_required (__main__.GeneratedReferenceContractTests.test_complete_three_way_bytes_are_required) ... ok
+2026-11-30T22:45:22.7587315Z test_exact_macro_identities_and_order (__main__.GeneratedReferenceContractTests.test_exact_macro_identities_and_order) ... ok
+2026-11-30T22:45:22.7630158Z test_native_inventory_stays_exact (__main__.GeneratedReferenceContractTests.test_native_inventory_stays_exact) ... ok
+2026-11-30T22:45:22.7631217Z test_original_frontmatter_is_required (__main__.GeneratedReferenceContractTests.test_original_frontmatter_is_required) ... ok
+2026-11-30T22:45:22.7673466Z test_section_and_count_metadata (__main__.GeneratedReferenceContractTests.test_section_and_count_metadata) ... ok
+2026-11-30T22:45:22.7681034Z test_complete_trigger_reference_matches_selected_catalog (__main__.GeneratedTriggerReferenceContractTests.test_complete_trigger_reference_matches_selected_catalog) ... ok
+2026-11-30T22:45:22.7682313Z test_trigger_bytes_and_frontmatter_remain_exact (__main__.GeneratedTriggerReferenceContractTests.test_trigger_bytes_and_frontmatter_remain_exact) ... ok
+2026-11-30T22:45:22.7683815Z test_trigger_capabilities_are_complete_and_bound (__main__.GeneratedTriggerReferenceContractTests.test_trigger_capabilities_are_complete_and_bound) ... ok
+2026-11-30T22:45:22.7686988Z test_trigger_fingerprint_cannot_be_dropped_duplicated_or_changed (__main__.GeneratedTriggerReferenceContractTests.test_trigger_fingerprint_cannot_be_dropped_duplicated_or_changed) ... ok
+2026-11-30T22:45:22.7694824Z test_trigger_identities_and_order_cannot_drift (__main__.GeneratedTriggerReferenceContractTests.test_trigger_identities_and_order_cannot_drift) ... ok
+2026-11-30T22:45:22.7695393Z 
+2026-11-30T22:45:22.7695659Z ----------------------------------------------------------------------
+2026-11-30T22:45:22.7695947Z Ran 20 tests in 0.044s
+2026-11-30T22:45:22.7696043Z 
+2026-11-30T22:45:22.7696110Z OK
+2026-11-30T22:45:22.7823818Z ##[group]Run actions/upload-artifact@v4
+2026-11-30T22:45:22.7823996Z with:
+2026-11-30T22:45:22.7824123Z   name: docs-generator-evidence
+2026-11-30T22:45:22.7824298Z   path: /home/runner/work/_temp/cherri-docs-generation
+2026-11-30T22:45:22.7824486Z   if-no-files-found: warn
+2026-11-30T22:45:22.7824887Z   compression-level: 6
+2026-11-30T22:45:22.7825020Z   overwrite: false
+2026-11-30T22:45:22.7825149Z   include-hidden-files: false
+2026-11-30T22:45:22.7825291Z env:
+2026-11-30T22:45:22.7825415Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:45:22.7825554Z   GOMAXPROCS: 2
+2026-11-30T22:45:22.7825679Z   GOFLAGS: -p=2
+2026-11-30T22:45:22.7825837Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:22.7826074Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-11-30T22:45:22.7826313Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:22.7826526Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:22.7826762Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:22.7826979Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-11-30T22:45:22.7827160Z ##[endgroup]
+2026-11-30T22:45:22.8889555Z (node:10591) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:45:22.8889938Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:45:22.9025116Z With the provided path, there will be 115 files uploaded
+2026-11-30T22:45:22.9025718Z Artifact name is valid!
+2026-11-30T22:45:22.9026008Z Root directory input is valid!
+2026-11-30T22:45:23.2056371Z Beginning upload of artifact content to blob storage
+2026-11-30T22:45:23.3160314Z (node:10591) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-30T22:45:23.8442295Z Uploaded bytes 780752
+2026-11-30T22:45:23.9090379Z Finished uploading artifact content to blob storage!
+2026-11-30T22:45:23.9090982Z SHA256 digest of uploaded artifact zip is 2979c0c60e6d84d8ff300ee38562e3ef3de0f161726aa94901923658a1690afa
+2026-11-30T22:45:23.9091566Z Finalizing artifact upload
+2026-11-30T22:45:24.2773028Z Artifact docs-generator-evidence.zip successfully finalized. Artifact ID 15432535156
+2026-11-30T22:45:24.2773546Z Artifact docs-generator-evidence has been successfully uploaded! Final size is 780752 bytes. Artifact ID is 15432535156
+2026-11-30T22:45:24.2778450Z Artifact download URL: https://github.com/davidpovarsky/cherrilang.org/actions/runs/46529953201/artifacts/15432535156
+2026-11-30T22:45:24.2946008Z ##[group]Run actions/upload-artifact@v4
+2026-11-30T22:45:24.2946212Z with:
+2026-11-30T22:45:24.2946366Z   name: docs-snippet-evidence
+2026-11-30T22:45:24.2946580Z   path: /home/runner/work/_temp/cherri-docs-evidence.json
+2026-11-30T22:45:24.2946818Z   if-no-files-found: warn
+2026-11-30T22:45:24.2946989Z   compression-level: 6
+2026-11-30T22:45:24.2947162Z   overwrite: false
+2026-11-30T22:45:24.2947322Z   include-hidden-files: false
+2026-11-30T22:45:24.2947491Z env:
+2026-11-30T22:45:24.2947648Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-30T22:45:24.2947829Z   GOMAXPROCS: 2
+2026-11-30T22:45:24.2947982Z   GOFLAGS: -p=2
+2026-11-30T22:45:24.2948180Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:24.2948492Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-11-30T22:45:24.2948791Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:24.2949064Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:24.2949382Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-30T22:45:24.2949661Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-11-30T22:45:24.2949900Z ##[endgroup]
+2026-11-30T22:45:24.4072235Z (node:10604) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:45:24.4072966Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:45:24.4134733Z With the provided path, there will be 1 file uploaded
+2026-11-30T22:45:24.4161321Z Artifact name is valid!
+2026-11-30T22:45:24.4161747Z Root directory input is valid!
+2026-11-30T22:45:24.7431327Z Beginning upload of artifact content to blob storage
+2026-11-30T22:45:24.7559923Z (node:10604) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-30T22:45:25.0414056Z Uploaded bytes 27424
+2026-11-30T22:45:25.1071578Z Finished uploading artifact content to blob storage!
+2026-11-30T22:45:25.1072327Z SHA256 digest of uploaded artifact zip is 5e119744dc77331fb33cf669944f0a2cf8b66fd7fdc26c485a35310cc6b77781
+2026-11-30T22:45:25.1073098Z Finalizing artifact upload
+2026-11-30T22:45:25.5900663Z Artifact docs-snippet-evidence.zip successfully finalized. Artifact ID 15431676603
+2026-11-30T22:45:25.5901305Z Artifact docs-snippet-evidence has been successfully uploaded! Final size is 27424 bytes. Artifact ID is 15431676603
+2026-11-30T22:45:25.5907148Z Artifact download URL: https://github.com/davidpovarsky/cherrilang.org/actions/runs/46529953201/artifacts/15431676603
+2026-11-30T22:45:25.6147933Z Post job cleanup.
+2026-11-30T22:45:25.7099919Z (node:10616) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:45:25.7100366Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:45:25.7251917Z Post job cleanup.
+2026-11-30T22:45:25.8120942Z (node:10624) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:45:25.8121657Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:45:25.8235733Z [command]/opt/hostedtoolcache/go/1.24.13/x64/bin/go env GOCACHE
+2026-11-30T22:45:25.8285870Z [command]/opt/hostedtoolcache/go/1.24.13/x64/bin/go env GOMODCACHE
+2026-11-30T22:45:25.8339085Z /home/runner/.cache/go-build
+2026-11-30T22:45:25.8356833Z /home/runner/go/pkg/mod
+2026-11-30T22:45:25.8365623Z Primary key was not generated. Please check the log messages above for more errors or information
+2026-11-30T22:45:25.8508877Z Post job cleanup.
+2026-11-30T22:45:25.9163638Z [command]/usr/bin/git version
+2026-11-30T22:45:25.9201134Z git version 2.56.1
+2026-11-30T22:45:25.9229186Z Temporarily overriding HOME='/home/runner/work/_temp/37de3152-330c-4cd9-ae70-fcc377164303' before making global git config changes
+2026-11-30T22:45:25.9229755Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-30T22:45:25.9233314Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cherrilang.org/cherrilang.org
+2026-11-30T22:45:25.9276589Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-30T22:45:25.9312509Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-30T22:45:25.9582744Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-30T22:45:25.9610439Z http.https://github.com/.extraheader
+2026-11-30T22:45:25.9619454Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-30T22:45:25.9657663Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-30T22:45:25.9931382Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-30T22:45:25.9961847Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-30T22:45:26.0313648Z Cleaning up orphan processes
+2026-11-30T22:45:26.0556846Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

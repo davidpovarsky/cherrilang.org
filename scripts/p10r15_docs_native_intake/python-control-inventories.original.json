@@ -1,0 +1,184 @@
+{
+  "reference": [
+    {
+      "class": "GeneratedReferenceContractTests",
+      "method": "test_actual_reference_is_accepted"
+    },
+    {
+      "class": "GeneratedReferenceContractTests",
+      "method": "test_exact_macro_identities_and_order"
+    },
+    {
+      "class": "GeneratedReferenceContractTests",
+      "method": "test_native_inventory_stays_exact"
+    },
+    {
+      "class": "GeneratedReferenceContractTests",
+      "method": "test_section_and_count_metadata"
+    },
+    {
+      "class": "GeneratedReferenceContractTests",
+      "method": "test_complete_three_way_bytes_are_required"
+    },
+    {
+      "class": "GeneratedReferenceContractTests",
+      "method": "test_original_frontmatter_is_required"
+    },
+    {
+      "class": "GeneratedTriggerReferenceContractTests",
+      "method": "test_complete_trigger_reference_matches_selected_catalog"
+    },
+    {
+      "class": "GeneratedTriggerReferenceContractTests",
+      "method": "test_trigger_identities_and_order_cannot_drift"
+    },
+    {
+      "class": "GeneratedTriggerReferenceContractTests",
+      "method": "test_trigger_fingerprint_cannot_be_dropped_duplicated_or_changed"
+    },
+    {
+      "class": "GeneratedTriggerReferenceContractTests",
+      "method": "test_trigger_bytes_and_frontmatter_remain_exact"
+    },
+    {
+      "class": "GeneratedTriggerReferenceContractTests",
+      "method": "test_trigger_capabilities_are_complete_and_bound"
+    },
+    {
+      "class": "GeneratedGoInventoryTests",
+      "method": "test_actual_fourteen_source_bound_identities"
+    },
+    {
+      "class": "GeneratedGoInventoryTests",
+      "method": "test_missing_scoped_child_rejected"
+    },
+    {
+      "class": "GeneratedGoInventoryTests",
+      "method": "test_foreign_scoped_child_rejected"
+    },
+    {
+      "class": "GeneratedGoInventoryTests",
+      "method": "test_duplicate_scoped_run_rejected"
+    },
+    {
+      "class": "GeneratedGoInventoryTests",
+      "method": "test_parent_cannot_pass_before_scoped_child"
+    },
+    {
+      "class": "CurrentGeneratedGoInventoryTests",
+      "method": "test_current_exact_seventeen_identities"
+    },
+    {
+      "class": "CurrentGeneratedGoInventoryTests",
+      "method": "test_historical_fourteen_cannot_satisfy_current_inventory"
+    },
+    {
+      "class": "CurrentGeneratedGoInventoryTests",
+      "method": "test_new_block_children_are_exact_and_ordered"
+    },
+    {
+      "class": "CurrentGeneratedGoInventoryTests",
+      "method": "test_new_block_child_failure_and_skip_rejected"
+    }
+  ],
+  "site": [
+    {
+      "diagnosticContains": "Default search includes a historical route",
+      "name": "historical-route-in-default-search"
+    },
+    {
+      "diagnosticContains": "Search result URL does not match its project-base route",
+      "name": "search-result-without-project-base"
+    },
+    {
+      "diagnosticContains": "Search client does not load and use the verified project URLs",
+      "name": "client-search-request-without-project-base"
+    },
+    {
+      "diagnosticContains": "Home page lacks its unique current-guide entry point",
+      "name": "missing-home-authoring-entry"
+    },
+    {
+      "diagnosticContains": "Built site is missing a unique page",
+      "name": "missing-home-image"
+    },
+    {
+      "diagnosticContains": "rendered action page lost canonical metadata",
+      "name": "damaged-canonical-action-fingerprint"
+    },
+    {
+      "diagnosticContains": "rendered trigger page lost canonical trigger metadata",
+      "name": "damaged-canonical-trigger-fingerprint"
+    },
+    {
+      "diagnosticContains": "rendered trigger page lost canonical trigger metadata",
+      "name": "missing-rendered-trigger-family"
+    },
+    {
+      "diagnosticContains": "trigger search index lost canonical trigger metadata",
+      "name": "missing-search-trigger-family"
+    }
+  ],
+  "smoke": [
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_valid_cache_reuses_verified_binary_without_rebuild"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_wrong_real_binary_rejected_even_with_matching_digest_receipt"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_corrupt_binary_digest_rejected_and_bytes_preserved"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_dirty_tracked_source_rejected_and_preserved"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_untracked_source_rejected_and_preserved"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_missing_receipt_does_not_rebuild_or_delete_binary"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_unmanaged_directory_is_not_deleted_or_modified"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_occupied_empty_directory_is_not_used"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_failed_fetch_cleans_only_the_owned_stage"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_actual_valid_check_and_native_plist"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_exact_invalid_diagnostic_and_no_output"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_executable_legacy_trigger_is_compiled_in_legacy_mode"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_named_legacy_uses_explicit_output_path"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_invalid_legacy_trigger_does_not_pass"
+    },
+    {
+      "class": "SmokeProductionTests",
+      "method": "test_wrong_expected_diagnostic_does_not_pass"
+    }
+  ]
+}

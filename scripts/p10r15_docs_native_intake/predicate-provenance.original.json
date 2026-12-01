@@ -1,0 +1,187 @@
+{
+  "exactDefinitions": [
+    {
+      "bytes": 57,
+      "name": "COMPILER_SHA",
+      "sha256": "15ac6a6ed8515aa41f7142278ddb2ef54623a14046352c9c9f6649d216ad8dab",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 63,
+      "name": "DOCS_ORIGIN",
+      "sha256": "dd15e5d3e563533b3dd7f140d78ceb875f298529cd9cd5ac8ec839e41c2eb80b",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 62,
+      "name": "PACKAGE",
+      "sha256": "de704df6c8ee2a06dc0540a4d1d06eec62dca6c6b327b978bbcfbe100d525954",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 219,
+      "name": "PARENTS",
+      "sha256": "799109bd5648935cb94712ca55f14e3f1d593fbb028aa9de92267b2b10180b03",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 316,
+      "name": "MUTATIONS",
+      "sha256": "6e4be4f19a70d88467aeb7b4311a6adfc6b956de2ec3453fbd81682c9b11b09f",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 91,
+      "name": "EXPECTED_TESTS",
+      "sha256": "2b9c97fc30c7ecdfe5264c5a29c382cd22253b8ec6c01f80d50f93205124d44a",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 46,
+      "name": "TEST_PATTERN",
+      "sha256": "ea26718191da81a1fcb185b493091788a73030592db78cc08efcf834bc393ce5",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 317,
+      "name": "EXPECTED_MACROS",
+      "sha256": "6f67fac1b8bef937189821bf558d32e29ed1af292e5913a101c85757b7396835",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 165,
+      "name": "FRONTMATTER",
+      "sha256": "a9e86c12c89206c6ae0e29e787c1faa29a9ec0d1c3d4ff706e5bcf488b460bfa",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 26,
+      "name": "MAX_LOG",
+      "sha256": "4edc59deb967655cc97608ba470d04ade27456b588f3a0274fc6918fd48ccda8",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 31,
+      "name": "MAX_REFERENCE",
+      "sha256": "7b56de31e775a88c39303f65d946f3627997ee5b82b78ee268016782d98796a2",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 424,
+      "name": "DOCS_FILES",
+      "sha256": "0f06df0697a8628c498e7ca812d0dd1d98981a991e96d2ca655415e4768b491d",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 342,
+      "name": "COMPILER_FILES",
+      "sha256": "dd4ed4dded75c6b6eba29b5b342d0e2e42b9814cfbe4cd7010215f87dc5a72b9",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 90,
+      "name": "require",
+      "sha256": "07aea090f1e0ffe029e693d88420d601dd716fbf051fb282a0b180d358f98992",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 284,
+      "name": "utc",
+      "sha256": "5d48a35f1e05cadf16b75077fe7984bd565fb1e6209d811ad59fa39fbdbde54e",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 360,
+      "name": "strict_json",
+      "sha256": "b43111b01cb250b2472673d2bd49225a49112348f5fd2e6159c91cb0a9c9d34d",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 109,
+      "name": "encoded",
+      "sha256": "92c0b3a9733b7f03ba3dbe0fc28db1ff52993894e7249a5d1f70768f2197b1c8",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 2978,
+      "name": "_verify_go_events",
+      "sha256": "36489e01a7439029d6950044beb18311e48753b4cad08c3338a2ed2792769fb6",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 178,
+      "name": "verify_go_events",
+      "sha256": "8f722654fc8fb5d1d29f609390aa6c31d566470c89fc086beba246ef6e9d5765",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 1205,
+      "name": "verify_reference",
+      "sha256": "d88a3fc7bda373fb2afb89c9968b02e7af89e22bdc323578ef51392f7139a717",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 182,
+      "name": "TRIGGER_FRONTMATTER",
+      "sha256": "32fb8e038bdb1b403457af5403e3cd9313e56ec94c5ce34d26b6b10d0c91b7ad",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 2071,
+      "name": "verify_trigger_reference",
+      "sha256": "57e0ca68f200f6fb7850062c31aa7737a937d887b1bc71ec02ab85eaaf71ba1c",
+      "sourcePath": "scripts/verify_generated_reference.py"
+    },
+    {
+      "bytes": 1499,
+      "name": "PageText",
+      "sha256": "1bc47cabbc889a5530761ccfd20bc5ff54d58e23d5ac9dbffbc3e0a11738d30c",
+      "sourcePath": "scripts/verify_site_artifacts.py"
+    },
+    {
+      "bytes": 74,
+      "name": "sha256",
+      "sha256": "16b8075b12c79ac8cbf2f9156fa7a2214f171a5c24fbecb77d46e3f5bd87fce6",
+      "sourcePath": "scripts/verify_site_artifacts.py"
+    },
+    {
+      "bytes": 324,
+      "name": "built_page",
+      "sha256": "db7ceda296592adbfdaebb347c7bcf33d66ae72b5aa865bb6e9c11b99b4932a0",
+      "sourcePath": "scripts/verify_site_artifacts.py"
+    },
+    {
+      "bytes": 115,
+      "name": "inspect_page",
+      "sha256": "7ba942b42835a39ec00cc1f6b31eb2d2c5bf945129471d2a34f9ba2711b63c9b",
+      "sourcePath": "scripts/verify_site_artifacts.py"
+    },
+    {
+      "bytes": 4747,
+      "name": "verify_current_entry_points",
+      "sha256": "9f9d28938acf2a27a374fe134e09cbf8191a4dc21d5b6b1e587c0badff52d4f2",
+      "sourcePath": "scripts/verify_site_artifacts.py"
+    },
+    {
+      "bytes": 2431,
+      "name": "verify_trigger_page",
+      "sha256": "ac803c1a49ddd52ee61d0c517e171ca58c82250f524030527d0beed5a82843fe",
+      "sourcePath": "scripts/verify_site_artifacts.py"
+    }
+  ],
+  "executions": 0,
+  "producerImport": false,
+  "schema": "cherri-docs-pure-predicate-extraction/1",
+  "siteAdapterOperations": [
+    {
+      "after": "def verify_site_original_bytes(site, root, docs_source_state, baseurl=\"/cherrilang.org\"):",
+      "before": "def verify(site, root, baseurl=\"/cherrilang.org\"):"
+    },
+    {
+      "after": "    # NEW file-only ingress: the native producer's preserved HEAD/status facts\n    # are joined by intake.py; no subprocess result is fabricated or executed.\n    require(docs_source_state[\"head\"] == \"da6abe06b37a98de7aabf2d4c33c157d7ef32b40\"\n            and docs_source_state[\"clean\"] is True, \"original Docs source facts differ\")\n    docs_commit = docs_source_state[\"head\"]",
+      "before": "    docs_commit = subprocess.check_output(\n        [\"git\", \"rev-parse\", \"HEAD\"], cwd=root, text=True\n    ).strip()\n    dirty = subprocess.check_output(\n        [\"git\", \"status\", \"--porcelain\", \"--untracked-files=normal\"], cwd=root, text=True\n    ).strip()\n    if dirty:\n        raise RuntimeError(\"Site build changed the source checkout: \" + dirty)"
+    }
+  ],
+  "source": "da6abe06b37a98de7aabf2d4c33c157d7ef32b40",
+  "wholeFunctionInverse": true
+}

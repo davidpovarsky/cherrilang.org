@@ -1,0 +1,55 @@
+name: Preserve and inspect exact current Docs CI originals
+on:
+  create:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  current-docs-original-intake:
+    if: ${{ github.event.ref_type == 'branch' && github.event.ref == 'probe/cherri-p10r15-docs-ci-originals-da6-20261130' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Checkout exact custody controller
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: controller
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Set up Python 3.12 for original-byte readers
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Acquire original generator artifact once
+        timeout-minutes: 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I -B controller/scripts/p10r15_original_artifact_acquisition.py generator
+      - name: Acquire original snippet artifact once
+        timeout-minutes: 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I -B controller/scripts/p10r15_original_artifact_acquisition.py snippet
+      - name: Acquire original built-site artifact once
+        timeout-minutes: 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I -B controller/scripts/p10r15_original_artifact_acquisition.py site
+      - name: Inspect all original bytes without replay
+        timeout-minutes: 6
+        run: >-
+          python3 -I -B controller/scripts/p10r15_docs_native_intake/intake.py
+          --binding controller/scripts/p10r15_docs_native_intake/binding.original.json
+          2af111ef392295390d244abf07b5a06e657d231214035621ea686e30cf8cffa4
+      - name: Retain complete original acquisition and intake evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: docs-current-original-intake-da6-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/cherri-docs-ci-originals-da6-20261130
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 6

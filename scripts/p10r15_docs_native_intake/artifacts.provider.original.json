@@ -1,0 +1,70 @@
+{
+  "content": [
+    {
+      "text": "Action completed.",
+      "type": "text"
+    }
+  ],
+  "isError": false,
+  "structuredContent": {
+    "artifacts": [
+      {
+        "archive_download_url": "https://api.github.com/repos/davidpovarsky/cherrilang.org/actions/artifacts/15432535156/zip",
+        "created_at": "2026-11-30T22:45:24Z",
+        "digest": "sha256:2979c0c60e6d84d8ff300ee38562e3ef3de0f161726aa94901923658a1690afa",
+        "expired": false,
+        "expires_at": "2027-02-28T22:43:52Z",
+        "id": 15432535156,
+        "name": "docs-generator-evidence",
+        "size_in_bytes": 780752,
+        "updated_at": "2026-11-30T22:45:24Z",
+        "url": "https://api.github.com/repos/davidpovarsky/cherrilang.org/actions/artifacts/15432535156",
+        "workflow_run": {
+          "head_branch": "agent/cherri-p10r15-docs-10fb71d-20261130",
+          "head_repository_id": 1346335549,
+          "head_sha": "da6abe06b37a98de7aabf2d4c33c157d7ef32b40",
+          "id": 46529953201,
+          "repository_id": 1346335549
+        }
+      },
+      {
+        "archive_download_url": "https://api.github.com/repos/davidpovarsky/cherrilang.org/actions/artifacts/15432020725/zip",
+        "created_at": "2026-11-30T22:44:31Z",
+        "digest": "sha256:6ae4147d4ef7a25df0ae78f591ff6b8eebf229921621541c5421c6e04901c734",
+        "expired": false,
+        "expires_at": "2027-02-28T22:43:52Z",
+        "id": 15432020725,
+        "name": "docs-built-site",
+        "size_in_bytes": 7431586,
+        "updated_at": "2026-11-30T22:44:31Z",
+        "url": "https://api.github.com/repos/davidpovarsky/cherrilang.org/actions/artifacts/15432020725",
+        "workflow_run": {
+          "head_branch": "agent/cherri-p10r15-docs-10fb71d-20261130",
+          "head_repository_id": 1346335549,
+          "head_sha": "da6abe06b37a98de7aabf2d4c33c157d7ef32b40",
+          "id": 46529953201,
+          "repository_id": 1346335549
+        }
+      },
+      {
+        "archive_download_url": "https://api.github.com/repos/davidpovarsky/cherrilang.org/actions/artifacts/15431676603/zip",
+        "created_at": "2026-11-30T22:45:25Z",
+        "digest": "sha256:5e119744dc77331fb33cf669944f0a2cf8b66fd7fdc26c485a35310cc6b77781",
+        "expired": false,
+        "expires_at": "2027-02-28T22:43:52Z",
+        "id": 15431676603,
+        "name": "docs-snippet-evidence",
+        "size_in_bytes": 27424,
+        "updated_at": "2026-11-30T22:45:25Z",
+        "url": "https://api.github.com/repos/davidpovarsky/cherrilang.org/actions/artifacts/15431676603",
+        "workflow_run": {
+          "head_branch": "agent/cherri-p10r15-docs-10fb71d-20261130",
+          "head_repository_id": 1346335549,
+          "head_sha": "da6abe06b37a98de7aabf2d4c33c157d7ef32b40",
+          "id": 46529953201,
+          "repository_id": 1346335549
+        }
+      }
+    ]
+  }
+}
