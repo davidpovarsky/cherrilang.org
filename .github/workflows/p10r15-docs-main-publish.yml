@@ -1,0 +1,51 @@
+name: P10R15 Publish Qualified Docs Main
+"on": create
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cherri-p10r15-docs-main-e3372281-20261202
+  cancel-in-progress: false
+
+jobs:
+  publish-docs-main:
+    if: >-
+      github.repository == 'davidpovarsky/cherrilang.org' &&
+      github.event_name == 'create' &&
+      github.event.ref_type == 'branch' &&
+      github.event.ref == 'probe/cherri-p10r15-docs-main-e3372281-20261202' &&
+      github.ref == 'refs/heads/probe/cherri-p10r15-docs-main-e3372281-20261202' &&
+      github.run_attempt == '1'
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    steps:
+      - name: Check out the exact event controller
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          path: controller
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check out the exact qualified documentation
+        uses: actions/checkout@v6
+        with:
+          ref: e33722811293fb478ee3ba13ef9b898311599e0e
+          path: producer
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Publish the one qualified Docs main fast-forward
+        timeout-minutes: 7
+        run: /usr/bin/python3 -I -B controller/tools/ci/docs_main_publish/publish.py
+
+      - name: Retain original publication evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: docs-main-publication-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/cherri-docs-main-publish-${{ github.run_id }}-1/evidence
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
