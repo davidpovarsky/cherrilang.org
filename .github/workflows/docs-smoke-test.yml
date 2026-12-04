@@ -60,6 +60,9 @@ jobs:
           --output-dir "$RUNNER_TEMP/cherri-docs-generation"
 
       - name: Verify exact reference inventory and causal corruption controls
+        env:
+          CHERRI_ACTION_CATALOG_FIXTURE: ${{ runner.temp }}/cherri-docs-generation/action-catalog.stdout.original
+          CHERRI_CAPABILITIES_FIXTURE: ${{ runner.temp }}/cherri-docs-generation/trigger-capabilities.stdout.original
         run: python3 scripts/test_generated_reference_contract.py
 
       - name: Retain generator originals and source receipts
