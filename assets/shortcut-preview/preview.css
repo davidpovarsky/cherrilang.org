@@ -1,0 +1,45 @@
+:root {
+  color-scheme: light;
+  --preview-accent: #b62c54;
+  --preview-border: #d7d7dc;
+  --preview-muted: #595963;
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: #232329;
+  font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.preview-shell { max-width: 72rem; margin: 0 auto; padding: 1rem; }
+.preview-shell h1 { margin: 0 0 .4rem; font-size: 1.65rem; font-weight: 650; }
+.preview-introduction { margin: .3rem 0 1rem; }
+.preview-toolbar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .75rem; }
+.preview-toolbar label { display: block; font-weight: 600; margin-bottom: .3rem; }
+.preview-file-control { flex: 1 1 18rem; min-width: 0; }
+.preview-file-control input { display: block; max-width: 100%; width: 100%; min-height: 44px; font: inherit; }
+.preview-toolbar button, .preview-toolbar select, .preview-file-control input::file-selector-button {
+  min-height: 44px; border: 1px solid var(--preview-border); border-radius: .5rem;
+  background: #fff; color: #232329; padding: .55rem .8rem; font: inherit;
+}
+.preview-toolbar button, .preview-file-control input::file-selector-button { cursor: pointer; }
+.preview-toolbar button:hover, .preview-file-control input::file-selector-button:hover { background: #f3f3f6; }
+.preview-toolbar button:focus-visible, .preview-toolbar select:focus-visible,
+.preview-file-control input:focus-visible, .preview-shell a:focus-visible,
+.preview-shell summary:focus-visible { outline: 3px solid var(--preview-accent); outline-offset: 3px; }
+.preview-help, .preview-attribution { color: var(--preview-muted); font-size: .9rem; }
+#preview-status { min-height: 1.5em; margin: .5rem 0; }
+#preview-error { color: #992443; background: #fff0f3; padding: .75rem; border-radius: .5rem; }
+#example-source { border: 1px solid var(--preview-border); border-radius: .5rem; margin: .75rem 0 1rem; padding: .75rem; }
+#example-source summary { cursor: pointer; font-weight: 600; }
+#example-source pre { margin: .75rem 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem; }
+.preview-downloads { display: flex; flex-wrap: wrap; gap: .75rem 1rem; margin: .5rem 0 0; }
+.preview-shell a { color: var(--preview-accent); text-decoration: underline; }
+#shortcut-preview { max-width: 100%; min-height: 10rem; }
+.preview-attribution { margin-top: 1.5rem; }
+[hidden] { display: none !important; }
+@media (max-width: 480px) {
+  .preview-shell { padding: .75rem; }
+  .preview-file-control { flex-basis: 100%; }
+  .preview-direction-control { flex: 1 1 11rem; }
+  .preview-direction-control select { width: 100%; }
+}

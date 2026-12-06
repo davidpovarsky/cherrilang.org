@@ -1,0 +1,15 @@
+# Shared Shortcut Preview website consumer
+
+The maintained V2 guide now has a Preview navigation link, a real local-file viewer and a nested Hebrew example generated once by the exact current compiler. The original shared renderer supplies the action cards, groups, parameters, Details and Variables panels. A same-origin standalone document keeps its stylesheet separate from the documentation theme. The native SwiftUI editor is unchanged.
+
+The source and unsigned example are hash-bound before loading. Local file selection uses the original byte/file loader; cancellation protects a newer selection from a late example request. Clear releases the existing mount and creates one new preview. Invalid files or mismatched example source leave the current valid document visible. File contents are not uploaded. Controls include explicit text direction and visible loading/error states.
+
+## Actual qualification
+
+Six new website cases passed against the accepted PR34 package: current-compiler example and panels; binary file plus invalid-file retention; file selection superseding a pending example; clear cancelling and remounting; 390-pixel RTL touch/keyboard controls; and mismatched-source rejection. The actual 63 recorded requests were same-origin GET, with no page or console errors. These six host-boundary cases remain retained.
+
+Visual inspection then exposed two current V2 carrier display bugs and lost inline-reference navigation in the original shared renderer. They were corrected in source b88415de, preserving the original compiler sample, all unknown-value safeguards and the exact stylesheet. The actual new package was adopted here. One repeated example case was extended to verify the corrected labels, condition and real pointer navigation into the original producer action; it passed with the complete current source pins unchanged. This repeated identity is not counted as a seventh website case. See the shared renderer's separate bounded qualification for its causal failures and selected four cases.
+
+`qualification.json` binds source commits, package, browser and original receipts. The current sample fixture is public and unsigned; its source and compiler output are unchanged. Browser observations are web observations. They do not establish native Swift rendering, Apple Shortcuts execution, Accessibility observations on a device, signatures or release acceptance. Complete site build and publication are the separate documentation integration gate.
+
+To run the finite consumer check locally, set `PREVIEW_SITE_ROOT`, a new `PREVIEW_EVIDENCE` directory, `PLAYWRIGHT_MODULE`, `CHROMIUM_EXECUTABLE` and `PREVIEW_BINARY_FIXTURE`, then run `node scripts/test_preview_consumer.mjs`. The binary fixture is a binary-plist serialization of the included original `assets/shortcut-preview/sample.shortcut` using Python plistlib; it requires no additional compiler invocation. The test serves the actual files below `/cherrilang.org/` to exercise the configured base path. `PREVIEW_CASES` selects named cases for a concrete continuation.

@@ -1,0 +1,187 @@
+{
+  "browserBinarySHA256": "24eb0a14de64ab0c9c2e283a5512ca817db64af8fd853cdb4d818f19a8e23b9b",
+  "browserVersion": "159.0.8154.6",
+  "consoleErrors": [],
+  "currentConsumerReceiptSHA256": "8aa2360647576e756f81c0012abd140bae80802930ea1529cfc1a40945e6587f",
+  "currentInputsUnchanged": true,
+  "currentPackageRepeatedCase": [
+    {
+      "completedUTC": "2026-12-06T19:00:23.201Z",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "inlineSourceIndex": "2",
+      "name": "example/source-and-current-compiler-panels",
+      "sourceSHA256": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf",
+      "startedUTC": "2026-12-06T19:00:21.884Z",
+      "status": "PASS"
+    }
+  ],
+  "currentSourcePins": {
+    "_includes/header_custom.html": "64749c887aec93676cb7200bca0618dd365df1b8eee709f881609515d19a3a49",
+    "assets/shortcut-preview/index.html": "c7a255444ddf5345f6759012da164b86e49ace68bf2113229afb482219b9203c",
+    "assets/shortcut-preview/preview.css": "48360cf76139c926eb00240fdeb84870878ddfe741442c5463c254c2e9545f0b",
+    "assets/shortcut-preview/preview.js": "8677182d4e1b74ee10e73cc1b5a586a3c65bf06c0a21a34989b151e88e95c907",
+    "assets/shortcut-preview/sample-provenance.json": "759114c284f87e47359ad9e611fbc51c4dbef7d13869263f31f006dc701adb01",
+    "assets/shortcut-preview/sample.cherri": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf",
+    "assets/shortcut-preview/sample.shortcut": "46da30bf92cd2b9dc58993bc6be3ee5cf4048e1c074ce2c4d69c29d04c44f522",
+    "assets/vendor/preview-shortcut/b88415de/LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+    "assets/vendor/preview-shortcut/b88415de/main.css": "771c5bf3d7c08026e96c86ff24ba3af94cdc20c4d630687a0dd3fa81f3b0384a",
+    "assets/vendor/preview-shortcut/b88415de/main.mjs": "f28ea3b3e10a6b5c416966bfa0d53e9720a991ce9892625485632519065e3b8b",
+    "assets/vendor/preview-shortcut/b88415de/provenance.json": "30e51dd07883a0614ba4e0c78b068cad4edbde96a525bf7a5d5bea30311da34f",
+    "fork-language/preview.md": "5cdef0b810868d96554669279e94331a9bed3734f4ef5702109ddc99dec8ada7",
+    "scripts/test_preview_consumer.mjs": "6d4e8fbc1cd4dcfc9917b427811d99e9c3137117974b8a985c9e031751eae08a"
+  },
+  "distinctWebsiteCases": 6,
+  "documentationBase": "9b0a27e7d1cb67f5cc2771343e233c9fb320ba61",
+  "fullSiteBuild": "owned separately by final documentation integration",
+  "initialCases": [
+    {
+      "completedUTC": "2026-12-06T18:44:59.876Z",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "example/source-and-current-compiler-panels",
+      "sourceSHA256": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf",
+      "startedUTC": "2026-12-06T18:44:58.843Z",
+      "status": "PASS"
+    },
+    {
+      "completedUTC": "2026-12-06T18:45:00.580Z",
+      "error": "This file could not be read. Choose an unsigned Shortcut, XML or binary plist, or JSON file.",
+      "name": "file/binary-selection-and-invalid-retention",
+      "retainedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "startedUTC": "2026-12-06T18:44:59.890Z",
+      "status": "PASS"
+    },
+    {
+      "completedUTC": "2026-12-06T18:45:01.254Z",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "ownership/selected-file-supersedes-pending-example",
+      "startedUTC": "2026-12-06T18:45:00.589Z",
+      "status": "PASS"
+    },
+    {
+      "completedUTC": "2026-12-06T18:45:01.930Z",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "name": "ownership/clear-cancels-pending-example-and-remounts",
+      "startedUTC": "2026-12-06T18:45:01.260Z",
+      "status": "PASS"
+    },
+    {
+      "completedUTC": "2026-12-06T18:45:02.931Z",
+      "layout": {
+        "controls": [
+          {
+            "height": 44,
+            "id": "shortcut-file"
+          },
+          {
+            "height": 44,
+            "id": "load-example"
+          },
+          {
+            "height": 44,
+            "id": "clear-preview"
+          },
+          {
+            "height": 44,
+            "id": "text-direction"
+          }
+        ],
+        "scrollWidth": 390,
+        "width": 390
+      },
+      "name": "mobile/rtl-touch-and-keyboard-controls",
+      "startedUTC": "2026-12-06T18:45:01.940Z",
+      "status": "PASS"
+    },
+    {
+      "completedUTC": "2026-12-06T18:45:03.599Z",
+      "error": "The example could not be loaded. You can still open a local file.",
+      "name": "source/tampered-example-preserves-selected-document",
+      "startedUTC": "2026-12-06T18:45:02.941Z",
+      "status": "PASS"
+    }
+  ],
+  "initialConsumerReceiptSHA256": "5793115680a32095811a7f5ff0aca9e04704bf920faafc203810e61433d51f7a",
+  "initialRequestCount": 63,
+  "initialRequestsAllSameOriginGET": true,
+  "initialSourceCommit": "9480ea4744a1b2b2357f9a54965c16693098696f",
+  "nativeRuntimeInvocations": 0,
+  "pageErrors": [],
+  "publishedSiteAcceptance": "pending",
+  "rendererPackageSHA256": "b0f7e64ff76d646dcae2a2dc3a5b1d74cf077762fb883de2566504fe793e2df3",
+  "rendererSourceCommit": "b88415de42ef1490138e460fd24dc8c77d1caf8a",
+  "runtimeSourceCommit": "4efe03a634b9924304e1ec09f214ee8a9489edb9",
+  "sample": {
+    "actionCount": 11,
+    "compilerBinarySHA256": "93bc675cb80bddc59a8142b0f287a9333e05789386b4ee51b502f15d68af5a75",
+    "compilerCommit": "a3b2e5a63a688ad7792deab59c32795f87f25dab",
+    "dialect": "v2",
+    "name": "Hello in two languages",
+    "nativeRuntimeInvocations": 0,
+    "schema": "cherri-site-preview-sample/1",
+    "shortcutSHA256": "46da30bf92cd2b9dc58993bc6be3ee5cf4048e1c074ce2c4d69c29d04c44f522",
+    "signed": false,
+    "sourceSHA256": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf"
+  },
+  "sampleProcessReceiptSHA256": "efb90842b7de5d09558e475b3b0972a20e47867c6df7f1a8225b5ae72611cc16",
+  "schema": "cherri-site-preview-qualification/1"
+}

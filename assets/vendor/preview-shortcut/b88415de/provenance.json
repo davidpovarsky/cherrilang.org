@@ -1,0 +1,27 @@
+{
+  "acceptedBaseCommit": "b2158292c0c073d74beb91a00797ab023aff7b1c",
+  "files": {
+    "LICENSE": {
+      "bytes": 1070,
+      "sha256": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
+    },
+    "main.css": {
+      "bytes": 2785214,
+      "sha256": "771c5bf3d7c08026e96c86ff24ba3af94cdc20c4d630687a0dd3fa81f3b0384a"
+    },
+    "main.mjs": {
+      "bytes": 1054147,
+      "sha256": "f28ea3b3e10a6b5c416966bfa0d53e9720a991ce9892625485632519065e3b8b"
+    }
+  },
+  "license": "MIT",
+  "navigationCaseReceiptSHA256": "a26788d5401c455a6f945ffc25d7221255c0d05e655f52ac80906b31a30c5b17",
+  "package": "preview-shortcut-1.3.4.tgz",
+  "packageSHA256": "b0f7e64ff76d646dcae2a2dc3a5b1d74cf077762fb883de2566504fe793e2df3",
+  "priorAcceptedPackageSHA256": "d178a5ad9f97e65f5c4bc2024779ba152e7b9bea56403e8225709fd42477ba92",
+  "priorPeerReceiptSHA256": "c2c28f428af8c8eba0f34966ba29a3aa8c69529d48f497af3eb6e56b588c1408",
+  "repository": "https://github.com/davidpovarsky/preview-shortcut",
+  "schema": "cherri-site-preview-vendor/1",
+  "sourceCommit": "b88415de42ef1490138e460fd24dc8c77d1caf8a",
+  "valueCaseReceiptSHA256": "7909305a60d56b7d783d77fd24870f952b465940ca6caa4ac97faac3d727849c"
+}

@@ -116,3 +116,12 @@ Older completed/superseded items that still have historical value.
 
 - Bind both original documentation producers to exact compiler `a3b2e5a63a688ad7792deab59c32795f87f25dab` and preserve the accepted D3 documentation lineage. Refresh the complete generated action reference to 634 catalog entries, with compiler macros kept separate. The trigger reference remains byte-identical to the canonical compiler source.
 - The original complete catalog compiler gate passed all 634 entries in Legacy, V2, identifier validation, parameter contracts, decompilation and structural round-trip. Current documentation/snippet/site qualification and the synchronized Skill manifest remain distinct follow-up gates; this source commit does not claim publication or Apple runtime acceptance.
+
+
+## 2026-12-06 — Shared Preview website consumer
+
+- Add a reachable V2 Preview page and a standalone local-file viewer using the unchanged, accepted preview-shortcut PR34 package at b2158292. A same-origin document contains the original bundled styles; the native SwiftUI editor remains outside this website integration.
+- Bind the nested Repeat/If Hebrew example to the exact current compiler a3b2e5a6 and its single unsigned output. Compare source/output hashes before rendering the example; use the original byte/file loaders with request cancellation and clear/reload ownership.
+- The package retains its MIT license and exact artifact provenance. New website consumer browser qualification and the complete final-site build are separate gates; no Apple execution, native Inspector acceptance or publication is inferred from this source commit.
+
+- Actual consumer review found and repaired two current V2 carriers and a lost inline-reference listener in the original shared renderer. Adopt the exact b88415de package; keep the original sample and stylesheet unchanged. Source-only display and native Swift presentation remain distinct.
