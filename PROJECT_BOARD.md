@@ -123,3 +123,5 @@ Older completed/superseded items that still have historical value.
 - Add a reachable V2 Preview page and a standalone local-file viewer using the unchanged, accepted preview-shortcut PR34 package at b2158292. A same-origin document contains the original bundled styles; the native SwiftUI editor remains outside this website integration.
 - Bind the nested Repeat/If Hebrew example to the exact current compiler a3b2e5a6 and its single unsigned output. Compare source/output hashes before rendering the example; use the original byte/file loaders with request cancellation and clear/reload ownership.
 - The package retains its MIT license and exact artifact provenance. New website consumer browser qualification and the complete final-site build are separate gates; no Apple execution, native Inspector acceptance or publication is inferred from this source commit.
+
+- Actual consumer review found and repaired two current V2 carriers and a lost inline-reference listener in the original shared renderer. Adopt the exact b88415de package; keep the original sample and stylesheet unchanged. Source-only display and native Swift presentation remain distinct.

@@ -22,10 +22,10 @@ const sourcePaths = [
   'assets/shortcut-preview/index.html', 'assets/shortcut-preview/preview.js',
   'assets/shortcut-preview/preview.css', 'assets/shortcut-preview/sample.cherri',
   'assets/shortcut-preview/sample.shortcut', 'assets/shortcut-preview/sample-provenance.json',
-  'assets/vendor/preview-shortcut/b2158292/main.mjs',
-  'assets/vendor/preview-shortcut/b2158292/main.css',
-  'assets/vendor/preview-shortcut/b2158292/LICENSE',
-  'assets/vendor/preview-shortcut/b2158292/provenance.json',
+  'assets/vendor/preview-shortcut/b88415de/main.mjs',
+  'assets/vendor/preview-shortcut/b88415de/main.css',
+  'assets/vendor/preview-shortcut/b88415de/LICENSE',
+  'assets/vendor/preview-shortcut/b88415de/provenance.json',
   'scripts/test_preview_consumer.mjs',
 ];
 const pins = () => Object.fromEntries(sourcePaths.map(path => [path, sha(readFileSync(resolve(root, path)))]));
@@ -141,6 +141,12 @@ const caseDefinitions = [
     assert.equal(await variables.evaluate(node => node === document.activeElement), true);
     record.indices = await indices(page);
     record.sourceSHA256 = sha(Buffer.from(await page.locator('#example-code').textContent()));
+    const outputReference = page.locator('#shortcut-preview .card[data-action-index="3"] .sp-variable-value');
+    assert.equal(await outputReference.locator(':scope > div:last-child').textContent(), 'Action Output');
+    assert.equal(await page.locator('#shortcut-preview .card[data-action-index="4"] .sp-raw-value').count(), 0);
+    await outputReference.click();
+    record.inlineSourceIndex = await page.evaluate(() => document.activeElement.getAttribute('data-action-index'));
+    assert.equal(record.inlineSourceIndex, '2');
     await page.screenshot({path: resolve(output, 'example-desktop.png'), fullPage: true});
   }],
   ['file/binary-selection-and-invalid-retention', async (page, record) => {

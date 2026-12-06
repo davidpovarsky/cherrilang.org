@@ -1,4 +1,4 @@
-import {ShortcutPreview} from '../vendor/preview-shortcut/b2158292/main.mjs';
+import {ShortcutPreview} from '../vendor/preview-shortcut/b88415de/main.mjs';
 
 const fileInput = document.querySelector('#shortcut-file');
 const exampleButton = document.querySelector('#load-example');

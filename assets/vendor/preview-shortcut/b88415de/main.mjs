@@ -250,7 +250,7 @@ function C(e, t) {
 		}
 	} else if (t.Variable) {
 		let a = t.Variable?.Value;
-		if (Object.keys(t).some((e) => e !== "Variable") || !l(t.Variable)) {
+		if (Object.keys(t).some((e) => e !== "Variable" && e !== "Type") || Object.prototype.hasOwnProperty.call(t, "Type") && t.Type !== "Variable" || !l(t.Variable)) {
 			w(e, t);
 			return;
 		}
@@ -310,7 +310,7 @@ function O(e, t, n, i, a) {
 				t = "Device Details";
 				break;
 			case "ActionOutput":
-				if (o = "wand_stars", i) {
+				if (t ??= "Action Output", o = "wand_stars", i) {
 					let e = Gn(i);
 					e?.icon && (o = e.icon), e?.background && (l.style.backgroundColor = e?.background);
 				}
@@ -2489,8 +2489,10 @@ function B(e, ...t) {
 		let n = document.createElement("div");
 		n.style.display = "flex", n.style.gap = "0.3rem 0.5rem", n.style.alignItems = "center", n.style.flexWrap = "wrap", e.title && n.appendChild(a), n.append(...t), i.appendChild(n);
 	} else e.title && i.appendChild(a);
-	let o = tr(r, i.innerHTML);
-	return o.classList.add("action-header"), o;
+	let o = document.createElement("div");
+	o.className = "item-title", o.append(...i.childNodes);
+	let s = tr(r, o);
+	return s.classList.add("action-header"), s;
 }
 function Xn(...e) {
 	let t = document.createElement("div");
