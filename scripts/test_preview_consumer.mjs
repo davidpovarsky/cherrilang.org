@@ -22,10 +22,10 @@ const sourcePaths = [
   'assets/shortcut-preview/index.html', 'assets/shortcut-preview/preview.js',
   'assets/shortcut-preview/preview.css', 'assets/shortcut-preview/sample.cherri',
   'assets/shortcut-preview/sample.shortcut', 'assets/shortcut-preview/sample-provenance.json',
-  'assets/vendor/preview-shortcut/b88415de/main.mjs',
-  'assets/vendor/preview-shortcut/b88415de/main.css',
-  'assets/vendor/preview-shortcut/b88415de/LICENSE',
-  'assets/vendor/preview-shortcut/b88415de/provenance.json',
+  'assets/vendor/preview-shortcut/e75798ab/main.mjs',
+  'assets/vendor/preview-shortcut/e75798ab/main.css',
+  'assets/vendor/preview-shortcut/e75798ab/LICENSE',
+  'assets/vendor/preview-shortcut/e75798ab/provenance.json',
   'scripts/test_preview_consumer.mjs',
 ];
 const pins = () => Object.fromEntries(sourcePaths.map(path => [path, sha(readFileSync(resolve(root, path)))]));

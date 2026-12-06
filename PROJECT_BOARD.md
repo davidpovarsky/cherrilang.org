@@ -125,3 +125,10 @@ Older completed/superseded items that still have historical value.
 - The package retains its MIT license and exact artifact provenance. New website consumer browser qualification and the complete final-site build are separate gates; no Apple execution, native Inspector acceptance or publication is inferred from this source commit.
 
 - Actual consumer review found and repaired two current V2 carriers and a lost inline-reference listener in the original shared renderer. Adopt the exact b88415de package; keep the original sample and stylesheet unchanged. Source-only display and native Swift presentation remain distinct.
+
+
+## 2026-12-07 — Current catalog and shared Preview consumer
+
+- Bind both original documentation producers and the source-bound nested Hebrew example to compiler 4939c84014eb165ad7a47847ea970c74a604e0bd. Copy the complete canonical action and trigger references with the existing frontmatter; preserve all generator checks and corruption controls.
+- Adopt the independently reviewed shared Preview package at e75798ab / delivery 7e9046fd. Explicit empty text retains its actual value; missing values retain the original placeholder behavior. Keep the prior immutable package and unchanged stylesheet/license.
+- Current generated-reference, executable snippet, rendered-site, browser consumer and coherent Skill tuple qualification remain distinct gates. This source commit does not claim publication, Apple runtime, Inspector acceptance or full project completion.

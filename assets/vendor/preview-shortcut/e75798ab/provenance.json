@@ -1,0 +1,25 @@
+{
+  "acceptedBaseCommit": "b9e13793999165253e39be7f918b5d4dadf0eb75",
+  "deliveryCommit": "7e9046fdb589e9fd2a53dbfda4c96b5cdb1e9287",
+  "files": {
+    "LICENSE": {
+      "bytes": 1070,
+      "sha256": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
+    },
+    "main.css": {
+      "bytes": 2785214,
+      "sha256": "771c5bf3d7c08026e96c86ff24ba3af94cdc20c4d630687a0dd3fa81f3b0384a"
+    },
+    "main.mjs": {
+      "bytes": 1058879,
+      "sha256": "8767171ddcb68d5f750745d0c9884870267493cbe8b64273d65f60fcf6d10ac8"
+    }
+  },
+  "license": "MIT",
+  "package": "preview-shortcut-1.3.4.tgz",
+  "packageSHA256": "641445b2e28234965ff49ea02d02ab54b335899298690ab5836b4e5ac476350e",
+  "peerReviewReceiptSHA256": "04759245c3d1a7f83ac4f4d3b2ea1cfd58a39f4a5c9852e7c244fa0299104f0e",
+  "repository": "https://github.com/davidpovarsky/preview-shortcut",
+  "schema": "cherri-site-preview-vendor/1",
+  "sourceCommit": "e75798ab4b1a40593b95e1c39a3b5bd8cac4bd19"
+}

@@ -10,8 +10,8 @@ permalink: /fork-language/actions
 
 **Language Version:** 2.0  
 **Catalog Schema:** 3.0  
-**Schema Fingerprint:** `dd56e663d7dfeabf523b9dcf1752a2e69bdcdb856419e985ea2942db0236a384`  
-**Total Actions:** 634  
+**Schema Fingerprint:** `2a7d20c2295d1c82996fd8fbe6d303d6824a63edf05a3c139c8d09ae29eb80cc`  
+**Total Actions:** 674  
 
 This documentation is generated automatically from the canonical Cherri v2 ActionSchema registry.
 
@@ -23,7 +23,7 @@ This documentation is generated automatically from the canonical Cherri v2 Actio
 - [Contacts](#module-contacts) (4 actions)
 - [Controlflow](#module-controlflow) (7 actions)
 - [Device](#module-device) (45 actions)
-- [Documents](#module-documents) (30 actions)
+- [Documents](#module-documents) (47 actions)
 - [General](#module-general) (446 actions)
 - [Intelligence](#module-intelligence) (1 actions)
 - [Location](#module-location) (4 actions)
@@ -31,7 +31,8 @@ This documentation is generated automatically from the canonical Cherri v2 Actio
 - [Math](#module-math) (4 actions)
 - [Media](#module-media) (8 actions)
 - [Pdf](#module-pdf) (1 actions)
-- [Scripting](#module-scripting) (3 actions)
+- [Productivity](#module-productivity) (16 actions)
+- [Scripting](#module-scripting) (10 actions)
 - [Settings](#module-settings) (5 actions)
 - [Sharing](#module-sharing) (22 actions)
 - [Shortcuts](#module-shortcuts) (6 actions)
@@ -1343,6 +1344,46 @@ appendToEvernote(content: AnyContent, title?: Text, mode?: Text) -> AnyContent
 
 ---
 
+### `autoEnhancePreviewDocuments`
+
+**Title:** Auto Enhance Preview Documents  
+**Apple Identifier:** `com.apple.Preview.AutoEnhanceIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview AutoEnhanceIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+autoEnhancePreviewDocuments(target: List<AnyContent>) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `target` | `List<AnyContent>` | Yes | - | `target` | - |
+
+**App Intent:** `AutoEnhanceIntent` (Bundle: `com.apple.Preview`)
+
+---
+
+### `bookmarkPreviewPages`
+
+**Title:** Bookmark Preview Pages  
+**Apple Identifier:** `com.apple.Preview.BookmarkIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview BookmarkIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+bookmarkPreviewPages(pages: List<AnyContent>) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `pages` | `List<AnyContent>` | Yes | - | `pages` | - |
+
+**App Intent:** `BookmarkIntent` (Bundle: `com.apple.Preview`)
+
+---
+
 ### `changeBookAppearance`
 
 **Title:** Change Book Appearance  
@@ -1419,6 +1460,25 @@ closeNotesView(target: Text)
 | `target` | `Text` | Yes | - | `target` | attachmentBrowser, folderList |
 
 **App Intent:** `CloseAppLocationLinkAction` (Bundle: `com.apple.Notes`)
+
+---
+
+### `closePreviewDocuments`
+
+**Title:** Close Preview Documents  
+**Apple Identifier:** `com.apple.Preview.CloseIntent`  
+
+Authors the native Preview CloseIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+closePreviewDocuments(documents: List<AnyContent>)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `documents` | `List<AnyContent>` | Yes | - | `documents` | - |
+
+**App Intent:** `CloseIntent` (Bundle: `com.apple.Preview`)
 
 ---
 
@@ -1532,6 +1592,25 @@ deleteEvernoteNotes(notes: AnyContent)
 
 ---
 
+### `deletePreviewPages`
+
+**Title:** Delete Preview Pages  
+**Apple Identifier:** `com.apple.Preview.DeletePageIntent`  
+
+Authors the native Preview DeletePageIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+deletePreviewPages(entities: List<AnyContent>)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
+
+**App Intent:** `DeletePageIntent` (Bundle: `com.apple.Preview`)
+
+---
+
 ### `emphasizeNotesSelection`
 
 **Title:** Emphasize Notes Selection  
@@ -1548,6 +1627,29 @@ emphasizeNotesSelection(color: Text)
 | `color` | `Text` | Yes | - | `emphasisColor` | body, purple, pink, orange, mint, blue |
 
 **App Intent:** `EmphasisLinkAction` (Bundle: `com.apple.Notes`)
+
+---
+
+### `exportPreviewDocuments`
+
+**Title:** Export Preview Documents  
+**Apple Identifier:** `com.apple.Preview.ExportIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview ExportIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+exportPreviewDocuments(documents: List<AnyContent>, type?: Text, folder: AnyContent, overwriteIfExists: Bool) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `documents` | `List<AnyContent>` | Yes | - | `documents` | - |
+| `type` | `Text` | No | - | `type` | jpeg, png, tiff, heic, pdf |
+| `folder` | `AnyContent` | Yes | - | `folder` | - |
+| `overwriteIfExists` | `Bool` | Yes | - | `overwriteIfExists` | - |
+
+**App Intent:** `ExportIntent` (Bundle: `com.apple.Preview`)
 
 ---
 
@@ -1569,6 +1671,27 @@ filterFiles(files: AnyContent, filter?: AnyContent, limit?: Number, sortBy?: Tex
 | `limit` | `Number` | No | - | `WFContentItemLimitNumber` | - |
 | `sortBy` | `Text` | No | - | `WFContentItemSortProperty` | File Size, File Extension, Creation Date, File Path, Last Modified Date, Name, Random |
 | `orderBy` | `Text` | No | - | `WFContentItemSortOrder` | Smallest First, Biggest First, Latest First, Oldest First, A to Z, Z to A |
+
+---
+
+### `flipPreviewDocuments`
+
+**Title:** Flip Preview Documents  
+**Apple Identifier:** `com.apple.Preview.FlipIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview FlipIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+flipPreviewDocuments(documents: List<AnyContent>, horizontally: Bool) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `documents` | `List<AnyContent>` | Yes | - | `documents` | - |
+| `horizontally` | `Bool` | Yes | - | `horizontally` | - |
+
+**App Intent:** `FlipIntent` (Bundle: `com.apple.Preview`)
 
 ---
 
@@ -1648,6 +1771,49 @@ getFileFromFolder(folder: Text, path: Text, errorIfNotFound?: Bool = true)
 | `folder` | `Text` | Yes | - | `` | - |
 | `path` | `Text` | Yes | - | `WFGetFilePath` | - |
 | `errorIfNotFound` | `Bool` | No | `true` | `WFFileErrorIfNotFound` | - |
+
+---
+
+### `getPreviewPages`
+
+**Title:** Get Pages in Preview Documents  
+**Apple Identifier:** `com.apple.Preview.GetPagesIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview GetPagesIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+getPreviewPages(pageSelector: Text, pages?: List<AnyContent>, documents: List<AnyContent>) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `pageSelector` | `Text` | Yes | - | `pageSelector` | current, previous, next, first, last, all, specific |
+| `pages` | `List<AnyContent>` | No | - | `pages` | - |
+| `documents` | `List<AnyContent>` | Yes | - | `documents` | - |
+
+**App Intent:** `GetPagesIntent` (Bundle: `com.apple.Preview`)
+
+---
+
+### `insertPreviewPages`
+
+**Title:** Insert Pages in Preview  
+**Apple Identifier:** `com.apple.Preview.InsertPageIntent`  
+
+Authors the native Preview InsertPageIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+insertPreviewPages(files: List<AnyContent>, isAfter: Bool, page: AnyContent)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `files` | `List<AnyContent>` | Yes | - | `files` | - |
+| `isAfter` | `Bool` | Yes | - | `isAfter` | - |
+| `page` | `AnyContent` | Yes | - | `page` | - |
+
+**App Intent:** `InsertPageIntent` (Bundle: `com.apple.Preview`)
 
 ---
 
@@ -1783,6 +1949,26 @@ openNotesView(target: Text)
 
 ---
 
+### `openPreviewDocuments`
+
+**Title:** Open Preview Documents  
+**Apple Identifier:** `com.apple.Preview.OpenIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview OpenIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+openPreviewDocuments(files: List<AnyContent>) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `files` | `List<AnyContent>` | Yes | - | `files` | - |
+
+**App Intent:** `OpenIntent` (Bundle: `com.apple.Preview`)
+
+---
+
 ### `playAudiobook`
 
 **Title:** Play Audiobook  
@@ -1803,6 +1989,150 @@ playAudiobook(target: AnyContent)
 
 ---
 
+### `removePreviewBackground`
+
+**Title:** Remove Image Background in Preview  
+**Apple Identifier:** `com.apple.Preview.RemoveBackgroundIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview RemoveBackgroundIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+removePreviewBackground(documents: List<AnyContent>) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `documents` | `List<AnyContent>` | Yes | - | `documents` | - |
+
+**App Intent:** `RemoveBackgroundIntent` (Bundle: `com.apple.Preview`)
+
+---
+
+### `resizePreviewDocuments`
+
+**Title:** Resize Preview Documents  
+**Apple Identifier:** `com.apple.Preview.ResizeIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview ResizeIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+resizePreviewDocuments(documents: List<AnyContent>, width?: Number, height?: Number) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `documents` | `List<AnyContent>` | Yes | - | `documents` | - |
+| `width` | `Number` | No | - | `width` | - |
+| `height` | `Number` | No | - | `height` | - |
+
+**App Intent:** `ResizeIntent` (Bundle: `com.apple.Preview`)
+
+---
+
+### `revealPreviewDocument`
+
+**Title:** Reveal Preview Document  
+**Apple Identifier:** `com.apple.Preview.RevealDocumentIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview RevealDocumentIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+revealPreviewDocument(target: AnyContent) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `target` | `AnyContent` | Yes | - | `target` | - |
+
+**App Intent:** `RevealDocumentIntent` (Bundle: `com.apple.Preview`)
+
+---
+
+### `revealPreviewPage`
+
+**Title:** Reveal Preview Page  
+**Apple Identifier:** `com.apple.Preview.RevealPageIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview RevealPageIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+revealPreviewPage(target: AnyContent) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `target` | `AnyContent` | Yes | - | `target` | - |
+
+**App Intent:** `RevealPageIntent` (Bundle: `com.apple.Preview`)
+
+---
+
+### `rotatePreviewDocuments`
+
+**Title:** Rotate Preview Documents  
+**Apple Identifier:** `com.apple.Preview.RotateIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview RotateIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+rotatePreviewDocuments(documents: List<AnyContent>, isClockwise: Bool) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `documents` | `List<AnyContent>` | Yes | - | `documents` | - |
+| `isClockwise` | `Bool` | Yes | - | `isClockwise` | - |
+
+**App Intent:** `RotateIntent` (Bundle: `com.apple.Preview`)
+
+---
+
+### `rotatePreviewPages`
+
+**Title:** Rotate Preview Pages  
+**Apple Identifier:** `com.apple.Preview.RotatePageIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview RotatePageIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+rotatePreviewPages(pages: List<AnyContent>, isClockwise: Bool) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `pages` | `List<AnyContent>` | Yes | - | `pages` | - |
+| `isClockwise` | `Bool` | Yes | - | `isClockwise` | - |
+
+**App Intent:** `RotatePageIntent` (Bundle: `com.apple.Preview`)
+
+---
+
+### `savePreviewDocuments`
+
+**Title:** Save Preview Documents  
+**Apple Identifier:** `com.apple.Preview.SaveIntent`  
+**Returns:** `AnyContent`  
+
+Authors the native Preview SaveIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+savePreviewDocuments(documents: List<AnyContent>) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `documents` | `List<AnyContent>` | Yes | - | `documents` | - |
+
+**App Intent:** `SaveIntent` (Bundle: `com.apple.Preview`)
+
+---
+
 ### `searchBooks`
 
 **Title:** Search Books  
@@ -1819,6 +2149,26 @@ searchBooks(search: Text)
 | `search` | `Text` | Yes | - | `searchPhrase` | - |
 
 **App Intent:** `SearchBooksIntent` (Bundle: `com.apple.iBooksX`)
+
+---
+
+### `searchPreviewDocuments`
+
+**Title:** Search Preview Documents  
+**Apple Identifier:** `com.apple.Preview.SearchIntent`  
+
+Authors the native Preview SearchIntent. Document/page entities and files use qualified supplied references; their arrays also accept an explicit empty array. Page selectors and export types follow the original Preview enums. Page-number text arrays preserve the native zero/multiple-value array and singleton text encodings. Numeric dimensions retain integers or fractional values. Omitted optional parameters remain absent. Compilation does not launch Preview, read or modify user documents, or execute the action. Native parameter-state qualification does not establish provider execution or runtime entity compatibility. OpenWhenRun remains available through exact native import.
+
+```cherri
+searchPreviewDocuments(documents: List<AnyContent>, criteria: Text)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `documents` | `List<AnyContent>` | Yes | - | `documents` | - |
+| `criteria` | `Text` | Yes | - | `criteria` | - |
+
+**App Intent:** `SearchIntent` (Bundle: `com.apple.Preview`)
 
 ---
 
@@ -9740,7 +10090,375 @@ getPDFText(pdfFile: AnyContent, richText?: Bool = false, combinePages?: Bool = t
 
 ---
 
+## Module: Productivity
+
+### `addFreeformFiles`
+
+**Title:** Add Files to Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLInsertFilesToBoardIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLInsertFilesToBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+
+```cherri
+addFreeformFiles(board: AnyContent, files: List<AnyContent>) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `board` | `AnyContent` | Yes | - | `board` | - |
+| `files` | `List<AnyContent>` | Yes | - | `files` | - |
+
+**App Intent:** `CRLInsertFilesToBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `addFreeformItem`
+
+**Title:** Add Item to Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLAddItemToBoardIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLAddItemToBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+
+```cherri
+addFreeformItem(target: AnyContent, itemType?: Text, text?: Text, mediaItems: List<AnyContent>, url?: Text) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `target` | `AnyContent` | Yes | - | `target` | - |
+| `itemType` | `Text` | No | - | `itemType` | circle, line, roundedRectangle, square, stickyNote, star, textBox, triangle, url, media |
+| `text` | `Text` | No | - | `text` | - |
+| `mediaItems` | `List<AnyContent>` | Yes | - | `mediaItems` | - |
+| `url` | `Text` | No | - | `url` | - |
+
+**App Intent:** `CRLAddItemToBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `addFreeformPhotos`
+
+**Title:** Add Photos to Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLInsertPhotosToBoardIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLInsertPhotosToBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+
+```cherri
+addFreeformPhotos(board: AnyContent, images: List<AnyContent>) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `board` | `AnyContent` | Yes | - | `board` | - |
+| `images` | `List<AnyContent>` | Yes | - | `images` | - |
+
+**App Intent:** `CRLInsertPhotosToBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `addFreeformShape`
+
+**Title:** Add Shape to Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLInsertShapeToBoardIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLInsertShapeToBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. The original metadata marks this intent deprecated. Apple names CRLAddItemToBoardIntent as its replacement.
+
+```cherri
+addFreeformShape(board: AnyContent, shapes: Text, string?: Text) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `board` | `AnyContent` | Yes | - | `board` | - |
+| `shapes` | `Text` | Yes | - | `shapes` | circle, line, roundedRectangle, square, star, triangle |
+| `string` | `Text` | No | - | `string` | - |
+
+**App Intent:** `CRLInsertShapeToBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `addFreeformStickyNote`
+
+**Title:** Add Sticky Note to Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLAddStickyNoteToBoardIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLAddStickyNoteToBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. The original metadata marks this intent deprecated. Apple names CRLAddItemToBoardIntent as its replacement.
+
+```cherri
+addFreeformStickyNote(board: AnyContent, string?: Text) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `board` | `AnyContent` | Yes | - | `board` | - |
+| `string` | `Text` | No | - | `string` | - |
+
+**App Intent:** `CRLAddStickyNoteToBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `addFreeformText`
+
+**Title:** Add Text to Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLAddTextToBoardIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLAddTextToBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. The original metadata marks this intent deprecated. Apple names CRLAddItemToBoardIntent as its replacement.
+
+```cherri
+addFreeformText(board: AnyContent, string?: Text) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `board` | `AnyContent` | Yes | - | `board` | - |
+| `string` | `Text` | No | - | `string` | - |
+
+**App Intent:** `CRLAddTextToBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `addFreeformURL`
+
+**Title:** Add Link to Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLInsertURLToBoardIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLInsertURLToBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. The original metadata marks this intent deprecated. Apple names CRLAddItemToBoardIntent as its replacement.
+
+```cherri
+addFreeformURL(board: AnyContent, url: Text) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `board` | `AnyContent` | Yes | - | `board` | - |
+| `url` | `Text` | Yes | - | `url` | - |
+
+**App Intent:** `CRLInsertURLToBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `deleteFreeformBoards`
+
+**Title:** Delete Freeform Boards  
+**Apple Identifier:** `com.apple.freeform.CRLDeleteBoardIntent`  
+
+Authors the original Freeform CRLDeleteBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+
+```cherri
+deleteFreeformBoards(entities: List<AnyContent>)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
+
+**App Intent:** `CRLDeleteBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `makeFreeformBoard`
+
+**Title:** Make Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLCreateBoardIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLCreateBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+
+```cherri
+makeFreeformBoard(title?: Text) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `title` | `Text` | No | - | `title` | - |
+
+**App Intent:** `CRLCreateBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `makeFreeformBoardIOS`
+
+**Title:** Make Freeform Board with Deprecated iOS Intent  
+**Apple Identifier:** `com.apple.freeform.CRLiOSCreateBoardIntent`  
+
+Authors the original Freeform CRLiOSCreateBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple marks this deprecated intent as introduced in iOS 17.0 and obsoleted on macOS. The original metadata marks this intent deprecated. Apple names CRLCreateBoardIntent as its replacement.
+
+```cherri
+makeFreeformBoardIOS()
+```
+
+**App Intent:** `CRLiOSCreateBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `openFreeformBoard`
+
+**Title:** Open Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLOpenBoardIntent`  
+
+Authors the original Freeform CRLOpenBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+
+```cherri
+openFreeformBoard(target: AnyContent)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `target` | `AnyContent` | Yes | - | `target` | - |
+
+**App Intent:** `CRLOpenBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `openFreeformBoardIOS`
+
+**Title:** Open Freeform Board with Deprecated iOS Intent  
+**Apple Identifier:** `com.apple.freeform.CRLiOSOpenBoardIntent`  
+
+Authors the original Freeform CRLiOSOpenBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple marks this deprecated intent as introduced in iOS 17.0 and obsoleted on macOS. The original metadata marks this intent deprecated. Apple names CRLOpenBoardIntent as its replacement.
+
+```cherri
+openFreeformBoardIOS(board: AnyContent)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `board` | `AnyContent` | Yes | - | `board` | - |
+
+**App Intent:** `CRLiOSOpenBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `setFreeformDotGrid`
+
+**Title:** Show or Hide Freeform Dot Grid  
+**Apple Identifier:** `com.apple.freeform.CRLChangeBoardCanvasGridIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLChangeBoardCanvasGridIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+
+```cherri
+setFreeformDotGrid(entity: AnyContent, operation: Text) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `entity` | `AnyContent` | Yes | - | `entity` | - |
+| `operation` | `Text` | Yes | - | `operation` | show, hide, toggle |
+
+**App Intent:** `CRLChangeBoardCanvasGridIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `setFreeformFavorite`
+
+**Title:** Favorite or Unfavorite Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLFavoriteBoardIntent_v2`  
+
+Authors the original Freeform CRLFavoriteBoardIntent_v2. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+
+```cherri
+setFreeformFavorite(entity: AnyContent, operation: Text)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `entity` | `AnyContent` | Yes | - | `entity` | - |
+| `operation` | `Text` | Yes | - | `operation` | favorite, unfavorite, toggle |
+
+**App Intent:** `CRLFavoriteBoardIntent_v2` (Bundle: `com.apple.freeform`)
+
+---
+
+### `setFreeformObjectConnectors`
+
+**Title:** Show or Hide Freeform Object Connectors  
+**Apple Identifier:** `com.apple.freeform.CRLChangeBoardObjectConnectorsIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLChangeBoardObjectConnectorsIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+
+```cherri
+setFreeformObjectConnectors(entity: AnyContent, operation: Text) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `entity` | `AnyContent` | Yes | - | `entity` | - |
+| `operation` | `Text` | Yes | - | `operation` | show, hide, toggle |
+
+**App Intent:** `CRLChangeBoardObjectConnectorsIntent` (Bundle: `com.apple.freeform`)
+
+---
+
+### `updateFreeformBoard`
+
+**Title:** Update Freeform Board  
+**Apple Identifier:** `com.apple.freeform.CRLUpdateBoardIntent`  
+**Returns:** `AnyContent`  
+
+Authors the original Freeform CRLUpdateBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+
+```cherri
+updateFreeformBoard(target: AnyContent, title?: Text) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `target` | `AnyContent` | Yes | - | `target` | - |
+| `title` | `Text` | No | - | `title` | - |
+
+**App Intent:** `CRLUpdateBoardIntent` (Bundle: `com.apple.freeform`)
+
+---
+
 ## Module: Scripting
+
+### `addShortcutToHomeScreen`
+
+**Title:** Add Shortcut to Home Screen  
+**Apple Identifier:** `com.apple.shortcuts.AddShortcutToHomeScreenAction`  
+
+Adds an existing shortcut to the Home Screen, with a required custom title and an optional JPEG or PNG image reference. Apple introduces this intent in iOS 18 and marks it unavailable on macOS, watchOS, tvOS and visionOS. The original title field remains required even though its native UI default is empty.
+
+```cherri
+addShortcutToHomeScreen(shortcut: AnyContent, title: Text, image?: AnyContent)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `shortcut` | `AnyContent` | Yes | - | `shortcut` | - |
+| `title` | `Text` | Yes | - | `title` | - |
+| `image` | `AnyContent` | No | - | `image` | - |
+
+**App Intent:** `AddShortcutToHomeScreenAction` (Bundle: `com.apple.shortcuts`)
+
+---
+
+### `changeShortcutIcon`
+
+**Title:** Change Shortcut Icon  
+**Apple Identifier:** `com.apple.shortcuts.ChangeShortcutIconAction`  
+
+Opens the icon editor for the supplied shortcut. Apple's original action exposes only the shortcut reference; icon and color are chosen in the native editor.
+
+```cherri
+changeShortcutIcon(shortcut: AnyContent)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `shortcut` | `AnyContent` | Yes | - | `shortcut` | - |
+
+**App Intent:** `ChangeShortcutIconAction` (Bundle: `com.apple.shortcuts`)
+
+---
 
 ### `deleteShortcuts`
 
@@ -9779,6 +10497,109 @@ generateShortcut(prompt: Text, answer?: Text) -> AnyContent
 | `answer` | `Text` | No | - | `answer` | - |
 
 **App Intent:** `GenerateShortcutAction` (Bundle: `com.apple.shortcuts`)
+
+---
+
+### `getShortcutAttribute`
+
+**Title:** Get Shortcut Attributes  
+**Apple Identifier:** `com.apple.shortcuts.GetShortcutAttributesAction`  
+**Returns:** `Bool`  
+
+Gets one original shortcut setting and returns a Boolean value.
+
+```cherri
+getShortcutAttribute(attribute: Text, shortcut: AnyContent) -> Bool
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `attribute` | `Text` | Yes | - | `attribute` | receivesInputFromSearch, showInShareSheet, showOnWatch, pinInMenuBar, onScreenContent, quickActions, allowWhenLocked |
+| `shortcut` | `AnyContent` | Yes | - | `shortcut` | - |
+
+**App Intent:** `GetShortcutAttributesAction` (Bundle: `com.apple.shortcuts`)
+
+---
+
+### `moveShortcutsToFolder`
+
+**Title:** Move Shortcut  
+**Apple Identifier:** `com.apple.shortcuts.MoveShortcutToFolderAction`  
+
+Moves supplied shortcuts to an existing Shortcuts folder. Shortcut and folder entities must be supplied references; a folder name is not a folder entity.
+
+```cherri
+moveShortcutsToFolder(shortcuts: List<AnyContent>, folder: AnyContent)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `shortcuts` | `List<AnyContent>` | Yes | - | `shortcuts` | - |
+| `folder` | `AnyContent` | Yes | - | `folder` | - |
+
+**App Intent:** `MoveShortcutToFolderAction` (Bundle: `com.apple.shortcuts`)
+
+---
+
+### `openShortcutsFolder`
+
+**Title:** Open Folder  
+**Apple Identifier:** `com.apple.shortcuts.OpenNavigationDestinationAction`  
+
+Opens the supplied page or folder within Shortcuts using Apple's original navigation destination reference.
+
+```cherri
+openShortcutsFolder(target: AnyContent)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `target` | `AnyContent` | Yes | - | `target` | - |
+
+**App Intent:** `OpenNavigationDestinationAction` (Bundle: `com.apple.shortcuts`)
+
+---
+
+### `renameShortcut`
+
+**Title:** Rename Shortcut  
+**Apple Identifier:** `com.apple.shortcuts.RenameShortcutAction`  
+**Returns:** `AnyContent`  
+
+Renames the supplied shortcut and returns the updated shortcut reference.
+
+```cherri
+renameShortcut(shortcut: AnyContent, name: Text) -> AnyContent
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `shortcut` | `AnyContent` | Yes | - | `shortcut` | - |
+| `name` | `Text` | Yes | - | `name` | - |
+
+**App Intent:** `RenameShortcutAction` (Bundle: `com.apple.shortcuts`)
+
+---
+
+### `setShortcutAttribute`
+
+**Title:** Set Shortcut Attributes  
+**Apple Identifier:** `com.apple.shortcuts.SetShortcutAttributesAction`  
+
+Turns or toggles one original shortcut setting. Operation, attribute, shortcut and Boolean state remain explicit required fields from Apple's contract, including when the native toggle summary hides state.
+
+```cherri
+setShortcutAttribute(operation: Text, attribute: Text, shortcut: AnyContent, state: Bool)
+```
+
+| Parameter | Type | Required | Default | Wire Key | Choices |
+|-----------|------|----------|---------|----------|---------|
+| `operation` | `Text` | Yes | - | `operation` | turn, toggle |
+| `attribute` | `Text` | Yes | - | `attribute` | receivesInputFromSearch, showInShareSheet, showOnWatch, pinInMenuBar, onScreenContent, quickActions, allowWhenLocked |
+| `shortcut` | `AnyContent` | Yes | - | `shortcut` | - |
+| `state` | `Bool` | Yes | - | `state` | - |
+
+**App Intent:** `SetShortcutAttributesAction` (Bundle: `com.apple.shortcuts`)
 
 ---
 
