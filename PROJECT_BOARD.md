@@ -110,3 +110,9 @@ Older completed/superseded items that still have historical value.
 
 - Repair the stale 15-macro verifier to bind all 16 canonical macro identities and 505 native actions with complete three-way byte equality and original frontmatter. Six Python methods passed with 12 causal corruption controls; the actual RED remains preserved.
 - Add the fixed Python control step to the existing docs CI. [Original source and process proof](docs/ai-team/reference-contract-20261126.md) is published. Compiler/reference pins, generator freshness, full site CI and deployment remain pending the coherent final tuple.
+
+
+## 2026-12-06 — Integrated 634-entry compiler consumer candidate
+
+- Bind both original documentation producers to exact compiler `a3b2e5a63a688ad7792deab59c32795f87f25dab` and preserve the accepted D3 documentation lineage. Refresh the complete generated action reference to 634 catalog entries, with compiler macros kept separate. The trigger reference remains byte-identical to the canonical compiler source.
+- The original complete catalog compiler gate passed all 634 entries in Legacy, V2, identifier validation, parameter contracts, decompilation and structural round-trip. Current documentation/snippet/site qualification and the synchronized Skill manifest remain distinct follow-up gates; this source commit does not claim publication or Apple runtime acceptance.
