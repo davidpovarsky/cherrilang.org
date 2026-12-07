@@ -1,0 +1,10 @@
+{
+  "schema": "cherri-site-descriptor-admission/1",
+  "UTC": "2026-12-07T13:32:32.946640+00:00",
+  "freeBytes": 629587968,
+  "ownBudgetBytes": 67108864,
+  "marginBytes": 1073741824,
+  "browserDispatched": false,
+  "priorToolRequest": "hreq_a577086419ec4f55",
+  "state": "REFUSED_BEFORE_BROWSER"
+}

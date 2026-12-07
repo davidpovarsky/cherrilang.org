@@ -1,0 +1,172 @@
+{
+  "schema": "cherri-site-preview-descriptor-qualification/1",
+  "createdUTC": "2026-12-07T13:46:13.083872+00:00",
+  "repository": "https://github.com/davidpovarsky/cherrilang.org",
+  "sourceCommit": "764298a59c5260007b052ee5b1bb0781683d1aa8",
+  "baseCommit": "56942d63681d508de5ccba121f58c51a239c81c9",
+  "branch": "continuous/preview-descriptor-site-11243ca6",
+  "task": "https://app.asana.com/1/1219597879016953/project/1219603572114432/task/1221233512454873",
+  "sharedPreview": {
+    "repository": "https://github.com/davidpovarsky/preview-shortcut",
+    "sourceCommit": "ac789b82b4167f8d47f2310adee212f578d5f4ad",
+    "deliveryCommit": "afe9b289bbc0f958636cdcfdf05deeccccdbbfb0",
+    "pullRequest": 38,
+    "packageSHA256": "1038cf900246b9874dbded59830a7218bcb89ef0d2cdc280fe8d6df4c65686a1",
+    "independentReviewSHA256": "63fe4b5f5c1da4e19f9fbf01d849303e97eed85972f2c6246cd317acc372d0f7",
+    "componentQualificationSHA256": "2a201587b8ef4712d4bcebe506847f234babaa4ace7ccf70195ff4d97d94570f",
+    "artifactRebuilt": false
+  },
+  "catalog": {
+    "compilerCommit": "4939c84014eb165ad7a47847ea970c74a604e0bd",
+    "count": 674,
+    "assetPath": "assets/vendor/preview-shortcut/6e346d0e/catalog.original.json",
+    "sha256": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14",
+    "unchanged": true
+  },
+  "baseline": {
+    "status": "FAIL",
+    "cases": 1,
+    "reason": "Original site renderer produced 0 exact-descriptor disclosures; unchanged new control expected 7.",
+    "runtimeWasOriginal": true,
+    "preparationState": "New test, fixture, documentation and unused vendor files were present. Both active runtime import URLs remained identical to base.",
+    "receiptSHA256": "3867780d5b9293251981acc39ddbc2273f552ea3e172c00b6fd14d0b808f90b6",
+    "processSHA256": "cfb1cae22be6f026c852d66fcd422f2fabd4c911db1b2d0136febbfaa9f24f25",
+    "timedOut": false
+  },
+  "candidate": {
+    "status": "PASS",
+    "cases": [
+      {
+        "name": "descriptor/site-file-rtl-disclosure-details-and-remount",
+        "startedUTC": "2026-12-07T13:38:30.235Z",
+        "status": "PASS",
+        "descriptorFields": {
+          "AppIntentIdentifier": "\"RenameShortcutAction\"",
+          "BundleIdentifier": "\"com.apple.shortcuts\"",
+          "Name": "\"Shortcuts\"",
+          "TeamIdentifier": "\"0000000000\""
+        },
+        "layout": {
+          "width": 390,
+          "scrollWidth": 390,
+          "direction": "rtl"
+        },
+        "completedUTC": "2026-12-07T13:38:32.319Z"
+      },
+      {
+        "name": "descriptor/site-unknown-local-data-remains-expanded",
+        "startedUTC": "2026-12-07T13:38:32.338Z",
+        "status": "PASS",
+        "visibleUnknownData": [
+          "gearRename ShortcutAppIntentDescriptor{\n  \"AppIntentIdentifier\": \"RenameShortcutAction\",\n  \"BundleIdentifier\": \"com.apple.shortcuts\",\n  \"Name\": \"Shortcuts\",\n  \"TeamIdentifier\": \"0000000000\",\n  \"Future\": {\n    \"Name\": \"UNRECOGNIZED <em id=\\\"untrusted-descriptor\\\"> שלום\",\n    \"zero\": 0\n  }\n}",
+          "gearRename ShortcutAppIntentDescriptor{\n  \"AppIntentIdentifier\": \"RenameShortcutAction\",\n  \"BundleIdentifier\": \"com.apple.shortcuts\",\n  \"Name\": \"CHANGED <&> שלום\",\n  \"TeamIdentifier\": \"0000000000\"\n}"
+        ],
+        "layout": {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        "completedUTC": "2026-12-07T13:38:33.228Z"
+      },
+      {
+        "name": "descriptor/site-refused-catalog-keeps-original-values-visible",
+        "startedUTC": "2026-12-07T13:38:33.243Z",
+        "status": "PASS",
+        "warning": "Action labels could not be loaded. You can still preview your shortcut.",
+        "cards": 7,
+        "completedUTC": "2026-12-07T13:38:34.035Z"
+      }
+    ],
+    "browserVersion": "159.0.8154.6",
+    "completedUTC": "2026-12-07T13:38:34.156Z",
+    "receiptSHA256": "5b40a05996e698cd5017053b7cc962e5944f1aefe14fa87e39e6507574ecce5e",
+    "processSHA256": "ba21d7f60fefebe3869f1e90790933fc709b077bdd1a2ef6d20b7c4d7b170117",
+    "sourceCleanAtExecution": true,
+    "allInputsUnchanged": true,
+    "testUnchangedAcrossBaselineAndCandidate": true,
+    "pageErrors": 0,
+    "consoleErrors": 0,
+    "requests": 27,
+    "allRequestsSameOriginGET": true
+  },
+  "priorQualification": {
+    "originalEightCaseDriverSHA256": "f4021576e2d8472334ea991126220e2805d5c6e95570fa4a4c12851d7c92da5b",
+    "originalEightCaseDriverUnchanged": true,
+    "originalEightCaseReceiptSHA256": "5a5b0251bb3143242ef2e9f113d9e2f3b59c54674bd7ae833d9c961149235845",
+    "originalEightCasesRerun": false,
+    "scope": "Prior source-bound evidence remains historical. Three new consumer cases qualify this package adoption; old results are not relabelled onto the new source."
+  },
+  "visualReview": {
+    "screenshotsReviewed": [
+      "site-descriptors-mobile-rtl.png",
+      "site-unknown-descriptors-mobile-rtl.png"
+    ],
+    "observations": "At 390px width with RTL preview, seven exact action descriptors use closed Action details disclosures. Unknown and changed descriptors remain visible with escaped markup and Hebrew data. Browser measurements confirm no document horizontal overflow.",
+    "notClaimed": "Visual review does not prove native Apple runtime or Inspector AX behavior."
+  },
+  "capacity": {
+    "originalRefusalSHA256": "1cad4ba4a9b3ccb9e16bea25dc1666c46ffb0d47bbed6dd07e779526848b31ed",
+    "originalBrowserDispatched": false,
+    "ownBudgetBytes": 67108864,
+    "marginBytes": 1073741824,
+    "guardUnchanged": true,
+    "recoveryOwnedBy": "root"
+  },
+  "inputSHA256": {
+    "assets/shortcut-preview/index.html": "8a8544b2bde77cab33a86ddb636454a43f7c95856b6baff0e7b8ac6040c04a88",
+    "assets/shortcut-preview/preview.js": "687f97aa5b94cc3274c3ebc6a2dedefedfe4d6a139b287a7fd0be383209694c6",
+    "assets/shortcut-preview/preview.css": "48360cf76139c926eb00240fdeb84870878ddfe741442c5463c254c2e9545f0b",
+    "assets/shortcut-preview/sample.cherri": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf",
+    "assets/shortcut-preview/sample.shortcut": "e418ffa6f9604ceabb5d55a6135b1097438d67a68c4ff5f2c54652ba7bf296e5",
+    "assets/shortcut-preview/sample-provenance.json": "6bc78c094b704b0ae6925c99d1524b3ec8f1b702414b83c85e82ded627835f1a",
+    "assets/vendor/preview-shortcut/ac789b82/main.mjs": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+    "assets/vendor/preview-shortcut/ac789b82/main.css": "223a1c46538a14a4ad7ef3852e397515660e53d96fc34208471d0ac2987423b0",
+    "assets/vendor/preview-shortcut/ac789b82/LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+    "assets/vendor/preview-shortcut/ac789b82/provenance.json": "a6521c1cd138923349bac77f94007306a7ac8227350794797410c3cfa7c3e1ed",
+    "assets/vendor/preview-shortcut/6e346d0e/catalog.original.json": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14",
+    "scripts/fixtures/preview-catalog-shortcuts.shortcut": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a",
+    "scripts/fixtures/preview-descriptor-unknown.json": "11096d991013566ec5d2e26b91a83f2268c4466d4458961b87b423684995d132",
+    "scripts/test_preview_consumer.mjs": "f4021576e2d8472334ea991126220e2805d5c6e95570fa4a4c12851d7c92da5b",
+    "scripts/test_preview_descriptors.mjs": "b016ff13acc5b2933f9645e91a0297433dcb07a96a825ce947cbc336a8d483d0"
+  },
+  "originals": {
+    "browser-candidate.original.json": {
+      "bytes": 11867,
+      "sha256": "5b40a05996e698cd5017053b7cc962e5944f1aefe14fa87e39e6507574ecce5e"
+    },
+    "browser-baseline.original.json": {
+      "bytes": 7080,
+      "sha256": "3867780d5b9293251981acc39ddbc2273f552ea3e172c00b6fd14d0b808f90b6"
+    },
+    "candidate-process.original.json": {
+      "bytes": 487,
+      "sha256": "ba21d7f60fefebe3869f1e90790933fc709b077bdd1a2ef6d20b7c4d7b170117"
+    },
+    "baseline-process.original.json": {
+      "bytes": 487,
+      "sha256": "cfb1cae22be6f026c852d66fcd422f2fabd4c911db1b2d0136febbfaa9f24f25"
+    },
+    "capacity-admission-refusal.original.json": {
+      "bytes": 297,
+      "sha256": "1cad4ba4a9b3ccb9e16bea25dc1666c46ffb0d47bbed6dd07e779526848b31ed"
+    },
+    "site-descriptors-mobile-rtl.png": {
+      "bytes": 145473,
+      "sha256": "22081b28cc59c2f1aaf3828d284d0ef64a450f04c44ab11ad66c8f5737b52829"
+    },
+    "site-unknown-descriptors-mobile-rtl.png": {
+      "bytes": 99528,
+      "sha256": "f75c1edfdada935b2641715b4b007dc42b6bee0ac90183dfd039e03f75b1008b"
+    }
+  },
+  "boundaries": {
+    "originalWebsiteCasesExecuted": 0,
+    "rendererComponentTestsExecuted": 0,
+    "compilerInvocations": 0,
+    "nativeRuntimeInvocations": 0,
+    "packageRebuilt": false,
+    "jekyllRebuilt": false,
+    "candidatePublished": false,
+    "rootOwnsIndependentReviewAndPublication": true,
+    "protectedPureSourcesChanged": 0
+  }
+}
