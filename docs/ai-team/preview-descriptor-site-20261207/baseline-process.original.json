@@ -1,0 +1,14 @@
+{
+  "UTC": "2026-12-07T13:37:33.558528+00:00",
+  "exitCode": 1,
+  "freeBytesBefore": 1778511872,
+  "marginBytes": 1073741824,
+  "ownBudgetBytes": 67108864,
+  "phase": "baseline01",
+  "resultSHA256": "3867780d5b9293251981acc39ddbc2273f552ea3e172c00b6fd14d0b808f90b6",
+  "seconds": 2.4831625239457935,
+  "source": "56942d63681d508de5ccba121f58c51a239c81c9",
+  "testSHA256": "b016ff13acc5b2933f9645e91a0297433dcb07a96a825ce947cbc336a8d483d0",
+  "testUnchanged": true,
+  "timedOut": false
+}

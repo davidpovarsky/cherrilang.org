@@ -137,3 +137,8 @@ Older completed/superseded items that still have historical value.
 
 - Adopt shared Preview source 6e346d0e / delivery 7e3804fa and the exact compiler 4939c840 catalog: 674 original entries. Register the verified catalog before the existing renderer mounts; preserve literal fallback and local-file access if catalog loading fails.
 - Preserve all six original consumer cases and add two actual consumer checks for the seven Shortcuts titles and an altered catalog. Shared package acceptance and independent review are retained separately; current site execution and publication are not implied by this source change.
+
+## 2026-12-07 — Exact App Intent details in the site consumer
+
+- Adopt the unchanged, independently accepted PR38 package at source ac789b82 / delivery afe9b289. Exact stored descriptors use native disclosure controls; unknown or mismatched values and the full Parameters explorer stay visible. Reuse the original 674-entry catalog at its existing immutable path.
+- The original eight website cases remain unchanged. Three new actual website cases passed on source 764298a5: local file selection, mobile RTL/touch/keyboard disclosure, complete Details, clear/remount, unknown-data visibility and refused-catalog fallback. The causal original-runtime failure (0 disclosures versus 7) and pre-dispatch capacity refusal are preserved in the [source-bound proof](docs/ai-team/preview-descriptor-site-20261207/README.md). The package, compiler and accepted prior suites were not rebuilt or rerun. Independent integration and publication remain separate.
