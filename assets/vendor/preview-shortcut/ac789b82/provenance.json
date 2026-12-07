@@ -1,0 +1,23 @@
+{
+  "schema": "cherri-preview-vendored-package/1",
+  "repository": "https://github.com/davidpovarsky/preview-shortcut",
+  "sourceCommit": "ac789b82b4167f8d47f2310adee212f578d5f4ad",
+  "deliveryCommit": "afe9b289bbc0f958636cdcfdf05deeccccdbbfb0",
+  "pullRequest": 38,
+  "packageSHA256": "1038cf900246b9874dbded59830a7218bcb89ef0d2cdc280fe8d6df4c65686a1",
+  "catalog": {
+    "compilerCommit": "4939c84014eb165ad7a47847ea970c74a604e0bd",
+    "version": "2",
+    "count": 674,
+    "sha256": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14",
+    "assetPath": "assets/vendor/preview-shortcut/6e346d0e/catalog.original.json"
+  },
+  "files": {
+    "main.mjs": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+    "main.css": "223a1c46538a14a4ad7ef3852e397515660e53d96fc34208471d0ac2987423b0",
+    "LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
+  },
+  "independentReviewSHA256": "63fe4b5f5c1da4e19f9fbf01d849303e97eed85972f2c6246cd317acc372d0f7",
+  "componentQualificationSHA256": "2a201587b8ef4712d4bcebe506847f234babaa4ace7ccf70195ff4d97d94570f",
+  "qualification": "Shared descriptor package independently accepted; site adoption qualification is separate. Original catalog is reused byte-for-byte at its existing immutable asset path. No Apple execution or publication claim."
+}

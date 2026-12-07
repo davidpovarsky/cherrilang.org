@@ -12,6 +12,10 @@ Open a compiled shortcut to explore its actions, nested groups, parameters and
 variable references. Use **Details** to search the action outline and inspect
 parameters, or **Variables** to follow references back to their source action.
 
+Use **Action details** on a card to inspect its stored app information. Unknown
+or changed app information stays visible in the card. The **Details** panel
+always provides the complete stored parameters.
+
 The example below includes a Repeat group, an If/Otherwise group and Hebrew
 text. Its source and unsigned shortcut are available inside the preview.
 

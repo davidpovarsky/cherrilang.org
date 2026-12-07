@@ -137,3 +137,8 @@ Older completed/superseded items that still have historical value.
 
 - Adopt shared Preview source 6e346d0e / delivery 7e3804fa and the exact compiler 4939c840 catalog: 674 original entries. Register the verified catalog before the existing renderer mounts; preserve literal fallback and local-file access if catalog loading fails.
 - Preserve all six original consumer cases and add two actual consumer checks for the seven Shortcuts titles and an altered catalog. Shared package acceptance and independent review are retained separately; current site execution and publication are not implied by this source change.
+
+## 2026-12-07 — Exact App Intent details in the site consumer
+
+- Adopt the unchanged, independently accepted PR38 package at source ac789b82 / delivery afe9b289. Exact stored descriptors use native disclosure controls; unknown or mismatched values and the full Parameters explorer stay visible. Reuse the original 674-entry catalog at its existing immutable path.
+- Keep the original eight website cases unchanged. A separate focused driver binds actual vendor files and exercises file selection, mobile RTL/touch/keyboard disclosure, complete Details, remount and refused-catalog fallback. Source adoption qualification is pending; component acceptance does not itself publish the site.

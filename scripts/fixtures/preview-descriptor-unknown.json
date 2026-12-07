@@ -1,0 +1,43 @@
+{
+  "schema": "cherri-site-synthetic-descriptor-controls/1",
+  "originalFixtureSHA256": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a",
+  "originalDescriptor": {
+    "AppIntentIdentifier": "RenameShortcutAction",
+    "BundleIdentifier": "com.apple.shortcuts",
+    "Name": "Shortcuts",
+    "TeamIdentifier": "0000000000"
+  },
+  "unknownMarker": "UNRECOGNIZED <em id=\"untrusted-descriptor\"> שלום",
+  "changedName": "CHANGED <&> שלום",
+  "document": {
+    "WFWorkflowActions": [
+      {
+        "WFWorkflowActionIdentifier": "com.apple.shortcuts.RenameShortcutAction",
+        "WFWorkflowActionParameters": {
+          "AppIntentDescriptor": {
+            "AppIntentIdentifier": "RenameShortcutAction",
+            "BundleIdentifier": "com.apple.shortcuts",
+            "Name": "Shortcuts",
+            "TeamIdentifier": "0000000000",
+            "Future": {
+              "Name": "UNRECOGNIZED <em id=\"untrusted-descriptor\"> שלום",
+              "zero": 0
+            }
+          }
+        }
+      },
+      {
+        "WFWorkflowActionIdentifier": "com.apple.shortcuts.RenameShortcutAction",
+        "WFWorkflowActionParameters": {
+          "AppIntentDescriptor": {
+            "AppIntentIdentifier": "RenameShortcutAction",
+            "BundleIdentifier": "com.apple.shortcuts",
+            "Name": "CHANGED <&> שלום",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      }
+    ]
+  },
+  "scope": "Synthetic mutations of the original stored descriptor; no invented native identifier or Apple execution."
+}
