@@ -1,0 +1,17 @@
+{
+  "atUTC": "2026-12-07T15:21:50.401265+00:00",
+  "status": "PREPARED_BASELINE_DRIVER_AND_IMMUTABLE_PACKAGE",
+  "base": "0a7b9b475c6dce68e56065b2cf09fdfaaabd97e7",
+  "driverSHA256": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea",
+  "fixtureSHA256": "9b560efe4e34bb544edc54b3862b2eb64bc2bc69abdf55d5f5bbeb9a8267a293",
+  "vendorFiles": {
+    "main.mjs": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+    "main.css": "c4901b220979857aa96dfa7790fb1e885ab785ce5aabe4728548ca010099e836",
+    "LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
+  },
+  "runtimeImportPathsChanged": false,
+  "originalConsumerDriverSHA256": "f4021576e2d8472334ea991126220e2805d5c6e95570fa4a4c12851d7c92da5b",
+  "descriptorDriverSHA256": "b016ff13acc5b2933f9645e91a0297433dcb07a96a825ce947cbc336a8d483d0",
+  "builds": 0,
+  "packageReused": true
+}

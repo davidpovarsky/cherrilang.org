@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "node",
+    "/mnt/development/projects/cherri-final-presentation-af233cf2/browser-tools/node_modules/playwright/cli.js",
+    "install",
+    "chromium-headless-shell",
+    "--no-remove",
+    "--no-progress"
+  ],
+  "cancelled": false,
+  "commandSeconds": 90,
+  "effectiveCommandSeconds": 90.000003491994,
+  "error": null,
+  "exitCode": null,
+  "name": "official-install",
+  "ownershipVerified": true,
+  "pgid": 2064376,
+  "pid": 2064376,
+  "sid": 2064376,
+  "startedAt": "2026-12-07T15:33:54.533413+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 120
+}

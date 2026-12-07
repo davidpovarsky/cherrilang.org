@@ -1,0 +1,59 @@
+{
+  "argv": [
+    "node",
+    "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source/scripts/test_preview_header_wrap.mjs"
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 60,
+  "effectiveCommandSeconds": 60.0000037610298,
+  "elapsedSeconds": 3.2003497440600768,
+  "error": null,
+  "exitCode": 1,
+  "finishedAt": "2026-12-07T15:35:36.366344+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "browser",
+  "ownerElapsedSeconds": 3.200455066980794,
+  "pgid": 2065505,
+  "pid": 2065505,
+  "sid": 2065505,
+  "startedAt": "2026-12-07T15:35:33.166212+00:00",
+  "status": "EXIT_NONZERO",
+  "stderr": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 368,
+    "complete": true,
+    "sha256": "5fd13cc0b8e749eef727d2fa9eff638dc6622ce4b46f050790d5569c3fa5015c"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 90
+}

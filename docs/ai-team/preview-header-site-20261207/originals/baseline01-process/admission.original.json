@@ -1,0 +1,12 @@
+{
+  "atUTC": "2026-12-07T15:24:15.128709+00:00",
+  "childSeconds": 60,
+  "cleanupSeconds": 5,
+  "diskFreeBytes": 25357586432,
+  "finalReserveSeconds": 10,
+  "memoryAvailableBytes": 9179365376,
+  "ownOutputBudgetBytes": 67108864,
+  "remainingFloorBytes": 1073741824,
+  "requiredAvailableMemoryBytes": 1073741824,
+  "wholeSeconds": 90
+}

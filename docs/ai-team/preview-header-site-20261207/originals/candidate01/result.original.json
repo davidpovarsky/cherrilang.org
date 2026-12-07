@@ -1,0 +1,821 @@
+{
+  "schema": "cherri-site-preview-header-adoption/1",
+  "startedUTC": "2026-12-07T15:36:41.984Z",
+  "sourceCommit": "5c7cb175ee549664d70654db31bb824dffa27ee0",
+  "sourceStatus": "",
+  "actualVendorPath": "assets/vendor/preview-shortcut/9ba2ef13",
+  "inputsBefore": {
+    "assets/shortcut-preview/index.html": "a038217019d5231d156ffd77dda298972261bf3d8d6011790237e007cfac96d7",
+    "assets/shortcut-preview/preview.js": "01dd6c71b993765d5863c544e5d1f476702650cbfb52a784fa654bb3ecd762f4",
+    "assets/shortcut-preview/preview.css": "48360cf76139c926eb00240fdeb84870878ddfe741442c5463c254c2e9545f0b",
+    "assets/shortcut-preview/sample.cherri": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf",
+    "assets/shortcut-preview/sample.shortcut": "e418ffa6f9604ceabb5d55a6135b1097438d67a68c4ff5f2c54652ba7bf296e5",
+    "assets/shortcut-preview/sample-provenance.json": "6bc78c094b704b0ae6925c99d1524b3ec8f1b702414b83c85e82ded627835f1a",
+    "assets/vendor/preview-shortcut/9ba2ef13/main.mjs": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+    "assets/vendor/preview-shortcut/9ba2ef13/main.css": "c4901b220979857aa96dfa7790fb1e885ab785ce5aabe4728548ca010099e836",
+    "assets/vendor/preview-shortcut/9ba2ef13/LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+    "assets/vendor/preview-shortcut/9ba2ef13/provenance.json": "82aee3f571c9257707ffca777582561b647a17506d92b2338717b2257d375b8c",
+    "assets/vendor/preview-shortcut/6e346d0e/catalog.original.json": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14",
+    "scripts/fixtures/preview-catalog-shortcuts.shortcut": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a",
+    "scripts/fixtures/preview-header-unknown.json": "9b560efe4e34bb544edc54b3862b2eb64bc2bc69abdf55d5f5bbeb9a8267a293",
+    "scripts/test_preview_consumer.mjs": "f4021576e2d8472334ea991126220e2805d5c6e95570fa4a4c12851d7c92da5b",
+    "scripts/test_preview_descriptors.mjs": "b016ff13acc5b2933f9645e91a0297433dcb07a96a825ce947cbc336a8d483d0",
+    "scripts/test_preview_header_wrap.mjs": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea"
+  },
+  "testSHA256": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea",
+  "cases": [
+    {
+      "name": "header/site-original-390-rtl",
+      "startedUTC": "2026-12-07T15:36:42.294Z",
+      "status": "PASS",
+      "uploadSHA256": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a",
+      "geometry": {
+        "direction": "rtl",
+        "previewDirection": "rtl",
+        "title": {
+          "left": 47.1875,
+          "right": 322,
+          "top": 771.046875,
+          "bottom": 1062,
+          "width": 274.8125,
+          "height": 290.953125
+        },
+        "card": {
+          "left": 28,
+          "right": 362,
+          "width": 334
+        },
+        "rows": [
+          {
+            "text": "Receives",
+            "rects": [
+              {
+                "left": 250.21875,
+                "right": 322,
+                "top": 774.046875,
+                "bottom": 790.046875,
+                "width": 71.78125,
+                "height": 16
+              }
+            ]
+          },
+          {
+            "text": "Media, WFAppContentItem, App store app, Article, WFBooleanContentItem, Contact, WFContentItem, Map link, Date, Dictionary, Email address, Folder, File, Image, Location, Number, PDF, Phone number, Rich Text, Safari web page, Text, URL, iTunes Product",
+            "rects": [
+              {
+                "left": 55.1875,
+                "right": 277.40625,
+                "top": 801.890625,
+                "bottom": 817.890625,
+                "width": 222.21875,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 238.671875,
+                "top": 824.9375,
+                "bottom": 840.9375,
+                "width": 183.484375,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 253.203125,
+                "top": 847.984375,
+                "bottom": 863.984375,
+                "width": 198.015625,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 300.328125,
+                "top": 871.03125,
+                "bottom": 887.03125,
+                "width": 245.140625,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 281.421875,
+                "top": 894.078125,
+                "bottom": 910.078125,
+                "width": 226.234375,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 285.078125,
+                "top": 917.125,
+                "bottom": 933.125,
+                "width": 229.890625,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 298.890625,
+                "top": 940.171875,
+                "bottom": 956.171875,
+                "width": 243.703125,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 296.734375,
+                "top": 963.21875,
+                "bottom": 979.21875,
+                "width": 241.546875,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 312.9375,
+                "top": 986.265625,
+                "bottom": 1002.265625,
+                "width": 257.75,
+                "height": 16
+              }
+            ]
+          },
+          {
+            "text": "input from",
+            "rects": [
+              {
+                "left": 236.140625,
+                "right": 322,
+                "top": 1014.109375,
+                "bottom": 1030.109375,
+                "width": 85.859375,
+                "height": 16
+              }
+            ]
+          },
+          {
+            "text": "Apple Watch, Search",
+            "rects": [
+              {
+                "left": 145.640625,
+                "right": 314,
+                "top": 1041.953125,
+                "bottom": 1057.953125,
+                "width": 168.359375,
+                "height": 16
+              }
+            ]
+          }
+        ],
+        "clipped": [],
+        "whiteSpace": "normal",
+        "documentWidth": 390,
+        "documentScrollWidth": 390
+      },
+      "visibleHeader": "layers_fillReceivesMedia, WFAppContentItem, App store app, Article, WFBooleanContentItem, Contact, WFContentItem, Map link, Date, Dictionary, Email address, Folder, File, Image, Location, Number, PDF, Phone number, Rich Text, Safari web page, Text, URL, iTunes Productinput fromApple Watch, SearchIf there's nowhere to output:Continue",
+      "completedUTC": "2026-12-07T15:36:43.770Z"
+    },
+    {
+      "name": "header/site-original-320-ltr",
+      "startedUTC": "2026-12-07T15:36:43.793Z",
+      "status": "PASS",
+      "uploadSHA256": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a",
+      "geometry": {
+        "direction": "ltr",
+        "previewDirection": "ltr",
+        "title": {
+          "left": 71.1875,
+          "right": 276,
+          "top": 840.65625,
+          "bottom": 1223.796875,
+          "width": 204.8125,
+          "height": 383.140625
+        },
+        "card": {
+          "left": 28,
+          "right": 292,
+          "width": 264
+        },
+        "rows": [
+          {
+            "text": "Receives",
+            "rects": [
+              {
+                "left": 71.1875,
+                "right": 142.96875,
+                "top": 843.65625,
+                "bottom": 859.65625,
+                "width": 71.78125,
+                "height": 16
+              }
+            ]
+          },
+          {
+            "text": "Media, WFAppContentItem, App store app, Article, WFBooleanContentItem, Contact, WFContentItem, Map link, Date, Dictionary, Email address, Folder, File, Image, Location, Number, PDF, Phone number, Rich Text, Safari web page, Text, URL, iTunes Product",
+            "rects": [
+              {
+                "left": 79.1875,
+                "right": 133.6875,
+                "top": 871.5,
+                "bottom": 887.5,
+                "width": 54.5,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 241.890625,
+                "top": 894.546875,
+                "bottom": 910.546875,
+                "width": 162.703125,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 262.671875,
+                "top": 917.59375,
+                "bottom": 933.59375,
+                "width": 183.484375,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 256.734375,
+                "top": 940.640625,
+                "bottom": 956.640625,
+                "width": 177.546875,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 172.828125,
+                "top": 963.6875,
+                "bottom": 979.6875,
+                "width": 93.640625,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 251.15625,
+                "top": 986.734375,
+                "bottom": 1002.734375,
+                "width": 171.96875,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 256.015625,
+                "top": 1009.78125,
+                "bottom": 1025.78125,
+                "width": 176.828125,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 257.953125,
+                "top": 1032.828125,
+                "bottom": 1048.828125,
+                "width": 178.765625,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 254.4375,
+                "top": 1055.875,
+                "bottom": 1071.875,
+                "width": 175.25,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 243.171875,
+                "top": 1078.921875,
+                "bottom": 1094.921875,
+                "width": 163.984375,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 229.296875,
+                "top": 1101.96875,
+                "bottom": 1117.96875,
+                "width": 150.109375,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 260.484375,
+                "top": 1125.015625,
+                "bottom": 1141.015625,
+                "width": 181.296875,
+                "height": 16
+              },
+              {
+                "left": 79.1875,
+                "right": 242.09375,
+                "top": 1148.0625,
+                "bottom": 1164.0625,
+                "width": 162.90625,
+                "height": 16
+              }
+            ]
+          },
+          {
+            "text": "input from",
+            "rects": [
+              {
+                "left": 71.1875,
+                "right": 157.046875,
+                "top": 1175.90625,
+                "bottom": 1191.90625,
+                "width": 85.859375,
+                "height": 16
+              }
+            ]
+          },
+          {
+            "text": "Apple Watch, Search",
+            "rects": [
+              {
+                "left": 79.1875,
+                "right": 247.546875,
+                "top": 1203.75,
+                "bottom": 1219.75,
+                "width": 168.359375,
+                "height": 16
+              }
+            ]
+          }
+        ],
+        "clipped": [],
+        "whiteSpace": "normal",
+        "documentWidth": 320,
+        "documentScrollWidth": 320
+      },
+      "visibleHeader": "layers_fillReceivesMedia, WFAppContentItem, App store app, Article, WFBooleanContentItem, Contact, WFContentItem, Map link, Date, Dictionary, Email address, Folder, File, Image, Location, Number, PDF, Phone number, Rich Text, Safari web page, Text, URL, iTunes Productinput fromApple Watch, SearchIf there's nowhere to output:Continue",
+      "completedUTC": "2026-12-07T15:36:44.922Z"
+    },
+    {
+      "name": "header/site-opaque-320-rtl",
+      "startedUTC": "2026-12-07T15:36:44.934Z",
+      "status": "PASS",
+      "uploadSHA256": "255da7975db19bc9278ff6478008a36a40b87bd9ae46894803efc615878b4a32",
+      "geometry": {
+        "direction": "rtl",
+        "previewDirection": "rtl",
+        "title": {
+          "left": 47.1875,
+          "right": 252,
+          "top": 873.921875,
+          "bottom": 1141.828125,
+          "width": 204.8125,
+          "height": 267.90625
+        },
+        "card": {
+          "left": 28,
+          "right": 292,
+          "width": 264
+        },
+        "rows": [
+          {
+            "text": "Receives",
+            "rects": [
+              {
+                "left": 180.21875,
+                "right": 252,
+                "top": 876.921875,
+                "bottom": 892.921875,
+                "width": 71.78125,
+                "height": 16
+              }
+            ]
+          },
+          {
+            "text": "QA_UNKNOWN_INPUT_abcdefghijklmnopqrstuvwxyz_אבגדהוזחטיכלמנסעפצקרשת_<em>raw</em>",
+            "rects": [
+              {
+                "left": 55.1875,
+                "right": 236.671875,
+                "top": 904.765625,
+                "bottom": 920.765625,
+                "width": 181.484375,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 243.484375,
+                "top": 927.8125,
+                "bottom": 943.8125,
+                "width": 188.296875,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 194.171875,
+                "top": 950.859375,
+                "bottom": 966.859375,
+                "width": 138.984375,
+                "height": 16
+              },
+              {
+                "left": 194.171875,
+                "right": 243.890625,
+                "top": 950.859375,
+                "bottom": 966.859375,
+                "width": 49.71875,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 164.171875,
+                "top": 973.90625,
+                "bottom": 989.90625,
+                "width": 108.984375,
+                "height": 16
+              },
+              {
+                "left": 164.171875,
+                "right": 242.296875,
+                "top": 973.90625,
+                "bottom": 989.90625,
+                "width": 78.125,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 67.25,
+                "top": 996.953125,
+                "bottom": 1012.953125,
+                "width": 12.0625,
+                "height": 16
+              }
+            ]
+          },
+          {
+            "text": "input from",
+            "rects": [
+              {
+                "left": 166.140625,
+                "right": 252,
+                "top": 1024.796875,
+                "bottom": 1040.796875,
+                "width": 85.859375,
+                "height": 16
+              }
+            ]
+          },
+          {
+            "text": "QA_UNKNOWN_SURFACE_ABCDEFGHIJKLMNOPQRSTUVWXYZ_שלום_<&>",
+            "rects": [
+              {
+                "left": 55.1875,
+                "right": 243.03125,
+                "top": 1052.640625,
+                "bottom": 1068.640625,
+                "width": 187.84375,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 240.53125,
+                "top": 1075.6875,
+                "bottom": 1091.6875,
+                "width": 185.34375,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 128.765625,
+                "top": 1098.734375,
+                "bottom": 1114.734375,
+                "width": 73.578125,
+                "height": 16
+              },
+              {
+                "left": 128.765625,
+                "right": 242.921875,
+                "top": 1098.734375,
+                "bottom": 1114.734375,
+                "width": 114.15625,
+                "height": 16
+              },
+              {
+                "left": 55.1875,
+                "right": 67.25,
+                "top": 1121.78125,
+                "bottom": 1137.78125,
+                "width": 12.0625,
+                "height": 16
+              }
+            ]
+          }
+        ],
+        "clipped": [],
+        "whiteSpace": "normal",
+        "documentWidth": 320,
+        "documentScrollWidth": 320
+      },
+      "visibleHeader": "layers_fillReceivesQA_UNKNOWN_INPUT_abcdefghijklmnopqrstuvwxyz_אבגדהוזחטיכלמנסעפצקרשת_<em>raw</em>input fromQA_UNKNOWN_SURFACE_ABCDEFGHIJKLMNOPQRSTUVWXYZ_שלום_<&>If there's nowhere to output:Continue",
+      "completedUTC": "2026-12-07T15:36:46.246Z"
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "requests": [
+    {
+      "case": "header/site-original-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/6e346d0e/catalog.original.json"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/6e346d0e/catalog.original.json"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/6e346d0e/catalog.original.json"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    }
+  ],
+  "responses": [
+    {
+      "case": "header/site-original-390-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/6e346d0e/catalog.original.json"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "header/site-original-390-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/6e346d0e/catalog.original.json"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "header/site-original-320-ltr",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/vendor/preview-shortcut/6e346d0e/catalog.original.json"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "header/site-opaque-320-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:34199/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    }
+  ],
+  "rendererComponentTestsRun": 0,
+  "originalWebsiteCasesRun": 0,
+  "descriptorWebsiteCasesRun": 0,
+  "compilerInvocations": 0,
+  "nativeRuntimeInvocations": 0,
+  "sitePublished": false,
+  "status": "PASS",
+  "browserVersion": "159.0.8154.6",
+  "inputsAfter": {
+    "assets/shortcut-preview/index.html": "a038217019d5231d156ffd77dda298972261bf3d8d6011790237e007cfac96d7",
+    "assets/shortcut-preview/preview.js": "01dd6c71b993765d5863c544e5d1f476702650cbfb52a784fa654bb3ecd762f4",
+    "assets/shortcut-preview/preview.css": "48360cf76139c926eb00240fdeb84870878ddfe741442c5463c254c2e9545f0b",
+    "assets/shortcut-preview/sample.cherri": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf",
+    "assets/shortcut-preview/sample.shortcut": "e418ffa6f9604ceabb5d55a6135b1097438d67a68c4ff5f2c54652ba7bf296e5",
+    "assets/shortcut-preview/sample-provenance.json": "6bc78c094b704b0ae6925c99d1524b3ec8f1b702414b83c85e82ded627835f1a",
+    "assets/vendor/preview-shortcut/9ba2ef13/main.mjs": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+    "assets/vendor/preview-shortcut/9ba2ef13/main.css": "c4901b220979857aa96dfa7790fb1e885ab785ce5aabe4728548ca010099e836",
+    "assets/vendor/preview-shortcut/9ba2ef13/LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+    "assets/vendor/preview-shortcut/9ba2ef13/provenance.json": "82aee3f571c9257707ffca777582561b647a17506d92b2338717b2257d375b8c",
+    "assets/vendor/preview-shortcut/6e346d0e/catalog.original.json": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14",
+    "scripts/fixtures/preview-catalog-shortcuts.shortcut": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a",
+    "scripts/fixtures/preview-header-unknown.json": "9b560efe4e34bb544edc54b3862b2eb64bc2bc69abdf55d5f5bbeb9a8267a293",
+    "scripts/test_preview_consumer.mjs": "f4021576e2d8472334ea991126220e2805d5c6e95570fa4a4c12851d7c92da5b",
+    "scripts/test_preview_descriptors.mjs": "b016ff13acc5b2933f9645e91a0297433dcb07a96a825ce947cbc336a8d483d0",
+    "scripts/test_preview_header_wrap.mjs": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea"
+  },
+  "inputsUnchanged": true,
+  "completedUTC": "2026-12-07T15:36:46.374Z"
+}

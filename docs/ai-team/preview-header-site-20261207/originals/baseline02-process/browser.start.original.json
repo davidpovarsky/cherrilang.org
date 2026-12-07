@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "node",
+    "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source/scripts/test_preview_header_wrap.mjs"
+  ],
+  "cancelled": false,
+  "commandSeconds": 60,
+  "effectiveCommandSeconds": 60.0000037610298,
+  "error": null,
+  "exitCode": null,
+  "name": "browser",
+  "ownershipVerified": true,
+  "pgid": 2065505,
+  "pid": 2065505,
+  "sid": 2065505,
+  "startedAt": "2026-12-07T15:35:33.166212+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 90
+}

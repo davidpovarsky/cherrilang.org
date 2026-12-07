@@ -1,0 +1,193 @@
+{
+  "schema": "cherri-site-synthetic-header-controls/1",
+  "originalFixtureSHA256": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a",
+  "syntheticChangedFields": [
+    "WFWorkflowInputContentItemClasses",
+    "WFWorkflowTypes"
+  ],
+  "unknownInput": "QA_UNKNOWN_INPUT_abcdefghijklmnopqrstuvwxyz_אבגדהוזחטיכלמנסעפצקרשת_<em>raw</em>",
+  "unknownWorkflow": "QA_UNKNOWN_SURFACE_ABCDEFGHIJKLMNOPQRSTUVWXYZ_שלום_<&>",
+  "document": {
+    "WFWorkflowActions": [
+      {
+        "WFWorkflowActionIdentifier": "com.apple.shortcuts.RenameShortcutAction",
+        "WFWorkflowActionParameters": {
+          "AppIntentDescriptor": {
+            "AppIntentIdentifier": "RenameShortcutAction",
+            "BundleIdentifier": "com.apple.shortcuts",
+            "Name": "Shortcuts",
+            "TeamIdentifier": "0000000000"
+          },
+          "CustomOutputName": "shortcut",
+          "UUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+          "name": "Cherri — קיצור <&> 🙂",
+          "shortcut": {
+            "Value": {
+              "Type": "ExtensionInput"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          }
+        }
+      },
+      {
+        "WFWorkflowActionIdentifier": "com.apple.shortcuts.AddShortcutToHomeScreenAction",
+        "WFWorkflowActionParameters": {
+          "AppIntentDescriptor": {
+            "AppIntentIdentifier": "AddShortcutToHomeScreenAction",
+            "BundleIdentifier": "com.apple.shortcuts",
+            "Name": "Shortcuts",
+            "TeamIdentifier": "0000000000"
+          },
+          "UUID": "4c84f367-e40b-4d15-8fb2-bb4607dd2d84",
+          "image": {
+            "Value": {
+              "Type": "ExtensionInput"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          },
+          "shortcut": {
+            "Value": {
+              "OutputName": "shortcut",
+              "OutputUUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+              "Type": "ActionOutput"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          },
+          "title": ""
+        }
+      },
+      {
+        "WFWorkflowActionIdentifier": "com.apple.shortcuts.ChangeShortcutIconAction",
+        "WFWorkflowActionParameters": {
+          "AppIntentDescriptor": {
+            "AppIntentIdentifier": "ChangeShortcutIconAction",
+            "BundleIdentifier": "com.apple.shortcuts",
+            "Name": "Shortcuts",
+            "TeamIdentifier": "0000000000"
+          },
+          "UUID": "434385e8-abf9-4ed8-8fae-1b3d7e872da8",
+          "shortcut": {
+            "Value": {
+              "OutputName": "shortcut",
+              "OutputUUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+              "Type": "ActionOutput"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          }
+        }
+      },
+      {
+        "WFWorkflowActionIdentifier": "com.apple.shortcuts.GetShortcutAttributesAction",
+        "WFWorkflowActionParameters": {
+          "AppIntentDescriptor": {
+            "AppIntentIdentifier": "GetShortcutAttributesAction",
+            "BundleIdentifier": "com.apple.shortcuts",
+            "Name": "Shortcuts",
+            "TeamIdentifier": "0000000000"
+          },
+          "CustomOutputName": "enabled",
+          "UUID": "50d49d9a-e3ac-492c-ab6c-a56fd504d38b",
+          "attribute": "showInShareSheet",
+          "shortcut": {
+            "Value": {
+              "OutputName": "shortcut",
+              "OutputUUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+              "Type": "ActionOutput"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          }
+        }
+      },
+      {
+        "WFWorkflowActionIdentifier": "com.apple.shortcuts.SetShortcutAttributesAction",
+        "WFWorkflowActionParameters": {
+          "AppIntentDescriptor": {
+            "AppIntentIdentifier": "SetShortcutAttributesAction",
+            "BundleIdentifier": "com.apple.shortcuts",
+            "Name": "Shortcuts",
+            "TeamIdentifier": "0000000000"
+          },
+          "UUID": "a6461c9a-8d11-4ee8-8dee-21b724afdd23",
+          "attribute": "showInShareSheet",
+          "operation": "turn",
+          "shortcut": {
+            "Value": {
+              "OutputName": "shortcut",
+              "OutputUUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+              "Type": "ActionOutput"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          },
+          "state": {
+            "Value": {
+              "OutputName": "enabled",
+              "OutputUUID": "50d49d9a-e3ac-492c-ab6c-a56fd504d38b",
+              "Type": "ActionOutput"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          }
+        }
+      },
+      {
+        "WFWorkflowActionIdentifier": "com.apple.shortcuts.MoveShortcutToFolderAction",
+        "WFWorkflowActionParameters": {
+          "AppIntentDescriptor": {
+            "AppIntentIdentifier": "MoveShortcutToFolderAction",
+            "BundleIdentifier": "com.apple.shortcuts",
+            "Name": "Shortcuts",
+            "TeamIdentifier": "0000000000"
+          },
+          "UUID": "cd595776-e0db-4137-a387-4923678ec68a",
+          "folder": {
+            "Value": {
+              "Type": "ExtensionInput"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          },
+          "shortcuts": {
+            "Value": {
+              "OutputName": "shortcut",
+              "OutputUUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+              "Type": "ActionOutput"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          }
+        }
+      },
+      {
+        "WFWorkflowActionIdentifier": "com.apple.shortcuts.OpenNavigationDestinationAction",
+        "WFWorkflowActionParameters": {
+          "AppIntentDescriptor": {
+            "AppIntentIdentifier": "OpenNavigationDestinationAction",
+            "BundleIdentifier": "com.apple.shortcuts",
+            "Name": "Shortcuts",
+            "TeamIdentifier": "0000000000"
+          },
+          "UUID": "ff97e065-5a28-48dc-96e4-b0352b0c7c32",
+          "target": {
+            "Value": {
+              "Type": "ExtensionInput"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          }
+        }
+      }
+    ],
+    "WFWorkflowClientVersion": "5037.0.17",
+    "WFWorkflowHasOutputFallback": false,
+    "WFWorkflowHasShortcutInputVariables": true,
+    "WFWorkflowIcon": {
+      "WFWorkflowIconGlyphNumber": 61440,
+      "WFWorkflowIconStartColor": 3031607807
+    },
+    "WFWorkflowImportQuestions": [],
+    "WFWorkflowInputContentItemClasses": [
+      "QA_UNKNOWN_INPUT_abcdefghijklmnopqrstuvwxyz_אבגדהוזחטיכלמנסעפצקרשת_<em>raw</em>"
+    ],
+    "WFWorkflowMinimumClientVersion": 900,
+    "WFWorkflowMinimumClientVersionString": "900",
+    "WFWorkflowTypes": [
+      "QA_UNKNOWN_SURFACE_ABCDEFGHIJKLMNOPQRSTUVWXYZ_שלום_<&>"
+    ]
+  }
+}

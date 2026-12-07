@@ -1,0 +1,30 @@
+{
+  "atUTC": "2026-12-07T15:44:56.743441+00:00",
+  "findings": [
+    "390px RTL: complete multi-line input type list and Apple Watch/Search source visible within white input card.",
+    "320px LTR: all 23 input classes remain visible across wrapped lines, including split long raw identifiers; no input-header text is truncated.",
+    "320px RTL opaque controls: full Hebrew/Latin unknown input and surface strings remain visible and literal <em> text is escaped; no data normalization.",
+    "Seven action cards remain present in each full-page screenshot. Existing action-title truncation and parameter-label ellipsis remain visible outside the input-header scope, so this is not full-page readability acceptance."
+  ],
+  "images": {
+    "site-header-320-ltr.png": {
+      "bytes": 157811,
+      "sha256": "3af3f9fee37a5869733b0d64fc41eed0575ee87bc3a2a1b4144aeec2aa4a29c3"
+    },
+    "site-header-320-rtl-opaque.png": {
+      "bytes": 154676,
+      "sha256": "ba719408f6d2e880ccfbdadc2954e5b261485c2a8e2df542de0ca4d61df6c0c0"
+    },
+    "site-header-390-rtl.png": {
+      "bytes": 156988,
+      "sha256": "e082c60e35730f551f3b31d081dbf92c82d959bd739f321f24531a27c2bc1a03"
+    }
+  },
+  "method": "Viewed all three original full-page candidate screenshots through Sentinel read_media, after reading actual browser Range geometry and source-bound process originals.",
+  "nativeUI": false,
+  "publicWebsiteObserved": false,
+  "reviewer": "agent-9221ee8da3aa4f39bc7365bd8fc1d490",
+  "schema": "cherri-site-header-human-image-review/1",
+  "source": "5c7cb175ee549664d70654db31bb824dffa27ee0",
+  "status": "PASS_INPUT_HEADER_VISUAL_SCOPE"
+}

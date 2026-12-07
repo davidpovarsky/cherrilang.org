@@ -1,0 +1,110 @@
+{
+  "admission": {
+    "atUTC": "2026-12-07T15:35:32.703005+00:00",
+    "childSeconds": 60,
+    "cleanupSeconds": 5,
+    "diskFreeBytes": 24323366912,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 8637001728,
+    "ownOutputBudgetBytes": 67108864,
+    "remainingFloorBytes": 1073741824,
+    "requiredAvailableMemoryBytes": 1073741824,
+    "wholeSeconds": 90
+  },
+  "atUTC": "2026-12-07T15:35:37.453822+00:00",
+  "browserExecutable": {
+    "bytes": 216255824,
+    "path": "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/browser-cache/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+    "sha256": "24eb0a14de64ab0c9c2e283a5512ca817db64af8fd853cdb4d818f19a8e23b9b"
+  },
+  "browserRestorationReceiptSHA256": "86d97583cf23a1603b75c71a8c4e93ffd05f3eda1fbcf3755abd494cee0655a0",
+  "browserResultSHA256": "bad86a2aa905b507104225aeae4f88ef7e2309b8252176197c971e65949773b4",
+  "browserStatus": "FAIL",
+  "builds": 0,
+  "cases": [
+    {
+      "error": "AssertionError [ERR_ASSERTION]: Header text outside its visible title box: [{\"text\":\"Media, WFAppContentItem, App store app, Article, WFBooleanContentItem, Contact, WFContentItem, Map link, Date, Dictionary, Email address, Folder, File, Image, Location, Number, PDF, Phone number, Rich Text, Safari web page, Text, URL, iTunes Product\",\"rect\":{\"left\":-1773.984375,\"right\":314,\"top\":801.890625,\"bottom\":817.890625,\"width\":2087.984375,\"height\":16}}]\n\n1 !== 0\n\n    at file:///mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source/scripts/test_preview_header_wrap.mjs:144:14",
+      "name": "header/site-original-390-rtl",
+      "status": "FAIL"
+    },
+    {
+      "error": "AssertionError [ERR_ASSERTION]: Header text outside its visible title box: [{\"text\":\"Media, WFAppContentItem, App store app, Article, WFBooleanContentItem, Contact, WFContentItem, Map link, Date, Dictionary, Email address, Folder, File, Image, Location, Number, PDF, Phone number, Rich Text, Safari web page, Text, URL, iTunes Product\",\"rect\":{\"left\":79.1875,\"right\":2167.171875,\"top\":871.5,\"bottom\":887.5,\"width\":2087.984375,\"height\":16}}]\n\n1 !== 0\n\n    at file:///mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source/scripts/test_preview_header_wrap.mjs:144:14",
+      "name": "header/site-original-320-ltr",
+      "status": "FAIL"
+    },
+    {
+      "error": "AssertionError [ERR_ASSERTION]: Header text outside its visible title box: [{\"text\":\"QA_UNKNOWN_INPUT_abcdefghijklmnopqrstuvwxyz_\u05d0\u05d1\u05d2\u05d3\u05d4\u05d5\u05d6\u05d7\u05d8\u05d9\u05db\u05dc\u05de\u05e0\u05e1\u05e2\u05e4\u05e6\u05e7\u05e8\u05e9\u05ea_<em>raw</em>\",\"rect\":{\"left\":-513.65625,\"right\":-501.59375,\"top\":904.765625,\"bottom\":920.765625,\"width\":12.0625,\"height\":16}},{\"text\":\"QA_UNKNOWN_INPUT_abcdefghijklmnopqrstuvwxyz_\u05d0\u05d1\u05d2\u05d3\u05d4\u05d5\u05d6\u05d7\u05d8\u05d9\u05db\u05dc\u05de\u05e0\u05e1\u05e2\u05e4\u05e6\u05e7\u05e8\u05e9\u05ea_<em>raw</em>\",\"rect\":{\"left\":-501.59375,\"right\":-392.609375,\"top\":904.765625,\"bottom\":920.765625,\"width\":108.984375,\"height\":16}},{\"text\":\"QA_UNKNOWN_INPUT_abcdefghijklmnopqrstuvwxyz_\u05d0\u05d1\u05d2\u05d3\u05d4\u05d5\u05d6\u05d7\u05d8\u05d9\u05db\u05dc\u05de\u05e0\u05e1\u05e2\u05e4\u05e6\u05e7\u05e8\u05e9\u05ea_<em>raw</em>\",\"rect\":{\"left\":-392.609375,\"right\":-175.5,\"top\":904.765625,\"bottom\":920.765625,\"width\":217.109375,\"height\":16}},{\"text\":\"QA_UNKNOWN_INPUT_abcdefghijklmnopqrstuvwxyz_\u05d0\u05d1\u05d2\u05d3\u05d4\u05d5\u05d6\u05d7\u05d8\u05d9\u05db\u05dc\u05de\u05e0\u05e1\u05e2\u05e4\u05e6\u05e7\u05e8\u05e9\u05ea_<em>raw</em>\",\"rect\":{\"left\":-175.5,\"right\":244,\"top\":904.765625,\"bottom\":920.765625,\"width\":419.5,\"height\":16}},{\"text\":\"QA_UNKNOWN_SURFACE_ABCDEFGHIJKLMNOPQRSTUVWXYZ_\u05e9\u05dc\u05d5\u05dd_<&>\",\"rect\":{\"left\":-328.96875,\"right\":-243.328125,\"top\":960.453125,\"bottom\":976.453125,\"width\":85.640625,\"height\":16}},{\"text\":\"QA_UNKNOWN_SURFACE_ABCDEFGHIJKLMNOPQRSTUVWXYZ_\u05e9\u05dc\u05d5\u05dd_<&>\",\"rect\":{\"left\":-243.328125,\"right\":244,\"top\":960.453125,\"bottom\":976.453125,\"width\":487.328125,\"height\":16}}]\n\n6 !== 0\n\n    at file:///mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source/scripts/test_preview_header_wrap.mjs:144:14",
+      "name": "header/site-opaque-320-rtl",
+      "status": "FAIL"
+    }
+  ],
+  "componentCasesReplayed": 0,
+  "driverSHA256": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea",
+  "oldDescriptorCasesReplayed": 0,
+  "oldWebsiteCasesReplayed": 0,
+  "phase": "baseline02",
+  "process": {
+    "argv": [
+      "node",
+      "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source/scripts/test_preview_header_wrap.mjs"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 60,
+    "effectiveCommandSeconds": 60.0000037610298,
+    "elapsedSeconds": 3.2003497440600768,
+    "error": null,
+    "exitCode": 1,
+    "finishedAt": "2026-12-07T15:35:36.366344+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "browser",
+    "ownerElapsedSeconds": 3.200455066980794,
+    "pgid": 2065505,
+    "pid": 2065505,
+    "sid": 2065505,
+    "startedAt": "2026-12-07T15:35:33.166212+00:00",
+    "status": "EXIT_NONZERO",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 368,
+      "complete": true,
+      "sha256": "5fd13cc0b8e749eef727d2fa9eff638dc6622ce4b46f050790d5569c3fa5015c"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 90
+  },
+  "schema": "cherri-site-header-original-process/1",
+  "source": "0a7b9b475c6dce68e56065b2cf09fdfaaabd97e7",
+  "sourceFiles": 163,
+  "sourceStatus": " M PROJECT_BOARD.md\n?? assets/vendor/preview-shortcut/9ba2ef13/\n?? scripts/fixtures/preview-header-unknown.json\n?? scripts/test_preview_header_wrap.mjs\n",
+  "sourceUnchanged": true
+}
