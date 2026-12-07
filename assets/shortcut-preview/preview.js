@@ -1,4 +1,4 @@
-import {ShortcutPreview} from '../vendor/preview-shortcut/e75798ab/main.mjs';
+import {registerActionCatalog, ShortcutPreview} from '../vendor/preview-shortcut/6e346d0e/main.mjs';
 
 const fileInput = document.querySelector('#shortcut-file');
 const exampleButton = document.querySelector('#load-example');
@@ -14,6 +14,27 @@ let generation = 0;
 let requestController;
 let displayedName = 'Shortcut';
 const emptyDocument = () => ({WFWorkflowActions: []});
+
+// Register the exact compiler catalog before the existing renderer first mounts.
+const catalogStatus = document.querySelector('#catalog-status');
+const catalogController = new AbortController();
+const catalogDeadline = setTimeout(() => catalogController.abort(), 10000);
+const startupControls = [fileInput, exampleButton, clearButton, directionInput];
+startupControls.forEach(control => { control.disabled = true; });
+status.textContent = 'Loading action labels…';
+try {
+  const catalogBytes = await bytes('../vendor/preview-shortcut/6e346d0e/catalog.original.json', catalogController.signal);
+  if (await digest(catalogBytes) !== '40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14') {
+    throw new Error('Catalog identity mismatch');
+  }
+  registerActionCatalog(JSON.parse(new TextDecoder('utf-8', {fatal: true}).decode(catalogBytes)));
+} catch {
+  catalogStatus.textContent = 'Action labels could not be loaded. You can still preview your shortcut.';
+  catalogStatus.hidden = false;
+} finally {
+  clearTimeout(catalogDeadline);
+  startupControls.forEach(control => { control.disabled = false; });
+}
 const createPreview = () => new ShortcutPreview({
   selector: '#shortcut-preview', data: emptyDocument(),
   name: displayedName, header: true, meta: true, variables: true,

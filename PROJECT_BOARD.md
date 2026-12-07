@@ -132,3 +132,8 @@ Older completed/superseded items that still have historical value.
 - Bind both original documentation producers and the source-bound nested Hebrew example to compiler 4939c84014eb165ad7a47847ea970c74a604e0bd. Copy the complete canonical action and trigger references with the existing frontmatter; preserve all generator checks and corruption controls.
 - Adopt the independently reviewed shared Preview package at e75798ab / delivery 7e9046fd. Explicit empty text retains its actual value; missing values retain the original placeholder behavior. Keep the prior immutable package and unchanged stylesheet/license.
 - Current generated-reference, executable snippet, rendered-site, browser consumer and coherent Skill tuple qualification remain distinct gates. This source commit does not claim publication, Apple runtime, Inspector acceptance or full project completion.
+
+## 2026-12-07 — Canonical catalog in the original Preview consumer
+
+- Adopt shared Preview source 6e346d0e / delivery 7e3804fa and the exact compiler 4939c840 catalog: 674 original entries. Register the verified catalog before the existing renderer mounts; preserve literal fallback and local-file access if catalog loading fails.
+- Preserve all six original consumer cases and add two actual consumer checks for the seven Shortcuts titles and an altered catalog. Shared package acceptance and independent review are retained separately; current site execution and publication are not implied by this source change.

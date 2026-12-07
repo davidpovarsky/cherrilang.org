@@ -22,10 +22,12 @@ const sourcePaths = [
   'assets/shortcut-preview/index.html', 'assets/shortcut-preview/preview.js',
   'assets/shortcut-preview/preview.css', 'assets/shortcut-preview/sample.cherri',
   'assets/shortcut-preview/sample.shortcut', 'assets/shortcut-preview/sample-provenance.json',
-  'assets/vendor/preview-shortcut/e75798ab/main.mjs',
-  'assets/vendor/preview-shortcut/e75798ab/main.css',
-  'assets/vendor/preview-shortcut/e75798ab/LICENSE',
-  'assets/vendor/preview-shortcut/e75798ab/provenance.json',
+  'assets/vendor/preview-shortcut/6e346d0e/main.mjs',
+  'assets/vendor/preview-shortcut/6e346d0e/main.css',
+  'assets/vendor/preview-shortcut/6e346d0e/LICENSE',
+  'assets/vendor/preview-shortcut/6e346d0e/provenance.json',
+  'assets/vendor/preview-shortcut/6e346d0e/catalog.original.json',
+  'scripts/fixtures/preview-catalog-shortcuts.shortcut',
   'scripts/test_preview_consumer.mjs',
 ];
 const pins = () => Object.fromEntries(sourcePaths.map(path => [path, sha(readFileSync(resolve(root, path)))]));
@@ -120,6 +122,38 @@ async function beginHeldExample(page) {
   assert.equal(await status(page).getAttribute('aria-busy'), 'true');
 }
 const caseDefinitions = [
+  ['catalog/actual-site-cards-use-canonical-labels', async (page, record) => {
+    await open(page);
+    const fixture = readFileSync(resolve(root, 'scripts/fixtures/preview-catalog-shortcuts.shortcut'));
+    await input(page).setInputFiles({name: 'Canonical Shortcuts actions.plist', mimeType: 'application/octet-stream', buffer: fixture});
+    await page.waitForFunction(() => document.querySelector('#preview-status').textContent === 'Canonical Shortcuts actions.plist — 7 actions loaded.');
+    record.titles = await page.locator('#shortcut-preview .card[data-action-index] .sp-action-title').allTextContents();
+    assert.deepEqual(record.titles, ['Rename Shortcut', 'Add Shortcut to Home Screen', 'Change Shortcut Icon',
+      'Get Shortcut Attributes', 'Set Shortcut Attributes', 'Move Shortcut', 'Open Folder']);
+    assert.deepEqual(await indices(page), [0, 1, 2, 3, 4, 5, 6]);
+    assert.equal(await page.locator('#catalog-status').isVisible(), false);
+    await page.locator('#shortcut-preview .sp-open-details').click();
+    assert.equal(await page.locator('#shortcut-preview .sp-modal').isVisible(), true);
+    await page.locator('#shortcut-preview .sp-close-details').click();
+    record.catalogRequests = result.requests.filter(request => request.case === record.name &&
+      new URL(request.url).pathname.endsWith('/catalog.original.json')).length;
+    assert.equal(record.catalogRequests, 1);
+    await page.screenshot({path: resolve(output, 'canonical-catalog-site.png'), fullPage: true});
+  }],
+  ['catalog/altered-catalog-preserves-file-preview', async (page, record) => {
+    await page.route('**/catalog.original.json', route => route.fulfill({status: 200, contentType: 'application/json',
+      body: JSON.stringify({ok: true, version: '2', count: 0, actions: []})}));
+    await open(page);
+    assert.equal(await page.locator('#catalog-status').isVisible(), true);
+    assert.equal(await page.locator('#catalog-status').textContent(),
+      'Action labels could not be loaded. You can still preview your shortcut.');
+    await upload(page, 'Local file with unavailable labels.plist');
+    assert.deepEqual(await indices(page), expectedIndices);
+    assert.equal(await input(page).isEnabled(), true);
+    assert.equal(await page.getByRole('button', {name: 'Load example', exact: true}).isEnabled(), true);
+    record.status = await status(page).textContent();
+    await page.unroute('**/catalog.original.json');
+  }],
   ['example/source-and-current-compiler-panels', async (page, record) => {
     await open(page);
     await page.locator('#example-source > summary').click();
