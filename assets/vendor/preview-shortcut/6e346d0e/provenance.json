@@ -1,0 +1,22 @@
+{
+  "schema": "cherri-preview-vendored-package/1",
+  "repository": "https://github.com/davidpovarsky/preview-shortcut",
+  "sourceCommit": "6e346d0ed72a9fe5539745eb75a6b0bb788c0745",
+  "deliveryCommit": "7e3804fabe22f4dff4f48bbf6986f75fba6a990a",
+  "pullRequest": 37,
+  "packageSHA256": "2ce6e8b89596cf1f4869f3a8daae9d367f65feba0939083086da6f0a1bec3198",
+  "catalog": {
+    "compilerCommit": "4939c84014eb165ad7a47847ea970c74a604e0bd",
+    "version": "2",
+    "count": 674,
+    "sha256": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14"
+  },
+  "files": {
+    "catalog.original.json": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14",
+    "LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+    "main.mjs": "2bf1cca0321d865be74a898e6a923d4bd1d7930d9398b4b181e07d8102184593",
+    "main.css": "771c5bf3d7c08026e96c86ff24ba3af94cdc20c4d630687a0dd3fa81f3b0384a"
+  },
+  "independentReviewSHA256": "88f2185e4f2467b737b4b54265c71c8b01af66ce5dbefd24b5674dd3a31bf10a",
+  "qualification": "Shared package accepted; actual site consumer acceptance pending. No Apple execution or publication claim."
+}

@@ -3,8 +3,12 @@
 
 CHERRI_REFERENCE_FIXTURE selects an existing compiler-produced/reference file
 during a staged update. The default is the repository's committed reference.
+CHERRI_ACTION_CATALOG_FIXTURE and CHERRI_CAPABILITIES_FIXTURE must point to
+the original stdout captured from the same pinned compiler by the generator
+gate. Expected native identities are never derived from the document under test.
 These are in-memory reference controls, not a generated or published site.
 """
+import copy
 import hashlib
 import json
 import os
@@ -35,6 +39,18 @@ class GeneratedReferenceContractTests(unittest.TestCase):
         if cls.reference.startswith(verifier.FRONTMATTER):
             cls.reference = cls.reference[len(verifier.FRONTMATTER):]
         cls.native, cls.macros = cls.reference.split(b"## Compiler macros\n")
+        cls.cli_files = {}
+        for variable, attribute in (
+                ("CHERRI_ACTION_CATALOG_FIXTURE", "catalog"),
+                ("CHERRI_CAPABILITIES_FIXTURE", "capabilities")):
+            value = os.environ.get(variable)
+            if not value:
+                raise RuntimeError(variable + " must name original pinned-compiler CLI stdout")
+            path = Path(value)
+            raw = path.read_bytes()
+            cls.cli_files[path] = raw
+            setattr(cls, attribute, verifier.strict_json(raw))
+        cls.count = cls.catalog["count"]
         names = re.findall(rb"^### " + bytes([96]) + rb"([^" + bytes([96]) +
                            rb"\r\n]+)" + bytes([96]) + rb"$",
                            cls.macros, re.MULTILINE)
@@ -45,9 +61,13 @@ class GeneratedReferenceContractTests(unittest.TestCase):
     def tearDownClass(cls):
         if cls.path.read_bytes() != cls.before:
             raise RuntimeError("reference controls changed the actual fixture")
+        for path, before in cls.cli_files.items():
+            if path.read_bytes() != before:
+                raise RuntimeError("reference controls changed original CLI stdout")
 
     def consistent(self, data):
-        return verifier.verify_reference(data, data, verifier.FRONTMATTER + data)
+        return verifier.verify_reference(data, data, verifier.FRONTMATTER + data,
+                                         self.catalog, self.capabilities)
 
     def rejected(self, data, diagnostic):
         self.assertNotEqual(data, self.reference, "fault did not change reference")
@@ -56,9 +76,12 @@ class GeneratedReferenceContractTests(unittest.TestCase):
 
     def test_actual_reference_is_accepted(self):
         result = self.consistent(self.reference)
-        self.assertEqual(result["native_actions"], 505)
+        self.assertEqual(result["native_actions"], self.count)
         self.assertEqual(result["compiler_macros"], 17)
-        self.assertEqual(result["headings"], 522)
+        self.assertEqual(result["headings"], self.count + len(MACROS))
+        self.assertTrue(result["native_identity_match"])
+        self.assertTrue(result["catalog_cli_match"])
+        self.assertEqual(result["schema_fingerprint"], self.capabilities["schemaFingerprint"])
         self.assertEqual(result["reference_sha256"],
                          hashlib.sha256(self.reference).hexdigest())
         self.assertTrue(result["complete_byte_equality"])
@@ -85,7 +108,7 @@ class GeneratedReferenceContractTests(unittest.TestCase):
 
     def test_native_inventory_stays_exact(self):
         chunks = re.split(rb"(?=^### )", self.native, flags=re.MULTILINE)
-        self.assertEqual(len(chunks), 506)
+        self.assertEqual(len(chunks), self.count + 1)
         for name, native in (
                 ("missing", b"".join(chunks[:1] + chunks[2:])),
                 ("duplicate", self.native + chunks[1])):
@@ -103,8 +126,9 @@ class GeneratedReferenceContractTests(unittest.TestCase):
             ("historical_macro_count", self.reference.replace(b"**Compiler Macros:** 17\n",
                                                               b"**Compiler Macros:** 15\n", 1),
              "reference count headers differ"),
-            ("wrong_native_count", self.reference.replace(b"**Total Actions:** 505  \n",
-                                                          b"**Total Actions:** 504  \n", 1),
+            ("wrong_native_count", self.reference.replace(
+                ("**Total Actions:** %d  \n" % self.count).encode(),
+                ("**Total Actions:** %d  \n" % (self.count - 1)).encode(), 1),
              "reference count headers differ"),
         ):
             with self.subTest(name=name):
@@ -120,12 +144,105 @@ class GeneratedReferenceContractTests(unittest.TestCase):
             with self.subTest(name=name):
                 with self.assertRaisesRegex(RuntimeError,
                                             "generated/source/Docs reference bytes differ"):
-                    verifier.verify_reference(self.reference, canonical, docs)
+                    verifier.verify_reference(self.reference, canonical, docs,
+                                              self.catalog, self.capabilities)
 
     def test_original_frontmatter_is_required(self):
         changed = verifier.FRONTMATTER.replace(b"Actions Reference", b"Changed Reference")
         with self.assertRaisesRegex(RuntimeError, "Docs frontmatter bytes differ"):
-            verifier.verify_reference(self.reference, self.reference, changed + self.reference)
+            verifier.verify_reference(self.reference, self.reference, changed + self.reference,
+                                      self.catalog, self.capabilities)
+
+
+    def test_same_count_native_name_substitution_is_rejected(self):
+        heading = re.search(rb"^### `([^`\r\n]+)`$", self.native, re.MULTILINE).group(0)
+        self.rejected(self.reference.replace(heading, b"### `syntheticForeignHeading`", 1),
+                      "reference heading inventory differs")
+
+    def test_native_identifiers_match_original_cli(self):
+        identifier = re.search(rb"^\*\*Apple Identifier:\*\* `([^`\r\n]+)`  $",
+                               self.native, re.MULTILINE)
+        other = next(row["shortcutIdentifier"].encode() for row in self.catalog["actions"]
+                     if row["shortcutIdentifier"].encode() != identifier.group(1))
+        original = identifier.group(0)
+        for name, replacement in (
+                ("changed", original.replace(identifier.group(1), other)),
+                ("missing", b""),
+                ("duplicate", original + b"\n" + original)):
+            with self.subTest(name=name):
+                self.rejected(self.reference.replace(original, replacement, 1),
+                              "reference native identifiers differ")
+
+    def rejected_catalog(self, catalog, capabilities, diagnostic):
+        with self.assertRaisesRegex(RuntimeError, re.escape(diagnostic)):
+            verifier.verify_reference(self.reference, self.reference,
+                                      verifier.FRONTMATTER + self.reference, catalog, capabilities)
+
+    def test_cli_catalog_requires_success_and_typed_count(self):
+        for name, value in (("not_object", []), ("no_payload", None),
+                            ("failed", dict(self.catalog, ok=False)),
+                            ("wrong_version", dict(self.catalog, version="1"))):
+            with self.subTest(name=name):
+                self.rejected_catalog(value, self.capabilities, "invalid compiler action catalog")
+        for value in (None, True, float(self.count), -1, 0, self.count - 1, self.count + 1):
+            with self.subTest(count=value):
+                self.rejected_catalog(dict(self.catalog, count=value), self.capabilities,
+                                      "invalid compiler action catalog count")
+        for rows in (None, {}, [], self.catalog["actions"][:-1]):
+            with self.subTest(rows=type(rows).__name__):
+                self.rejected_catalog(dict(self.catalog, actions=rows), self.capabilities,
+                                      "invalid compiler action catalog count")
+
+    def test_cli_catalog_requires_complete_unique_identities(self):
+        for field in ("name", "shortcutIdentifier"):
+            for value in (None, True, 5, "", "bad\nfield", "bad`field"):
+                with self.subTest(field=field, value=value):
+                    changed = copy.deepcopy(self.catalog)
+                    changed["actions"][0][field] = value
+                    self.rejected_catalog(changed, self.capabilities,
+                                          "invalid compiler action catalog identity")
+        changed = copy.deepcopy(self.catalog)
+        changed["actions"][0] = None
+        self.rejected_catalog(changed, self.capabilities, "invalid compiler action catalog identity")
+        changed = copy.deepcopy(self.catalog)
+        changed["actions"][0] = copy.deepcopy(changed["actions"][1])
+        self.rejected_catalog(changed, self.capabilities, "duplicate compiler action catalog identity")
+
+    def test_catalog_and_capability_counts_must_agree(self):
+        for capabilities in (None, [], {}, dict(self.capabilities, actionCount=True),
+                             dict(self.capabilities, actionCount=float(self.count)),
+                             dict(self.capabilities, actionCount=self.count + 1)):
+            with self.subTest(capabilities=capabilities):
+                self.rejected_catalog(self.catalog, capabilities,
+                                      "compiler catalog/capabilities count differs")
+
+    def test_schema_fingerprint_is_bound_to_original_cli(self):
+        original = self.capabilities["schemaFingerprint"]
+        for value in (None, True, 0, "", "f" * 63, original.upper()):
+            with self.subTest(value=value):
+                self.rejected_catalog(self.catalog, dict(self.capabilities, schemaFingerprint=value),
+                                      "capabilities lack an exact action schema fingerprint")
+        self.rejected_catalog(self.catalog, dict(self.capabilities, schemaFingerprint="0" * 64),
+                              "reference schema fingerprint differs from compiler capabilities")
+        line = b"**Schema Fingerprint:** `" + original.encode() + b"`  "
+        for name, replacement in (("removed", b""), ("duplicate", line + b"\n" + line)):
+            with self.subTest(name=name):
+                self.rejected(self.reference.replace(line, replacement, 1),
+                              "reference schema fingerprint differs from compiler capabilities")
+
+    def test_duplicate_count_headers_are_rejected(self):
+        for line in (("**Total Actions:** %d  " % self.count).encode(),
+                     b"**Compiler Macros:** 17"):
+            with self.subTest(line=line):
+                self.rejected(self.reference.replace(line, line + b"\n" + line, 1),
+                              "reference count headers differ")
+
+    def test_duplicate_keys_in_original_cli_are_rejected(self):
+        for raw in (b'{"ok":true,"ok":false}', b'{"count":1,"co\\u0075nt":2}',
+                    b'{"actions":[{"name":"one","name":"two"}]}'):
+            with self.subTest(raw=raw):
+                with self.assertRaisesRegex(RuntimeError, "duplicate JSON key"):
+                    verifier.strict_json(raw)
 
 
 

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>Cherri Shortcut Preview</title>
+  <link rel="stylesheet" href="../vendor/preview-shortcut/6e346d0e/main.css">
+  <link rel="stylesheet" href="./preview.css">
+  <script type="module" src="./preview.js"></script>
+</head>
+<body>
+  <main class="preview-shell">
+    <h1>Shortcut Preview</h1>
+    <p class="preview-introduction">Explore actions, parameters, variables and nested groups. Opening a file displays it without running its actions.</p>
+    <div class="preview-toolbar" aria-label="Preview controls">
+      <div class="preview-file-control">
+        <label for="shortcut-file">Open a local shortcut</label>
+        <input id="shortcut-file" type="file" accept=".shortcut,.plist,.xml,.json" aria-describedby="file-help">
+      </div>
+      <button id="load-example" type="button">Load example</button>
+      <button id="clear-preview" type="button">Clear</button>
+      <div class="preview-direction-control">
+        <label for="text-direction">Text direction</label>
+        <select id="text-direction">
+          <option value="auto">Automatic</option>
+          <option value="ltr">Left to right</option>
+          <option value="rtl">Right to left</option>
+        </select>
+      </div>
+    </div>
+    <p id="file-help" class="preview-help">Choose an unsigned .shortcut, XML or binary .plist, or JSON file. Local files stay in this browser.</p>
+    <p id="preview-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    <p id="preview-error" role="alert" hidden></p>
+    <p id="catalog-status" role="status" aria-live="polite" hidden></p>
+    <details id="example-source" hidden>
+      <summary>View the example’s Cherri source</summary>
+      <pre><code id="example-code" dir="ltr"></code></pre>
+      <p class="preview-downloads">
+        <a href="./sample.cherri" download>Download source</a>
+        <a href="./sample.shortcut" download>Download unsigned shortcut</a>
+      </p>
+    </details>
+    <section id="shortcut-preview" aria-label="Shortcut actions" dir="auto"></section>
+    <p class="preview-attribution">Rendered with <a href="https://github.com/davidpovarsky/preview-shortcut" target="_blank" rel="noopener noreferrer">Shortcut Preview</a>.</p>
+  </main>
+</body>
+</html>

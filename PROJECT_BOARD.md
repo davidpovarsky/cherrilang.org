@@ -60,6 +60,10 @@ Use Markdown checkboxes where useful:
 
 ## Done
 
+- [x] 2026-12-04: Built-site verification now binds all native and macro headings to canonical source order, unique DOM anchors, self-links and accessible labels. Search modules bind to rendered section anchors; the single page overview binds to the original frontmatter title. Section token lookup prevents a longer name from satisfying a missing callable. Nineteen controls passed on the retained original CI47078910607 site (nine original, ten additive), with exact artifact restoration. The five original substring false positives and the first candidate's page-overview rejection remain preserved. No Jekyll rebuild, Pages deployment or Apple runtime is claimed.
+
+- [x] 2026-12-04: The generated-reference consumer now binds every native callable name and Apple identifier to the verified compiler's original `--actions-json` output, with typed count and schema-fingerprint agreement from `--capabilities-json`. This replaces the fixed 505-action assumption while preserving full generated/source/site byte equality and the separately reviewed macro contract. Reference controls consume the captured CLI originals, not an expected inventory extracted from the document under test. The final compiler pin, complete canonical regeneration, site build and consumer release remain separate integration gates.
+
 - [x] 2026-11-19: Refreshed the compiler pin to 71225b71f5353a0f661722d154a8b670b52e76f6 and regenerated the complete canonical action reference from a clean ordinary compiler clone with VCS provenance. Preserved Jekyll frontmatter. The generated body has native schema fingerprint 7bfff2b8c3fddf3892e943ef45b79bbbc4cc984ad051a15099a5da0fc6fccc0b, 505 native actions and 15 separately fingerprinted macros. The resulting docs commit must pass the 37 snippet checks, 12 cache controls and the new Jekyll/search-artifact gate; the CI artifacts bind their evidence to the actual compiler/docs commits. This source update does not publish the site or establish Apple runtime acceptance.
 
 - [x] 2026-11-18: Refreshed the immutable compiler pin to a04c6feede79358ee642a1ae27f0a0da8f995ad7 and compared the complete canonical generated action reference while preserving Jekyll frontmatter. The native schema and macro fingerprints remain unchanged. The 37 executable/diagnostic checks and 12 cache-provenance controls must bind to this exact compiler and the resulting docs commit; their run receipts are retained with the staged compiler consumer evidence. Future compiler changes require this pin/reference refresh again. This does not publish the site or prove Apple runtime.
@@ -106,3 +110,30 @@ Older completed/superseded items that still have historical value.
 
 - Repair the stale 15-macro verifier to bind all 16 canonical macro identities and 505 native actions with complete three-way byte equality and original frontmatter. Six Python methods passed with 12 causal corruption controls; the actual RED remains preserved.
 - Add the fixed Python control step to the existing docs CI. [Original source and process proof](docs/ai-team/reference-contract-20261126.md) is published. Compiler/reference pins, generator freshness, full site CI and deployment remain pending the coherent final tuple.
+
+
+## 2026-12-06 — Integrated 634-entry compiler consumer candidate
+
+- Bind both original documentation producers to exact compiler `a3b2e5a63a688ad7792deab59c32795f87f25dab` and preserve the accepted D3 documentation lineage. Refresh the complete generated action reference to 634 catalog entries, with compiler macros kept separate. The trigger reference remains byte-identical to the canonical compiler source.
+- The original complete catalog compiler gate passed all 634 entries in Legacy, V2, identifier validation, parameter contracts, decompilation and structural round-trip. Current documentation/snippet/site qualification and the synchronized Skill manifest remain distinct follow-up gates; this source commit does not claim publication or Apple runtime acceptance.
+
+
+## 2026-12-06 — Shared Preview website consumer
+
+- Add a reachable V2 Preview page and a standalone local-file viewer using the unchanged, accepted preview-shortcut PR34 package at b2158292. A same-origin document contains the original bundled styles; the native SwiftUI editor remains outside this website integration.
+- Bind the nested Repeat/If Hebrew example to the exact current compiler a3b2e5a6 and its single unsigned output. Compare source/output hashes before rendering the example; use the original byte/file loaders with request cancellation and clear/reload ownership.
+- The package retains its MIT license and exact artifact provenance. New website consumer browser qualification and the complete final-site build are separate gates; no Apple execution, native Inspector acceptance or publication is inferred from this source commit.
+
+- Actual consumer review found and repaired two current V2 carriers and a lost inline-reference listener in the original shared renderer. Adopt the exact b88415de package; keep the original sample and stylesheet unchanged. Source-only display and native Swift presentation remain distinct.
+
+
+## 2026-12-07 — Current catalog and shared Preview consumer
+
+- Bind both original documentation producers and the source-bound nested Hebrew example to compiler 4939c84014eb165ad7a47847ea970c74a604e0bd. Copy the complete canonical action and trigger references with the existing frontmatter; preserve all generator checks and corruption controls.
+- Adopt the independently reviewed shared Preview package at e75798ab / delivery 7e9046fd. Explicit empty text retains its actual value; missing values retain the original placeholder behavior. Keep the prior immutable package and unchanged stylesheet/license.
+- Current generated-reference, executable snippet, rendered-site, browser consumer and coherent Skill tuple qualification remain distinct gates. This source commit does not claim publication, Apple runtime, Inspector acceptance or full project completion.
+
+## 2026-12-07 — Canonical catalog in the original Preview consumer
+
+- Adopt shared Preview source 6e346d0e / delivery 7e3804fa and the exact compiler 4939c840 catalog: 674 original entries. Register the verified catalog before the existing renderer mounts; preserve literal fallback and local-file access if catalog loading fails.
+- Preserve all six original consumer cases and add two actual consumer checks for the seven Shortcuts titles and an altered catalog. Shared package acceptance and independent review are retained separately; current site execution and publication are not implied by this source change.

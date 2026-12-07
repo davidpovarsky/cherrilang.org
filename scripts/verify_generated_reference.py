@@ -22,7 +22,7 @@ import time
 sys.dont_write_bytecode = True
 import smoke_test_snippets as smoke
 
-COMPILER_SHA = "53b8e1a9d3558b86d6f57f5bb36a5a12d9cf661f"
+COMPILER_SHA = "4939c84014eb165ad7a47847ea970c74a604e0bd"
 DOCS_ORIGIN = "https://github.com/davidpovarsky/cherrilang.org"
 PACKAGE = "github.com/electrikmilk/cherri/tools/language-docs"
 PARENTS = (
@@ -347,23 +347,61 @@ def verify_go_events(raw, process):
     return _verify_go_events(raw, process, EXPECTED_TESTS, MUTATIONS)
 
 
-def verify_reference(generated, canonical, docs):
+def verify_reference(generated, canonical, docs, catalog, capabilities):
     require(len(FRONTMATTER) == 119 and docs.startswith(FRONTMATTER), "Docs frontmatter bytes differ")
     require(generated == canonical == docs[len(FRONTMATTER):], "generated/source/Docs reference bytes differ")
+
+    # Both payloads come from the same verified, pinned compiler executable.
+    # The CLI remains the authority; the site does not keep a second catalog.
+    require(isinstance(catalog, dict) and catalog.get("ok") is True and
+            catalog.get("version") == "2", "invalid compiler action catalog")
+    actions = catalog.get("actions")
+    count = catalog.get("count")
+    require(isinstance(actions, list) and type(count) is int and count > 0 and
+            len(actions) == count, "invalid compiler action catalog count")
+    require(all(isinstance(row, dict) and
+                isinstance(row.get("name"), str) and row["name"] and
+                not any(char in row["name"] for char in "`\r\n") and
+                isinstance(row.get("shortcutIdentifier"), str) and row["shortcutIdentifier"] and
+                not any(char in row["shortcutIdentifier"] for char in "`\r\n")
+                for row in actions), "invalid compiler action catalog identity")
+    identities = {row["name"].encode(): row["shortcutIdentifier"].encode() for row in actions}
+    require(len(identities) == count, "duplicate compiler action catalog identity")
+    require(isinstance(capabilities, dict) and type(capabilities.get("actionCount")) is int and
+            capabilities["actionCount"] == count, "compiler catalog/capabilities count differs")
+    fingerprint = capabilities.get("schemaFingerprint")
+    require(isinstance(fingerprint, str) and re.fullmatch(r"[0-9a-f]{64}", fingerprint),
+            "capabilities lack an exact action schema fingerprint")
+
     marker = b"## Compiler macros\n"
     require(generated.count(marker) == 1, "missing/duplicate macro section")
     native, macros = generated.split(marker)
     pattern = rb"^### `([^`\r\n]+)`$"
-    native_names = re.findall(pattern, native, re.MULTILINE)
+    native_headings = list(re.finditer(pattern, native, re.MULTILINE))
+    native_names = [match.group(1) for match in native_headings]
     macro_names = re.findall(pattern, macros, re.MULTILINE)
-    require(len(native_names) == 505 and macro_names == list(EXPECTED_MACROS) and
-            len(set(native_names + macro_names)) == 505 + len(EXPECTED_MACROS),
+    require(len(native_names) == count and set(native_names) == set(identities) and
+            macro_names == list(EXPECTED_MACROS) and
+            len(set(native_names + macro_names)) == count + len(EXPECTED_MACROS),
             "reference heading inventory differs")
-    require(b"**Total Actions:** 505  \n" in native and b"**Compiler Macros:** 17\n" in macros,
-            "reference count headers differ")
-    return {"native_actions": 505, "compiler_macros": len(EXPECTED_MACROS),
-            "headings": 505 + len(EXPECTED_MACROS),
+    for index, heading in enumerate(native_headings):
+        end = native_headings[index + 1].start() if index + 1 < len(native_headings) else len(native)
+        section = native[heading.end():end]
+        observed = re.findall(rb"^\*\*Apple Identifier:\*\* `([^`\r\n]+)`  $",
+                              section, re.MULTILINE)
+        require(observed == [identities[heading.group(1)]], "reference native identifiers differ")
+    require(re.findall(rb"^\*\*Total Actions:\*\* ([0-9]+)  $", native, re.MULTILINE) ==
+            [str(count).encode()] and
+            re.findall(rb"^\*\*Compiler Macros:\*\* ([0-9]+)$", macros, re.MULTILINE) ==
+            [str(len(EXPECTED_MACROS)).encode()], "reference count headers differ")
+    require(re.findall(rb"^\*\*Schema Fingerprint:\*\* `([0-9a-f]{64})`  $",
+                       native, re.MULTILINE) == [fingerprint.encode()],
+            "reference schema fingerprint differs from compiler capabilities")
+    return {"native_actions": count, "compiler_macros": len(EXPECTED_MACROS),
+            "headings": count + len(EXPECTED_MACROS),
             "frontmatter_bytes": 119, "complete_byte_equality": True,
+            "catalog_cli_match": True, "native_identity_match": True,
+            "schema_fingerprint": fingerprint,
             "reference_sha256": hashlib.sha256(generated).hexdigest()}
 
 
@@ -420,7 +458,7 @@ def main(argv=None):
     processes = Processes(output)
     report = {"schema": "cherri.docs-generated-reference-ci/v1", "passed": False,
               "compiler_source": COMPILER_SHA, "docs_source": args.docs_sha, "started_utc": stamp(),
-              "commands": {name: "NOT_RUN" for name in ("generation", "check", "go_controls",
+              "commands": {name: "NOT_RUN" for name in ("generation", "check", "go_controls", "action_catalog",
                             "trigger_capabilities", "trigger_generation", "trigger_check")},
               "processes": processes.rows, "formal_acceptance_granted": False, "apple_runtime_proved": False,
               "scope": "Actual pinned CLI generation, unchanged --check and fixed Go controls; no publication or full179 claim."}
@@ -463,11 +501,14 @@ def main(argv=None):
                 "generated target changed during Go controls")
         canonical, _ = read_original(source / "docs/language-v2/actions-reference.md", MAX_REFERENCE)
         docs_reference, _ = read_original(docs / "fork-language/actions.md", MAX_REFERENCE)
-        report["reference"] = verify_reference(generated, canonical, docs_reference)
         row, raw, _ = processes.run("trigger-capabilities", [str(cache / "cherri"), "--capabilities-json"], source, 15)
         report["commands"]["trigger_capabilities"] = row
         capabilities = strict_json(raw)
         require(isinstance(capabilities, dict), "compiler capabilities are not an object")
+        row, raw, _ = processes.run("action-catalog", [str(cache / "cherri"), "--actions-json"], source, 15)
+        report["commands"]["action_catalog"] = row
+        catalog = strict_json(raw)
+        report["reference"] = verify_reference(generated, canonical, docs_reference, catalog, capabilities)
         target = output / "triggers-reference.generated.md"
         row, _, _ = processes.run("trigger-generate", ["go", "run", "-p=2", "./tools/language-docs",
                                       "--triggers", str(target)], source, 180)
@@ -488,7 +529,7 @@ def main(argv=None):
         # Failed/timed-out processes remain actual executions in the summary.
         # A process that raised before returning is never relabeled NOT_RUN.
         for field, label in (("generation", "generate"), ("check", "check"), ("go_controls", "go-controls"),
-                             ("trigger_capabilities", "trigger-capabilities"),
+                             ("trigger_capabilities", "trigger-capabilities"), ("action_catalog", "action-catalog"),
                              ("trigger_generation", "trigger-generate"), ("trigger_check", "trigger-check")):
             recorded = [row for row in processes.rows if row["label"] == label]
             if recorded:

@@ -2,6 +2,7 @@
 """Verify built Jekyll artifacts against the checked-in canonical reference."""
 import argparse
 import ast
+from collections import Counter
 import hashlib
 from html.parser import HTMLParser
 import json
@@ -21,16 +22,24 @@ class PageText(HTMLParser):
         self.navigation_links = []
         self.in_navigation = 0
         self.headings = []
+        self.section_headings = []
+        self.action_headings = []
+        self.id_counts = Counter()
+        self.current_section = None
         self.heading = None
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if tag == "h2":
-            self.heading = {"id": attrs.get("id", ""), "parts": []}
+        if attrs.get("id"):
+            self.id_counts[attrs["id"]] += 1
+        if tag in ("h1", "h2", "h3"):
+            self.heading = {"level": tag, "id": attrs.get("id", ""), "parts": [], "links": []}
         if tag == "nav":
             self.in_navigation += 1
         if tag == "a" and "href" in attrs:
             self.links.append(attrs["href"])
+            if self.heading is not None:
+                self.heading["links"].append((attrs["href"], attrs.get("aria-labelledby", "")))
             if self.in_navigation:
                 self.navigation_links.append(attrs["href"])
             if attrs.get("id") == "start-authoring":
@@ -41,8 +50,18 @@ class PageText(HTMLParser):
             self.resources.append(attrs["href"])
 
     def handle_endtag(self, tag):
-        if tag == "h2" and self.heading is not None:
-            self.headings.append((self.heading["id"], "".join(self.heading["parts"]).strip()))
+        if self.heading is not None and tag == self.heading["level"]:
+            anchor, name = self.heading["id"], "".join(self.heading["parts"]).strip()
+            if tag == "h2":
+                # Preserve the original trigger-family interface.
+                self.headings.append((anchor, name))
+            if tag in ("h1", "h2"):
+                self.section_headings.append((anchor, name))
+                self.current_section = anchor
+            else:
+                self.action_headings.append({"id": anchor, "name": name,
+                                             "section": self.current_section,
+                                             "links": self.heading["links"]})
             self.heading = None
         if tag == "nav":
             self.in_navigation = max(0, self.in_navigation - 1)
@@ -189,6 +208,61 @@ def verify_trigger_page(site, root, search):
             "triggerSearchEntries": len(rows)}
 
 
+def verify_action_identities(parsed, names, action_rows, page_title):
+    """Bind source callables to real headings, self-links and search sections."""
+    headings = parsed.action_headings
+    if ([row["name"] for row in headings] != names or len(set(names)) != len(names)):
+        raise RuntimeError("rendered action page lost canonical heading identities")
+    anchors = [row["id"] for row in headings]
+    if (any(not anchor or re.search(r"\s", anchor) for anchor in anchors)
+            or len(set(anchors)) != len(anchors)
+            or any(parsed.id_counts[anchor] != 1 for anchor in anchors)):
+        raise RuntimeError("rendered action page lost unique action anchors")
+    for row in headings:
+        if row["links"] != [("#" + row["id"], row["id"])]:
+            raise RuntimeError("rendered action page has an unbound action heading link")
+
+    sections = parsed.section_headings
+    section_anchors = [anchor for anchor, _ in sections]
+    if (any(not anchor for anchor in section_anchors)
+            or len(set(section_anchors)) != len(section_anchors)
+            or any(parsed.id_counts[anchor] != 1 for anchor in section_anchors)):
+        raise RuntimeError("rendered action page lost unique search-section anchors")
+    # Jekyll also indexes one whole-page overview without a fragment.
+    # Bind it to source frontmatter instead of ignoring empty-anchor rows.
+    expected_search = sections + [("", page_title)]
+    observed = []
+    rows_by_anchor = {}
+    for row in action_rows:
+        title, relative = row.get("title"), row.get("relUrl")
+        if not isinstance(title, str) or not isinstance(relative, str):
+            raise RuntimeError("action search index lost canonical section anchors")
+        anchor = unquote(urlsplit(relative).fragment)
+        observed.append((anchor, title.strip()))
+        rows_by_anchor[anchor] = row
+    if (len(observed) != len(expected_search) or set(observed) != set(expected_search)
+            or len(rows_by_anchor) != len(expected_search)):
+        raise RuntimeError("action search index lost canonical section anchors")
+    # Index each search section once; the large general module has hundreds
+    # of callables, so rescanning its entire text for each name is unnecessary.
+    contents = {anchor: str(row.get("content", "")) for anchor, row in rows_by_anchor.items()}
+    tokens = {anchor: set(re.findall(r"[A-Za-z0-9_]+", content))
+              for anchor, content in contents.items()}
+    for row in headings:
+        name, section = row["name"], row["section"]
+        if re.fullmatch(r"[A-Za-z0-9_]+", name):
+            found = name in tokens.get(section, set())
+        else:
+            found = re.search(r"(?<![A-Za-z0-9_])" + re.escape(name) +
+                              r"(?![A-Za-z0-9_])", contents.get(section, "")) is not None
+        if not found:
+            raise RuntimeError("action search index lost action identity in its canonical section")
+    return {"actionHeadingCount": len(headings),
+            "actionSearchSectionCount": len(sections),
+            "actionPageSearchEntries": 1,
+            "actionAnchorBindingsVerified": True}
+
+
 def verify(site, root, baseurl="/cherrilang.org"):
     baseurl = baseurl.rstrip("/")
     if not baseurl.startswith("/") or "?" in baseurl or "#" in baseurl or ".." in baseurl:
@@ -196,10 +270,11 @@ def verify(site, root, baseurl="/cherrilang.org"):
     reference = root / "fork-language/actions.md"
     source = reference.read_text(encoding="utf-8")
     permalink = re.search(r"^permalink:\s*(/\S+)\s*$", source, re.MULTILINE)
+    page_titles = re.findall(r"^title:\s*(\S[^\r\n]*?)\s*$", source, re.MULTILINE)
     fingerprints = re.findall(r"Fingerprint:\*\*\s*`([0-9a-f]{64})`", source, re.IGNORECASE)
     names = re.findall(r"^###\s+`([^`]+)`\s*$", source, re.MULTILINE)
     native_count = re.search(r"\*\*Total Actions:\*\*\s*(\d+)", source)
-    if not permalink or not fingerprints or not names or not native_count:
+    if not permalink or len(page_titles) != 1 or not fingerprints or not names or not native_count:
         raise RuntimeError("Generated action reference has incomplete metadata")
     if len(names) < int(native_count.group(1)):
         raise RuntimeError("Generated action reference lost declared native signatures")
@@ -235,6 +310,8 @@ def verify(site, root, baseurl="/cherrilang.org"):
                 f"signatures={missing_names[:10]}"
             )
 
+    action_identities = verify_action_identities(parser, names, action_rows, page_titles[0])
+
     module = ast.parse((root / "scripts/smoke_test_snippets.py").read_text(encoding="utf-8"))
     compiler_commit = None
     for node in module.body:
@@ -257,6 +334,7 @@ def verify(site, root, baseurl="/cherrilang.org"):
         "formatVersion": 2,
         **entry_points,
         **triggers,
+        **action_identities,
         "docsCommit": docs_commit,
         "compilerCommit": compiler_commit,
         "sourceTreeClean": True,
