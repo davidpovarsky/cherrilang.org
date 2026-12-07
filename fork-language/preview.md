@@ -37,3 +37,4 @@ cherri compile example.cherri --mode=v2 --skip-sign --output example.shortcut
 
 Then choose `example.shortcut` with **Open a local shortcut**. Use
 **Text direction** to inspect right-to-left content.
+Long input lists and unfamiliar labels wrap to fit narrow screens.

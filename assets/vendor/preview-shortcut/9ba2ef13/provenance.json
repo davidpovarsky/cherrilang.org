@@ -1,0 +1,23 @@
+{
+  "schema": "cherri-preview-vendored-package/1",
+  "repository": "https://github.com/davidpovarsky/preview-shortcut",
+  "sourceCommit": "9ba2ef136756ed0978630e9de0bbcc28202aff78",
+  "deliveryCommit": "8263c8a1c8fefda431218a6ed88050d85849af79",
+  "pullRequest": 39,
+  "packageSHA256": "0a8bc58b03d536b0d6f58007e5f4b284f0babb1766b0326e43392a841496f843",
+  "catalog": {
+    "compilerCommit": "4939c84014eb165ad7a47847ea970c74a604e0bd",
+    "version": "2",
+    "count": 674,
+    "sha256": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14",
+    "assetPath": "assets/vendor/preview-shortcut/6e346d0e/catalog.original.json"
+  },
+  "files": {
+    "main.mjs": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+    "main.css": "c4901b220979857aa96dfa7790fb1e885ab785ce5aabe4728548ca010099e836",
+    "LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
+  },
+  "independentReviewSHA256": "d78fa58435c5aded1965592ff1998e786bbdb85fdbbb3095cff7ca88ec5073ce",
+  "componentQualificationSHA256": "5c19929959a471950b07899a41e7ae92d7256be4990c69705bacc5010d7568d2",
+  "qualification": "Shared header CSS and original packaged-browser evidence independently accepted. Only197 CSS bytes added; every JavaScript module stays byte-exact. Website adoption is separately qualified; no Apple action, native UI or publication claim."
+}
