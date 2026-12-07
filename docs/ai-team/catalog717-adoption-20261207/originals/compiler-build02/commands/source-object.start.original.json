@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "git",
+    "--no-replace-objects",
+    "-C",
+    "/mnt/development/projects/cherri-final-native-references-af233cf2",
+    "cat-file",
+    "-e",
+    "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39^{commit}"
+  ],
+  "cancelled": false,
+  "commandSeconds": 30,
+  "effectiveCommandSeconds": 30.000005368958227,
+  "error": null,
+  "exitCode": null,
+  "name": "source-object",
+  "ownershipVerified": true,
+  "pgid": 2165796,
+  "pid": 2165796,
+  "sid": 2165796,
+  "startedAt": "2026-12-07T17:53:28.334367+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 600
+}

@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "taskset",
+    "-c",
+    "0,1",
+    "node",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/test_preview_catalog717.mjs"
+  ],
+  "cancelled": false,
+  "commandSeconds": 60,
+  "effectiveCommandSeconds": 60.00000480795279,
+  "error": null,
+  "exitCode": null,
+  "name": "browser",
+  "ownershipVerified": true,
+  "pgid": 2168597,
+  "pid": 2168597,
+  "sid": 2168597,
+  "startedAt": "2026-12-07T17:58:34.726000+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 90
+}

@@ -1,0 +1,2368 @@
+{
+  "status": "PASS",
+  "startedAt": "2026-12-07T14:45:47.132858+00:00",
+  "finishedAt": "2026-12-07T14:45:50.232939+00:00",
+  "seconds": 3.1,
+  "binarySHA256": "fd914f21a3851aee768731b2822760c7385e5e4ff3b753d1b06518027f27c4cd",
+  "sourceUnchanged": true,
+  "sourcePinsSHA256": "29b1e3fe69b6609e39489a118ba28f316b5706efb575c14fbede5b21db45385b",
+  "nativeOriginalSHA256": "2c7735815199d5497075f187739c6079257e25549734c15fdbf156bbfba1db50",
+  "steps": [
+    {
+      "name": "compile-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/source/tests/apple-voicememos-workflows-20261207/legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:47.133169+00:00",
+      "pid": 2026932,
+      "pgid": 2026932,
+      "sid": 2026932,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00005500006955,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:47.186399+00:00",
+      "elapsedSeconds": 0.053629599045962095,
+      "ownerElapsedSeconds": 0.053798245964571834,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-xml-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml.shortcut",
+        "--mode=legacy",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-hybrid-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-hybrid-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:47.189885+00:00",
+      "pid": 2026936,
+      "pgid": 2026936,
+      "sid": 2026936,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000009473063983,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:47.342866+00:00",
+      "elapsedSeconds": 0.15327255602460355,
+      "ownerElapsedSeconds": 0.21020120300818235,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-xml-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-hybrid-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-hybrid-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:47.343612+00:00",
+      "pid": 2026940,
+      "pgid": 2026940,
+      "sid": 2026940,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000005802023225,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:47.395774+00:00",
+      "elapsedSeconds": 0.0524387089535594,
+      "ownerElapsedSeconds": 0.2631005719304085,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-xml-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml.shortcut",
+        "--mode=v2",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-hybrid-v2.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-hybrid-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:47.398003+00:00",
+      "pid": 2026944,
+      "pgid": 2026944,
+      "sid": 2026944,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000686000567,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:47.550355+00:00",
+      "elapsedSeconds": 0.15288800199050456,
+      "ownerElapsedSeconds": 0.4179365950403735,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-xml-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-hybrid-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-hybrid-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:47.551267+00:00",
+      "pid": 2026948,
+      "pgid": 2026948,
+      "sid": 2026948,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000701704994,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:47.653710+00:00",
+      "elapsedSeconds": 0.10273601405788213,
+      "ownerElapsedSeconds": 0.5210495670326054,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-xml-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml.shortcut",
+        "--mode=legacy",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-lossless-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-lossless-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:47.655734+00:00",
+      "pid": 2026952,
+      "pgid": 2026952,
+      "sid": 2026952,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.0000056209974,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:47.707972+00:00",
+      "elapsedSeconds": 0.05249549390282482,
+      "ownerElapsedSeconds": 0.5752779659815133,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-xml-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-lossless-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-lossless-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:47.708655+00:00",
+      "pid": 2026956,
+      "pgid": 2026956,
+      "sid": 2026956,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000005276990123,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:47.760148+00:00",
+      "elapsedSeconds": 0.05192427395377308,
+      "ownerElapsedSeconds": 0.6276297939475626,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-xml-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml.shortcut",
+        "--mode=v2",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-lossless-v2.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-lossless-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:47.762176+00:00",
+      "pid": 2026960,
+      "pgid": 2026960,
+      "sid": 2026960,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000614998862,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:47.814196+00:00",
+      "elapsedSeconds": 0.05245155398733914,
+      "ownerElapsedSeconds": 0.6816759819630533,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-xml-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-lossless-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-xml-lossless-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:47.815433+00:00",
+      "pid": 2026964,
+      "pgid": 2026964,
+      "sid": 2026964,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000665197149,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:47.867104+00:00",
+      "elapsedSeconds": 0.05205123103223741,
+      "ownerElapsedSeconds": 0.7345288179349154,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-binary-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary.shortcut",
+        "--mode=legacy",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-hybrid-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-hybrid-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:47.871395+00:00",
+      "pid": 2026968,
+      "pgid": 2026968,
+      "sid": 2026968,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006653019227,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.023617+00:00",
+      "elapsedSeconds": 0.15253169601783156,
+      "ownerElapsedSeconds": 0.8909735609777272,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-binary-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-hybrid-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-hybrid-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:48.024867+00:00",
+      "pid": 2026972,
+      "pgid": 2026972,
+      "sid": 2026972,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.0000074619893,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.076652+00:00",
+      "elapsedSeconds": 0.05207723402418196,
+      "ownerElapsedSeconds": 0.9439887600019574,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-binary-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary.shortcut",
+        "--mode=v2",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-hybrid-v2.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-hybrid-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:48.078602+00:00",
+      "pid": 2026977,
+      "pgid": 2026977,
+      "sid": 2026977,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000025257933885,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.232623+00:00",
+      "elapsedSeconds": 0.15431191795505583,
+      "ownerElapsedSeconds": 1.099942345987074,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-binary-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-hybrid-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-hybrid-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:48.233381+00:00",
+      "pid": 2026981,
+      "pgid": 2026981,
+      "sid": 2026981,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006570015103,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.335609+00:00",
+      "elapsedSeconds": 0.10248183191288263,
+      "ownerElapsedSeconds": 1.2029089579591528,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-binary-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary.shortcut",
+        "--mode=legacy",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-lossless-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-lossless-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:48.337784+00:00",
+      "pid": 2026985,
+      "pgid": 2026985,
+      "sid": 2026985,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000594498124,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.389406+00:00",
+      "elapsedSeconds": 0.05283778300508857,
+      "ownerElapsedSeconds": 1.2576698359334841,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-binary-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-lossless-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-lossless-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:48.391304+00:00",
+      "pid": 2026989,
+      "pgid": 2026989,
+      "sid": 2026989,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006738002412,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.442831+00:00",
+      "elapsedSeconds": 0.051782877068035305,
+      "ownerElapsedSeconds": 1.310132022947073,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-binary-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary.shortcut",
+        "--mode=v2",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-lossless-v2.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-lossless-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:48.444711+00:00",
+      "pid": 2026993,
+      "pgid": 2026993,
+      "sid": 2026993,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006007030606,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.496330+00:00",
+      "elapsedSeconds": 0.05197278200648725,
+      "ownerElapsedSeconds": 1.363732274970971,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-binary-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-lossless-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy-binary-lossless-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:48.497101+00:00",
+      "pid": 2026997,
+      "pgid": 2026997,
+      "sid": 2026997,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006229034625,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.548415+00:00",
+      "elapsedSeconds": 0.05157934105955064,
+      "ownerElapsedSeconds": 1.4157293899916112,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "compile-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/source/tests/apple-voicememos-workflows-20261207/v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:48.550948+00:00",
+      "pid": 2027002,
+      "pgid": 2027002,
+      "sid": 2027002,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000005995039828,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.652590+00:00",
+      "elapsedSeconds": 0.1020274490583688,
+      "ownerElapsedSeconds": 1.5200235480442643,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-xml-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml.shortcut",
+        "--mode=legacy",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-hybrid-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-hybrid-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:48.655849+00:00",
+      "pid": 2027007,
+      "pgid": 2027007,
+      "sid": 2027007,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000005471985787,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.807548+00:00",
+      "elapsedSeconds": 0.15201703400816768,
+      "ownerElapsedSeconds": 1.6749148690141737,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-xml-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-hybrid-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-hybrid-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:48.808176+00:00",
+      "pid": 2027011,
+      "pgid": 2027011,
+      "sid": 2027011,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000592006836,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:48.859786+00:00",
+      "elapsedSeconds": 0.05215060000773519,
+      "ownerElapsedSeconds": 1.7273765939753503,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-xml-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml.shortcut",
+        "--mode=v2",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-hybrid-v2.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-hybrid-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:48.862749+00:00",
+      "pid": 2027015,
+      "pgid": 2027015,
+      "sid": 2027015,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.0000083289342,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.014892+00:00",
+      "elapsedSeconds": 0.15278819599188864,
+      "ownerElapsedSeconds": 1.882580952020362,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-xml-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-hybrid-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-hybrid-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:49.016020+00:00",
+      "pid": 2027019,
+      "pgid": 2027019,
+      "sid": 2027019,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006836955436,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.119644+00:00",
+      "elapsedSeconds": 0.10392215405590832,
+      "ownerElapsedSeconds": 1.986987645039335,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-xml-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml.shortcut",
+        "--mode=legacy",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-lossless-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-lossless-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:49.121976+00:00",
+      "pid": 2027023,
+      "pgid": 2027023,
+      "sid": 2027023,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000620796345,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.173687+00:00",
+      "elapsedSeconds": 0.052054398925974965,
+      "ownerElapsedSeconds": 2.041077906033024,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-xml-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-lossless-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-lossless-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:49.174414+00:00",
+      "pid": 2027027,
+      "pgid": 2027027,
+      "sid": 2027027,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000005814014003,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.225922+00:00",
+      "elapsedSeconds": 0.05177193402778357,
+      "ownerElapsedSeconds": 2.0932339179562405,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-xml-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml.shortcut",
+        "--mode=v2",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-lossless-v2.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-lossless-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:49.227841+00:00",
+      "pid": 2027031,
+      "pgid": 2027031,
+      "sid": 2027031,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000545103103,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.279745+00:00",
+      "elapsedSeconds": 0.05216984695289284,
+      "ownerElapsedSeconds": 2.1470594309503213,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-xml-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-lossless-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-xml-lossless-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:49.280440+00:00",
+      "pid": 2027035,
+      "pgid": 2027035,
+      "sid": 2027035,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000560109038,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.331762+00:00",
+      "elapsedSeconds": 0.051679082098416984,
+      "ownerElapsedSeconds": 2.1991685569519177,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-binary-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary.shortcut",
+        "--mode=legacy",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-hybrid-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-hybrid-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:49.335471+00:00",
+      "pid": 2027039,
+      "pgid": 2027039,
+      "sid": 2027039,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000007685041055,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.489750+00:00",
+      "elapsedSeconds": 0.15456560906022787,
+      "ownerElapsedSeconds": 2.3570814030244946,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-binary-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-hybrid-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-hybrid-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:49.490518+00:00",
+      "pid": 2027043,
+      "pgid": 2027043,
+      "sid": 2027043,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006332062185,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.542012+00:00",
+      "elapsedSeconds": 0.05183470400515944,
+      "ownerElapsedSeconds": 2.40940085996408,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-binary-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary.shortcut",
+        "--mode=v2",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-hybrid-v2.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-hybrid-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:49.545303+00:00",
+      "pid": 2027047,
+      "pgid": 2027047,
+      "sid": 2027047,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00003535998985,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.697717+00:00",
+      "elapsedSeconds": 0.15283935703337193,
+      "ownerElapsedSeconds": 2.5651200850261375,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-binary-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-hybrid-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-hybrid-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:49.698536+00:00",
+      "pid": 2027051,
+      "pgid": 2027051,
+      "sid": 2027051,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006014015526,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.800623+00:00",
+      "elapsedSeconds": 0.10236664698459208,
+      "ownerElapsedSeconds": 2.6679508360102773,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-binary-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary.shortcut",
+        "--mode=legacy",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-lossless-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-lossless-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:49.803164+00:00",
+      "pid": 2027055,
+      "pgid": 2027055,
+      "sid": 2027055,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006294925697,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.856322+00:00",
+      "elapsedSeconds": 0.05343600793275982,
+      "ownerElapsedSeconds": 2.723647412029095,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-binary-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-lossless-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-lossless-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:49.857036+00:00",
+      "pid": 2027059,
+      "pgid": 2027059,
+      "sid": 2027059,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000632496085,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.909062+00:00",
+      "elapsedSeconds": 0.05241041292902082,
+      "ownerElapsedSeconds": 2.776494121993892,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-binary-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "import",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary.shortcut",
+        "--mode=v2",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-lossless-v2.cherri",
+        "--plan-json=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-lossless-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T14:45:49.911794+00:00",
+      "pid": 2027064,
+      "pgid": 2027064,
+      "sid": 2027064,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000703393016,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:49.963652+00:00",
+      "elapsedSeconds": 0.05220000201370567,
+      "ownerElapsedSeconds": 2.831038399017416,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-binary-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/bin/cherri-voicememos717-build02",
+        "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-lossless-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/v2-binary-lossless-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T14:45:49.964504+00:00",
+      "pid": 2027069,
+      "pgid": 2027069,
+      "sid": 2027069,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000609201379,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T14:45:50.066157+00:00",
+      "elapsedSeconds": 0.10198153206147254,
+      "ownerElapsedSeconds": 2.9335336990188807,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    }
+  ],
+  "graphChecks": [
+    {
+      "mode": "legacy",
+      "VoiceMemosActions": 4,
+      "nativeExplicitFields": 4,
+      "actualEarlierProducerEdges": 1,
+      "edges": [
+        {
+          "consumer": 1,
+          "producer": 0,
+          "field": "target"
+        }
+      ],
+      "ShortcutInputReferencesInNativeFields": 2,
+      "verifiedProducerLabels": 1,
+      "totalActions": 5,
+      "artifactSHA256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f"
+    },
+    {
+      "originalMode": "legacy",
+      "format": "xml",
+      "fidelity": "hybrid",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "a25781c895c1d42f7ba3b0ebd0df06e02b527e81a4dcf5d5797183dc718d600b",
+      "artifactSHA256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f",
+      "planSHA256": "146abe860a6416402b3a1a4553381937e49534bb3f50827b7106dbef1c0e9901"
+    },
+    {
+      "originalMode": "legacy",
+      "format": "xml",
+      "fidelity": "hybrid",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "92b357ffa92e5f2303928b61e1c03766cd43156f043fd0c1f6e29c18e825cc23",
+      "artifactSHA256": "c049f62294b94b1c075ff06b82bbfbe94f91f0c78df97244ebf081a6390ba1ce",
+      "planSHA256": "146abe860a6416402b3a1a4553381937e49534bb3f50827b7106dbef1c0e9901"
+    },
+    {
+      "originalMode": "legacy",
+      "format": "xml",
+      "fidelity": "lossless",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "ce27bbad6759a56ad2614feb0a13fc41265c47fde08fe9aa204de3585d46f7c0",
+      "artifactSHA256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "legacy",
+      "format": "xml",
+      "fidelity": "lossless",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "f24f8d3c8054e22247f4c938047b04ef0ad39de7e92794d1dd6f8ea836f74a90",
+      "artifactSHA256": "c049f62294b94b1c075ff06b82bbfbe94f91f0c78df97244ebf081a6390ba1ce",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "legacy",
+      "format": "binary",
+      "fidelity": "hybrid",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "a25781c895c1d42f7ba3b0ebd0df06e02b527e81a4dcf5d5797183dc718d600b",
+      "artifactSHA256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f",
+      "planSHA256": "1713734aa1d4c04b92aac7025dcd9a25e5f91544df3443e3f8b289e6c4c28a6e"
+    },
+    {
+      "originalMode": "legacy",
+      "format": "binary",
+      "fidelity": "hybrid",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "92b357ffa92e5f2303928b61e1c03766cd43156f043fd0c1f6e29c18e825cc23",
+      "artifactSHA256": "c049f62294b94b1c075ff06b82bbfbe94f91f0c78df97244ebf081a6390ba1ce",
+      "planSHA256": "1713734aa1d4c04b92aac7025dcd9a25e5f91544df3443e3f8b289e6c4c28a6e"
+    },
+    {
+      "originalMode": "legacy",
+      "format": "binary",
+      "fidelity": "lossless",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "ce27bbad6759a56ad2614feb0a13fc41265c47fde08fe9aa204de3585d46f7c0",
+      "artifactSHA256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "legacy",
+      "format": "binary",
+      "fidelity": "lossless",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "f24f8d3c8054e22247f4c938047b04ef0ad39de7e92794d1dd6f8ea836f74a90",
+      "artifactSHA256": "c049f62294b94b1c075ff06b82bbfbe94f91f0c78df97244ebf081a6390ba1ce",
+      "planSHA256": null
+    },
+    {
+      "mode": "v2",
+      "VoiceMemosActions": 4,
+      "nativeExplicitFields": 4,
+      "actualEarlierProducerEdges": 1,
+      "edges": [
+        {
+          "consumer": 1,
+          "producer": 0,
+          "field": "target"
+        }
+      ],
+      "ShortcutInputReferencesInNativeFields": 2,
+      "verifiedProducerLabels": 1,
+      "totalActions": 6,
+      "artifactSHA256": "6e8f94be94df9e36b408a89c5a5ca2f3176baee5ce4ef9e43fbe1af059651334"
+    },
+    {
+      "originalMode": "v2",
+      "format": "xml",
+      "fidelity": "hybrid",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "85743afb5b74fe5edc36de66188ef6f2067946bfc9b91fe24055fb37d0c81e34",
+      "artifactSHA256": "63fa92799e2f3649acf3eb7bbe38efb6574a2bf7b7eed37c44c0912eaaa6d490",
+      "planSHA256": "8d41faf3e97b6fe2e96719cba98d424515a31cfb7c514d956a6e0b3f1b52eacc"
+    },
+    {
+      "originalMode": "v2",
+      "format": "xml",
+      "fidelity": "hybrid",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "89e324804b29ee84381c2ab236796c3df6ac518421b5659e85c4de978b791be7",
+      "artifactSHA256": "6e8f94be94df9e36b408a89c5a5ca2f3176baee5ce4ef9e43fbe1af059651334",
+      "planSHA256": "8d41faf3e97b6fe2e96719cba98d424515a31cfb7c514d956a6e0b3f1b52eacc"
+    },
+    {
+      "originalMode": "v2",
+      "format": "xml",
+      "fidelity": "lossless",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "6c805d35af666ee0fbb3ecbaad6c739a7be8a0b6d4bfa3096edc6789328b266a",
+      "artifactSHA256": "63fa92799e2f3649acf3eb7bbe38efb6574a2bf7b7eed37c44c0912eaaa6d490",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "v2",
+      "format": "xml",
+      "fidelity": "lossless",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "fb6e58a1cd11056580c4eecd6ebe28a35699b04e86f46f7480c03f4831eee6ce",
+      "artifactSHA256": "6e8f94be94df9e36b408a89c5a5ca2f3176baee5ce4ef9e43fbe1af059651334",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "v2",
+      "format": "binary",
+      "fidelity": "hybrid",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "85743afb5b74fe5edc36de66188ef6f2067946bfc9b91fe24055fb37d0c81e34",
+      "artifactSHA256": "63fa92799e2f3649acf3eb7bbe38efb6574a2bf7b7eed37c44c0912eaaa6d490",
+      "planSHA256": "286e09c5b9fd0d1aab4f26deb3621e3cdb2cf71da36bbe8b42face3ded99a573"
+    },
+    {
+      "originalMode": "v2",
+      "format": "binary",
+      "fidelity": "hybrid",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "89e324804b29ee84381c2ab236796c3df6ac518421b5659e85c4de978b791be7",
+      "artifactSHA256": "6e8f94be94df9e36b408a89c5a5ca2f3176baee5ce4ef9e43fbe1af059651334",
+      "planSHA256": "286e09c5b9fd0d1aab4f26deb3621e3cdb2cf71da36bbe8b42face3ded99a573"
+    },
+    {
+      "originalMode": "v2",
+      "format": "binary",
+      "fidelity": "lossless",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "6c805d35af666ee0fbb3ecbaad6c739a7be8a0b6d4bfa3096edc6789328b266a",
+      "artifactSHA256": "63fa92799e2f3649acf3eb7bbe38efb6574a2bf7b7eed37c44c0912eaaa6d490",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "v2",
+      "format": "binary",
+      "fidelity": "lossless",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "fb6e58a1cd11056580c4eecd6ebe28a35699b04e86f46f7480c03f4831eee6ce",
+      "artifactSHA256": "6e8f94be94df9e36b408a89c5a5ca2f3176baee5ce4ef9e43fbe1af059651334",
+      "planSHA256": null
+    }
+  ],
+  "error": null,
+  "AppleActionExecution": false,
+  "signing": false,
+  "originalStrictComparator": "notes-final-cli02-11243ca6-controller.py strict function retained unchanged; no root/header/type/content exclusions"
+}

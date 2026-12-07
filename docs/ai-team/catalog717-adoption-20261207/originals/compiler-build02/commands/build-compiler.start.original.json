@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "/usr/bin/taskset",
+    "-c",
+    "2,3",
+    "/mnt/development/tooling/cherri-go1.24.13-linux-amd64/go/bin/go",
+    "build",
+    "-buildvcs=true",
+    "-trimpath",
+    "-o",
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/cherri",
+    "."
+  ],
+  "cancelled": false,
+  "commandSeconds": 180,
+  "effectiveCommandSeconds": 180.00000701402314,
+  "error": null,
+  "exitCode": null,
+  "name": "build-compiler",
+  "ownershipVerified": true,
+  "pgid": 2166082,
+  "pid": 2166082,
+  "sid": 2166082,
+  "startedAt": "2026-12-07T17:53:50.521839+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 600
+}

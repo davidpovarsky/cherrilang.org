@@ -1,0 +1,600 @@
+{
+  "schema": "cherri-site-native-catalog717-fixtures/1",
+  "status": "FROZEN_SOURCE_BOUND_EXPECTATIONS",
+  "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+  "catalogSHA256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+  "catalogPath": "assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json",
+  "scope": "Three new real website cases only. Source-bound original unsigned compiler fixtures; no native actions, recompilation or accepted old 8+3+3 browser replay. Generic title clipping remains separate task 1221245448745058.",
+  "originalCompilerDefinitionCommit": "2260b5d7d5cd98fcd5d4448ca69af2cf4a6b4d08",
+  "definitionPins": {
+    "actions_apple_notes_workflows.go": "eb5183d21856ed6810c993b73ce6fcf12eacc9f6c39e3d09844f11c834f323a0",
+    "actions_apple_voicememos_workflows.go": "adc3999a8998a0250e48b0a0a6a739db2e4ccc9a5c44f2b3bca6ada97f420153"
+  },
+  "fixtures": {
+    "notes": {
+      "path": "notes/legacy.shortcut",
+      "sourcePath": "notes/legacy.cherri",
+      "filename": "פעולות Notes המקוריות.plist",
+      "sha256": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd",
+      "sourceSHA256": "de5fdb5e3f6efaaadc3e9fc0be6094703018dd8aa0fcb6d9729f7b03e8be1fff",
+      "originalReceiptSHA256": "7cd9e0464eaa6e4027e32efb0ea1889453a9961888fc0bc70a7dd848cd8f2c6e",
+      "actionCount": 37,
+      "nativeRuntimeInvocations": 0,
+      "expectedCards": [
+        {
+          "index": 1,
+          "identifier": "com.apple.Notes.AddFileAttachmentLinkAction",
+          "title": "Add File to Note",
+          "labels": [
+            "open",
+            "file",
+            "name",
+            "note"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "AddFileAttachmentLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 2,
+          "identifier": "com.apple.Notes.AddLinkAttachmentLinkAction",
+          "title": "Add Link",
+          "labels": [
+            "open",
+            "name",
+            "note",
+            "url"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "AddLinkAttachmentLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 3,
+          "identifier": "com.apple.Notes.AddOrRemoveNoteLockLinkAction",
+          "title": "Add or Remove Note Lock",
+          "labels": [
+            "open",
+            "operation",
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "AddOrRemoveNoteLockLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 4,
+          "identifier": "com.apple.Notes.AddTagsToNotesLinkAction",
+          "title": "Add Tags to Notes",
+          "labels": [
+            "notes",
+            "tags"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "AddTagsToNotesLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 6,
+          "identifier": "com.apple.Notes.ChangeTagSelectionIntent",
+          "title": "Change Tag Selection",
+          "labels": [
+            "excludedTags",
+            "includedTags",
+            "selectionOperator"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "ChangeTagSelectionIntent",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 7,
+          "identifier": "com.apple.Notes.CreateChecklistItemLinkAction",
+          "title": "Append Checklist Item",
+          "labels": [
+            "open",
+            "name",
+            "noteEntity"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "CreateChecklistItemLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 8,
+          "identifier": "com.apple.Notes.CreateTableLinkAction",
+          "title": "Add Table to Note",
+          "labels": [
+            "open",
+            "csvString",
+            "name",
+            "note"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "CreateTableLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 9,
+          "identifier": "com.apple.Notes.GetLinkedNotesLinkAction",
+          "title": "Get Linked Notes",
+          "labels": [
+            "entity"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "GetLinkedNotesLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 10,
+          "identifier": "com.apple.Notes.InsertAllMentionLinkAction",
+          "title": "Insert All Mention",
+          "labels": [
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "InsertAllMentionLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 11,
+          "identifier": "com.apple.Notes.InsertMentionLinkAction",
+          "title": "Insert Mention",
+          "labels": [
+            "mentionText",
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "InsertMentionLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 12,
+          "identifier": "com.apple.Notes.InsertNoteLinkLinkAction",
+          "title": "Insert Note Link",
+          "labels": [
+            "linkedNote",
+            "target",
+            "useNoteTitleAsName"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "InsertNoteLinkLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 13,
+          "identifier": "com.apple.Notes.MoveNotesToFolderLinkAction",
+          "title": "Move Notes to Folder",
+          "labels": [
+            "container",
+            "entities"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "MoveNotesToFolderLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 14,
+          "identifier": "com.apple.Notes.OpenAccountLinkAction",
+          "title": "Open Account",
+          "labels": [
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "OpenAccountLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 15,
+          "identifier": "com.apple.Notes.OpenAttachmentLinkAction",
+          "title": "Open Attachment",
+          "labels": [
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "OpenAttachmentLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 16,
+          "identifier": "com.apple.Notes.OpenChecklistItemLinkAction",
+          "title": "Reveal Checklist Item",
+          "labels": [
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "OpenChecklistItemLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 17,
+          "identifier": "com.apple.Notes.OpenFolderLinkAction",
+          "title": "Open Folder",
+          "labels": [
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "OpenFolderLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 19,
+          "identifier": "com.apple.Notes.OpenTableLinkAction",
+          "title": "Reveal Table",
+          "labels": [
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "OpenTableLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 20,
+          "identifier": "com.apple.Notes.OpenTagLinkAction",
+          "title": "Open Tag",
+          "labels": [
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "OpenTagLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 21,
+          "identifier": "com.apple.Notes.PinNotesLinkAction",
+          "title": "Pin or Unpin Notes",
+          "labels": [
+            "entities",
+            "operation"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "PinNotesLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 22,
+          "identifier": "com.apple.Notes.RemoveTagsFromNotesLinkAction",
+          "title": "Remove Tags from Notes",
+          "labels": [
+            "notes",
+            "tags"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "RemoveTagsFromNotesLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 23,
+          "identifier": "com.apple.Notes.RenameFolderLinkAction",
+          "title": "Rename Folder",
+          "labels": [
+            "entity",
+            "name"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "RenameFolderLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 24,
+          "identifier": "com.apple.Notes.ReplaceSelectionLinkAction",
+          "title": "Replace Selected Text",
+          "labels": [
+            "text"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "ReplaceSelectionLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 25,
+          "identifier": "com.apple.Notes.SetAttachmentSizeLinkAction",
+          "title": "Set Attachment Size",
+          "labels": [
+            "attachmentSize",
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "SetAttachmentSizeLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 26,
+          "identifier": "com.apple.Notes.SetChecklistItemCheckedLinkActionv2",
+          "title": "Set Checklist Items Checked",
+          "labels": [
+            "open",
+            "changeOperation",
+            "entities",
+            "note"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "SetChecklistItemCheckedLinkActionv2",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 27,
+          "identifier": "com.apple.Notes.ShowNotesAppSearchResultsLinkAction",
+          "title": "Show Note and Attachment Search Result",
+          "labels": [
+            "criteria"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "ShowNotesAppSearchResultsLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 28,
+          "identifier": "com.apple.Notes.ShowQuickNoteIntent",
+          "title": "Show Quick Note",
+          "labels": [],
+          "descriptor": {
+            "AppIntentIdentifier": "ShowQuickNoteIntent",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 29,
+          "identifier": "com.apple.Notes.UpdateNoteIntent",
+          "title": "Update Note",
+          "labels": [
+            "attachments",
+            "folder",
+            "isPinned",
+            "name",
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "UpdateNoteIntent",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 30,
+          "identifier": "com.apple.Notes.CloseNoteLinkAction",
+          "title": "Close Note",
+          "labels": [
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "CloseNoteLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 31,
+          "identifier": "com.apple.Notes.DeleteAttachmentsLinkAction",
+          "title": "Delete Attachments",
+          "labels": [
+            "entities"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "DeleteAttachmentsLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 32,
+          "identifier": "com.apple.Notes.DeleteChecklistItemsLinkAction",
+          "title": "Delete Checklist Items",
+          "labels": [
+            "entities"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "DeleteChecklistItemsLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 33,
+          "identifier": "com.apple.Notes.DeleteFoldersLinkAction",
+          "title": "Delete Folders",
+          "labels": [
+            "entities"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "DeleteFoldersLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 34,
+          "identifier": "com.apple.Notes.DeleteNotesLinkAction",
+          "title": "Delete Notes",
+          "labels": [
+            "entities"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "DeleteNotesLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 35,
+          "identifier": "com.apple.Notes.DeleteTablesLinkAction",
+          "title": "Delete Tables",
+          "labels": [
+            "entities"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "DeleteTablesLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 36,
+          "identifier": "com.apple.Notes.DeleteTagsLinkAction",
+          "title": "Delete Tags",
+          "labels": [
+            "entities"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "DeleteTagsLinkAction",
+            "BundleIdentifier": "com.apple.Notes",
+            "Name": "Notes",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      ]
+    },
+    "voice": {
+      "path": "voice/legacy.shortcut",
+      "sourcePath": "voice/legacy.cherri",
+      "filename": "פעולות Voice Memos המקוריות.plist",
+      "sha256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f",
+      "sourceSHA256": "af72ff1941a7d0116039cfe4eeee57f26abd54ad7616fb81298a8bda9da96563",
+      "originalReceiptSHA256": "7aea516a4d55a19b2bcf8c1bd19a4217601913c5c2d794554be9e4f7e97f2b60",
+      "actionCount": 5,
+      "nativeRuntimeInvocations": 0,
+      "expectedCards": [
+        {
+          "index": 1,
+          "identifier": "com.apple.VoiceMemos.OpenFolder",
+          "title": "Open Voice Memos Folder",
+          "labels": [
+            "folder"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "OpenFolder",
+            "BundleIdentifier": "com.apple.VoiceMemos",
+            "Name": "Voice Memos",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 2,
+          "identifier": "com.apple.VoiceMemos.SelectRecording",
+          "title": "Select Voice Memo",
+          "labels": [
+            "recording"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "SelectRecording",
+            "BundleIdentifier": "com.apple.VoiceMemos",
+            "Name": "Voice Memos",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 3,
+          "identifier": "com.apple.VoiceMemos.DeleteFolder",
+          "title": "Delete Voice Memos Folders",
+          "labels": [
+            "folders"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "DeleteFolder",
+            "BundleIdentifier": "com.apple.VoiceMemos",
+            "Name": "Voice Memos",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 4,
+          "identifier": "com.apple.VoiceMemos.DeleteRecording",
+          "title": "Delete Voice Memos",
+          "labels": [
+            "recordings"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "DeleteRecording",
+            "BundleIdentifier": "com.apple.VoiceMemos",
+            "Name": "Voice Memos",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-07T17:15:27.333645+00:00",
+  "status": "PREPARED_STATIC_PARSE_ONLY",
+  "driver": {
+    "path": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/prepared/test_preview_catalog717.mjs",
+    "bytes": 18270,
+    "sha256": "69d9fa13003ed43b9ed52cb030c8f453661d1152ba72ba62e2c9c24007d98db2"
+  },
+  "expectations": {
+    "path": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/prepared/preview-catalog717-expectations.prepared.json",
+    "bytes": 18951,
+    "sha256": "31a5338aa968211f440d0272385a79aaf7e74ba1eebb11341d13cfdcb4b53854"
+  },
+  "nodeCheckExit": 0,
+  "newCases": 3,
+  "notesOriginalActions": 37,
+  "notesNewContractCards": 34,
+  "historicalSharedNotesAliasesOutsideNewTitleClaim": [
+    0,
+    5,
+    18
+  ],
+  "voiceOriginalActions": 5,
+  "voiceNewContractCards": 4,
+  "sourceCheckoutClean": true,
+  "browserInvocations": 0,
+  "compilerInvocations": 0,
+  "nativeInvocations": 0,
+  "guard": "Driver refuses execution until exact frozen compiler S and canonical catalog SHA/path are supplied; no invented source pin or expected outcome."
+}

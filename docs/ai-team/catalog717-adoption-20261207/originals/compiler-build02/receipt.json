@@ -1,0 +1,57 @@
+{
+  "activeGoProducersAfter": [],
+  "arm64OpenMinisClaim": false,
+  "capabilitiesSHA256": "db1364c4ef7d20e7949d272bb930a917e870fc914c33e1b9350c06cace313e68",
+  "catalogActions": 717,
+  "catalogSHA256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+  "compilerBuilds": 1,
+  "compilerIdentity": {
+    "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+    "goarch": "amd64",
+    "goos": "linux",
+    "modulePath": "github.com/electrikmilk/cherri",
+    "sha256": "b8ed6b5d312d8ecf839a8778ecd660bd640e46f636e1e96476ed3a7d4773ed6a",
+    "vcsModified": false
+  },
+  "conversation": "conv-11243ca6bb2d485eacb9f4d7ca21e6a5",
+  "elapsedSeconds": 43.073933264939114,
+  "finalSkillAcceptance": false,
+  "finishedAt": "2026-12-07T17:54:11.408093+00:00",
+  "freshClone": false,
+  "goSHA256": "84a0e87421e4cc48036b48ee32374de17479b7f8592822dcc57c93aa3ff337a7",
+  "nativeAppAcceptance": false,
+  "nativeArchitecture": "linux/amd64",
+  "owner": "agent-815013fd6bfc4e76a642fad9ef66aa49",
+  "peakChildRSSKiB": 442908,
+  "priorArtifactsUnchanged": true,
+  "priorSource": "d19b84f7b7f26f3f35cdf3680168c58813e6d4d3",
+  "processOwnerSHA256": "4672474ddb270a5857914041ebb279f20431f87e9da173e6cd8bf83b3fb11c85",
+  "remoteDeployment": false,
+  "resourcesAfter": {
+    "MemAvailable": 9344380928,
+    "MemTotal": 16762093568,
+    "diskFreeBytes": 57311248384
+  },
+  "reusedOrdinaryCheckout": true,
+  "runtimeMigratorBuilds": 1,
+  "runtimeMigratorIdentity": {
+    "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+    "goarch": "amd64",
+    "goos": "linux",
+    "modulePath": "github.com/electrikmilk/cherri/cmd/cherri-migrate",
+    "sha256": "5457cff0c4e6f6b12af32152c1b9a284901ca4d86159338b55485334038736c8",
+    "vcsModified": false
+  },
+  "schema": "cherri-native-consumer-source-build/1",
+  "schemaFingerprint": "a4ce32df657cc5e885444c89146923e828757f99ec389d99b076284c411c54f4",
+  "source": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+  "sourceAfterSHA256": "eaf627fb2b243eccf2c76a8f05b439edf59928216e55633681b35d7ae0357ad4",
+  "sourceBeforeSHA256": "eaf627fb2b243eccf2c76a8f05b439edf59928216e55633681b35d7ae0357ad4",
+  "sourcePath": "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/compiler-source",
+  "sourceTransitionPaths": [
+    "docs/language-v2/actions-reference.md"
+  ],
+  "sourceUnchanged": true,
+  "status": "PASS_NATIVE_SOURCE_BUILD",
+  "testRuns": 0
+}

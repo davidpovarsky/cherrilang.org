@@ -1,0 +1,20 @@
+{
+  "frozen": true,
+  "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+  "compilerSource": "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/compiler-source",
+  "compilerBinary": "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/cherri",
+  "compilerBinarySHA256": "b8ed6b5d312d8ecf839a8778ecd660bd640e46f636e1e96476ed3a7d4773ed6a",
+  "compilerBuildReceipt": "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/receipt.json",
+  "compilerBuildReceiptSHA256": "9e36e967db39732d9afb81b8a8870f305d1901eceab2acc0cb7bc162bbed316b",
+  "catalog": "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/catalog.original.json",
+  "catalogSHA256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+  "capabilities": "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/capabilities.original.json",
+  "capabilitiesSHA256": "db1364c4ef7d20e7949d272bb930a917e870fc914c33e1b9350c06cace313e68",
+  "expectations": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/prepared/preview-catalog717-expectations.frozen.json",
+  "expectationsSHA256": "6c682e9ec27b7cdb272ad5dc9aa3e282667990d079f9d919afbd05ed1d63f3fa",
+  "schema": "cherri-docs717-adoption-plan/1",
+  "canonicalSHA256": {
+    "docs/language-v2/actions-reference.md": "5743691484f19767a4a0bc6fe8c11514a9eeb0a5de5f6fe6a652b6e178717316",
+    "docs/language-v2/triggers-reference.md": "437171c719513195c11124614ca5eaa8429c81cb79a891d2ff8a4668258cec53"
+  }
+}

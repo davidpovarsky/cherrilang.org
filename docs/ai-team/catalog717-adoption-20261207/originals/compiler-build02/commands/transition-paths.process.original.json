@@ -1,0 +1,64 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/compiler-source",
+    "diff",
+    "--name-only",
+    "d19b84f7b7f26f3f35cdf3680168c58813e6d4d3",
+    "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39"
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 30,
+  "effectiveCommandSeconds": 30.000004974892363,
+  "elapsedSeconds": 0.05222382489591837,
+  "error": null,
+  "exitCode": 0,
+  "finishedAt": "2026-12-07T17:53:44.517925+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "transition-paths",
+  "ownerElapsedSeconds": 16.183961929986253,
+  "pgid": 2166012,
+  "pid": 2166012,
+  "sid": 2166012,
+  "startedAt": "2026-12-07T17:53:44.465945+00:00",
+  "status": "PASS",
+  "stderr": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 38,
+    "complete": true,
+    "sha256": "c23216f981ff484d14c3b53a110bbf44268e6bb51d3b3864904c808b2fee17bc"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 600
+}

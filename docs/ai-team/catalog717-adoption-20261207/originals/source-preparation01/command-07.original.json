@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source",
+    "rev-parse",
+    "HEAD"
+  ],
+  "exitCode": 0,
+  "stdout": "4e54f216132f274f0a2b134e314a9d590d52d734\n",
+  "stderr": ""
+}

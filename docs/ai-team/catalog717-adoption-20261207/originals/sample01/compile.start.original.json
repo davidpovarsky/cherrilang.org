@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "taskset",
+    "-c",
+    "0,1",
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/cherri",
+    "compile",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/sample01/sample.cherri",
+    "--mode=v2",
+    "--skip-sign",
+    "--no-ansi",
+    "--output",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/sample01/sample.shortcut"
+  ],
+  "cancelled": false,
+  "commandSeconds": 15,
+  "effectiveCommandSeconds": 15.000005800975487,
+  "error": null,
+  "exitCode": null,
+  "name": "compile",
+  "ownershipVerified": true,
+  "pgid": 2167114,
+  "pid": 2167114,
+  "sid": 2167114,
+  "startedAt": "2026-12-07T17:56:04.183357+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 45
+}

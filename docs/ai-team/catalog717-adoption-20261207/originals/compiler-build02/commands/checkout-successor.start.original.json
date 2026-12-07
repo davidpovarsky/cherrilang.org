@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/compiler-source",
+    "checkout",
+    "--detach",
+    "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39"
+  ],
+  "cancelled": false,
+  "commandSeconds": 30,
+  "effectiveCommandSeconds": 30.000006599002518,
+  "error": null,
+  "exitCode": null,
+  "name": "checkout-successor",
+  "ownershipVerified": true,
+  "pgid": 2166013,
+  "pid": 2166013,
+  "sid": 2166013,
+  "startedAt": "2026-12-07T17:53:44.518685+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 600
+}

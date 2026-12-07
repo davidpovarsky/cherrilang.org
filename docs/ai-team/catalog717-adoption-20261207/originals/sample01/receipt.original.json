@@ -1,0 +1,114 @@
+{
+  "acceptanceBoundary": "Original compiler output and native plist shape/identifier inventory only; no Apple execution or full sample UI/whole-product acceptance.",
+  "admission": {
+    "assignedCPUs": [
+      0,
+      1
+    ],
+    "atUTC": "2026-12-07T17:56:04.067609+00:00",
+    "childSeconds": 15,
+    "cleanupSeconds": 5,
+    "diskEvidenceLimitBytes": 67108864,
+    "diskFreeBytes": 57237966848,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 9380237312,
+    "remainingDiskFloorBytes": 1073741824,
+    "rssLimitBytes": 1073741824,
+    "scope": "One actual original compiler invocation for unchanged nested Hebrew V2 sample; no build/signing/Apple action.",
+    "wholeSeconds": 45
+  },
+  "atUTC": "2026-12-07T17:56:04.527160+00:00",
+  "compilerBuilds": 0,
+  "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+  "compilerInvocations": 1,
+  "error": null,
+  "nativeInvocations": 0,
+  "ownership": {
+    "peakRSSBytes": 17702912,
+    "pid": 2167114
+  },
+  "planSHA256": "d893089bfd5842161a1d39e6d4bc398a6b15e8f2506d7d9ee30a22fa5804cf12",
+  "process": {
+    "argv": [
+      "taskset",
+      "-c",
+      "0,1",
+      "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/cherri",
+      "compile",
+      "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/sample01/sample.cherri",
+      "--mode=v2",
+      "--skip-sign",
+      "--no-ansi",
+      "--output",
+      "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/sample01/sample.shortcut"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 15,
+    "effectiveCommandSeconds": 15.000005800975487,
+    "elapsedSeconds": 0.0748276119120419,
+    "error": null,
+    "exitCode": 0,
+    "finishedAt": "2026-12-07T17:56:04.257986+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "compile",
+    "ownerElapsedSeconds": 0.07500903704203665,
+    "pgid": 2167114,
+    "pid": 2167114,
+    "sid": 2167114,
+    "startedAt": "2026-12-07T17:56:04.183357+00:00",
+    "status": "PASS",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 45
+  },
+  "sample": {
+    "actionCount": 11,
+    "compilerBinarySHA256": "b8ed6b5d312d8ecf839a8778ecd660bd640e46f636e1e96476ed3a7d4773ed6a",
+    "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+    "dialect": "v2",
+    "name": "Hello in two languages",
+    "nativeRuntimeInvocations": 0,
+    "schema": "cherri-site-preview-sample/1",
+    "shortcutSHA256": "40fdc9be4ce34d2617ea45e6e350cc0455afa760347f8e2275aeee30a4f513ac",
+    "signed": false,
+    "sourceSHA256": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf"
+  },
+  "schema": "cherri-docs717-sample-process/1",
+  "sourceUnchanged": true,
+  "status": "PASS_ORIGINAL_UNSIGNED_SAMPLE"
+}

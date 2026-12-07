@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "/mnt/development/tooling/cherri-go1.24.13-linux-amd64/go/bin/go",
+    "version",
+    "-m",
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/runtime/cherri-package-identity-10mp_vs8/tool"
+  ],
+  "cancelled": false,
+  "commandSeconds": 30,
+  "effectiveCommandSeconds": 30.000011009979062,
+  "error": null,
+  "exitCode": null,
+  "name": "binary-identity-1",
+  "ownershipVerified": true,
+  "pgid": 2166229,
+  "pid": 2166229,
+  "sid": 2166229,
+  "startedAt": "2026-12-07T17:54:03.933306+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 600
+}

@@ -1,0 +1,778 @@
+{
+  "schema": "cherri-site-catalog717-adoption/1",
+  "startedUTC": "2026-12-07T17:58:35.317Z",
+  "sourceCommit": "4e54f216132f274f0a2b134e314a9d590d52d734",
+  "sourceStatus": "M assets/shortcut-preview/preview.js\n M assets/shortcut-preview/sample-provenance.json\n M assets/shortcut-preview/sample.shortcut\n M fork-language/actions.md\n M scripts/smoke_test_snippets.py\n M scripts/verify_generated_reference.py\n?? assets/vendor/preview-shortcut/compiler-35e3669c/\n?? docs/ai-team/catalog717-adoption-20261207/\n?? scripts/fixtures/preview-catalog717/\n?? scripts/test_preview_catalog717.mjs",
+  "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+  "expectedCatalogSHA256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+  "actualCatalogSHA256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+  "actualCatalogCount": 717,
+  "actualCatalogPath": "assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json",
+  "actualVendorPath": "assets/vendor/preview-shortcut/9ba2ef13",
+  "inputsBefore": {
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/index.html": "a038217019d5231d156ffd77dda298972261bf3d8d6011790237e007cfac96d7",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/preview.js": "ae3548b7546ec5c0f140c74e4c70a9f9f3734004866069918e2d233da71eebbf",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/preview.css": "48360cf76139c926eb00240fdeb84870878ddfe741442c5463c254c2e9545f0b",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/sample.cherri": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/sample.shortcut": "40fdc9be4ce34d2617ea45e6e350cc0455afa760347f8e2275aeee30a4f513ac",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/sample-provenance.json": "ee4844ae255b66d561f67cf2ed53ae9e2f763a53a9b386aac1c0e097bfeb5d99",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/vendor/preview-shortcut/9ba2ef13/main.mjs": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/vendor/preview-shortcut/9ba2ef13/main.css": "c4901b220979857aa96dfa7790fb1e885ab785ce5aabe4728548ca010099e836",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/vendor/preview-shortcut/9ba2ef13/LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/vendor/preview-shortcut/9ba2ef13/provenance.json": "82aee3f571c9257707ffca777582561b647a17506d92b2338717b2257d375b8c",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/test_preview_consumer.mjs": "f4021576e2d8472334ea991126220e2805d5c6e95570fa4a4c12851d7c92da5b",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/test_preview_descriptors.mjs": "b016ff13acc5b2933f9645e91a0297433dcb07a96a825ce947cbc336a8d483d0",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/test_preview_header_wrap.mjs": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/fixtures/preview-catalog717/expectations.json": "6c682e9ec27b7cdb272ad5dc9aa3e282667990d079f9d919afbd05ed1d63f3fa",
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/catalog.original.json": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/fixtures/preview-catalog717/notes/legacy.shortcut": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/fixtures/preview-catalog717/notes/legacy.cherri": "de5fdb5e3f6efaaadc3e9fc0be6094703018dd8aa0fcb6d9729f7b03e8be1fff",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/fixtures/preview-catalog717/voice/legacy.shortcut": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/fixtures/preview-catalog717/voice/legacy.cherri": "af72ff1941a7d0116039cfe4eeee57f26abd54ad7616fb81298a8bda9da96563",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/test_preview_catalog717.mjs": "69d9fa13003ed43b9ed52cb030c8f453661d1152ba72ba62e2c9c24007d98db2"
+  },
+  "fixtureQualification": "Previously accepted unsigned compiler outputs; no current-S recompilation or native action execution claimed.",
+  "cases": [
+    {
+      "name": "catalog717/notes37-original-file-and-34-new-contracts",
+      "startedUTC": "2026-12-07T17:58:35.514Z",
+      "status": "PASS",
+      "fixtureSHA256": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd",
+      "cards": [
+        {
+          "index": 1,
+          "title": "Add File to Note",
+          "labels": [
+            "open",
+            "file",
+            "name",
+            "note"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 2,
+          "title": "Add Link",
+          "labels": [
+            "open",
+            "name",
+            "note",
+            "url"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 3,
+          "title": "Add or Remove Note Lock",
+          "labels": [
+            "open",
+            "operation",
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 4,
+          "title": "Add Tags to Notes",
+          "labels": [
+            "notes",
+            "tags"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 6,
+          "title": "Change Tag Selection",
+          "labels": [
+            "excludedTags",
+            "includedTags",
+            "selectionOperator"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 7,
+          "title": "Append Checklist Item",
+          "labels": [
+            "open",
+            "name",
+            "noteEntity"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 8,
+          "title": "Add Table to Note",
+          "labels": [
+            "open",
+            "csvString",
+            "name",
+            "note"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 9,
+          "title": "Get Linked Notes",
+          "labels": [
+            "entity"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 10,
+          "title": "Insert All Mention",
+          "labels": [
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 11,
+          "title": "Insert Mention",
+          "labels": [
+            "mentionText",
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 12,
+          "title": "Insert Note Link",
+          "labels": [
+            "linkedNote",
+            "target",
+            "useNoteTitleAsName"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 13,
+          "title": "Move Notes to Folder",
+          "labels": [
+            "container",
+            "entities"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 14,
+          "title": "Open Account",
+          "labels": [
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 15,
+          "title": "Open Attachment",
+          "labels": [
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 16,
+          "title": "Reveal Checklist Item",
+          "labels": [
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 17,
+          "title": "Open Folder",
+          "labels": [
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 19,
+          "title": "Reveal Table",
+          "labels": [
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 20,
+          "title": "Open Tag",
+          "labels": [
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 21,
+          "title": "Pin or Unpin Notes",
+          "labels": [
+            "entities",
+            "operation"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 22,
+          "title": "Remove Tags from Notes",
+          "labels": [
+            "notes",
+            "tags"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 23,
+          "title": "Rename Folder",
+          "labels": [
+            "entity",
+            "name"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 24,
+          "title": "Replace Selected Text",
+          "labels": [
+            "text"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 25,
+          "title": "Set Attachment Size",
+          "labels": [
+            "attachmentSize",
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 26,
+          "title": "Set Checklist Items Checked",
+          "labels": [
+            "open",
+            "changeOperation",
+            "entities",
+            "note"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 27,
+          "title": "Show Note and Attachment Search Result",
+          "labels": [
+            "criteria"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 28,
+          "title": "Show Quick Note",
+          "labels": [],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 29,
+          "title": "Update Note",
+          "labels": [
+            "attachments",
+            "folder",
+            "isPinned",
+            "name",
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 30,
+          "title": "Close Note",
+          "labels": [
+            "target"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 31,
+          "title": "Delete Attachments",
+          "labels": [
+            "entities"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 32,
+          "title": "Delete Checklist Items",
+          "labels": [
+            "entities"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 33,
+          "title": "Delete Folders",
+          "labels": [
+            "entities"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 34,
+          "title": "Delete Notes",
+          "labels": [
+            "entities"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 35,
+          "title": "Delete Tables",
+          "labels": [
+            "entities"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 36,
+          "title": "Delete Tags",
+          "labels": [
+            "entities"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        }
+      ],
+      "inspectedDescriptor": {
+        "AppIntentIdentifier": "\"AddFileAttachmentLinkAction\"",
+        "BundleIdentifier": "\"com.apple.Notes\"",
+        "Name": "\"Notes\"",
+        "TeamIdentifier": "\"0000000000\""
+      },
+      "direction": "auto",
+      "completedUTC": "2026-12-07T17:58:38.352Z"
+    },
+    {
+      "name": "catalog717/voice-four-native-parameter-labels-rtl",
+      "startedUTC": "2026-12-07T17:58:38.365Z",
+      "status": "PASS",
+      "fixtureSHA256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f",
+      "cards": [
+        {
+          "index": 1,
+          "title": "Open Voice Memos Folder",
+          "labels": [
+            "folder"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 2,
+          "title": "Select Voice Memo",
+          "labels": [
+            "recording"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 3,
+          "title": "Delete Voice Memos Folders",
+          "labels": [
+            "folders"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        },
+        {
+          "index": 4,
+          "title": "Delete Voice Memos",
+          "labels": [
+            "recordings"
+          ],
+          "disclosures": 1,
+          "expandedDisclosures": 0
+        }
+      ],
+      "inspectedDescriptor": {
+        "AppIntentIdentifier": "\"OpenFolder\"",
+        "BundleIdentifier": "\"com.apple.VoiceMemos\"",
+        "Name": "\"Voice Memos\"",
+        "TeamIdentifier": "\"0000000000\""
+      },
+      "direction": "rtl",
+      "completedUTC": "2026-12-07T17:58:39.622Z"
+    },
+    {
+      "name": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "startedUTC": "2026-12-07T17:58:39.635Z",
+      "status": "PASS",
+      "alteredCatalogSHA256": "52ed8d7f331b5d8cedde06fc94f658f0baa0a4bf9a4e9b0481bddf7b3bf9c929",
+      "fixtureSHA256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f",
+      "warning": "Action labels could not be loaded. You can still preview your shortcut.",
+      "rawCards": [
+        {
+          "index": 1,
+          "text": "gearcom.apple.VoiceMemos.OpenFolderAppIntentDescriptor{\n  \"AppIntentIdentifier\": \"OpenFolder\",\n  \"BundleIdentifier\": \"com.apple.VoiceMemos\",\n  \"Name\": \"Voice Memos\",\n  \"TeamIdentifier\": \"0000000000\"\n}targetf_cursiveVoiceMemosFixtureOutput"
+        },
+        {
+          "index": 2,
+          "text": "gearcom.apple.VoiceMemos.SelectRecordingAppIntentDescriptor{\n  \"AppIntentIdentifier\": \"SelectRecording\",\n  \"BundleIdentifier\": \"com.apple.VoiceMemos\",\n  \"Name\": \"Voice Memos\",\n  \"TeamIdentifier\": \"0000000000\"\n}targetlayers_fillShortcut Input"
+        },
+        {
+          "index": 3,
+          "text": "gearcom.apple.VoiceMemos.DeleteFolderAppIntentDescriptor{\n  \"AppIntentIdentifier\": \"DeleteFolder\",\n  \"BundleIdentifier\": \"com.apple.VoiceMemos\",\n  \"Name\": \"Voice Memos\",\n  \"TeamIdentifier\": \"0000000000\"\n}entities[]"
+        },
+        {
+          "index": 4,
+          "text": "gearcom.apple.VoiceMemos.DeleteRecordingAppIntentDescriptor{\n  \"AppIntentIdentifier\": \"DeleteRecording\",\n  \"BundleIdentifier\": \"com.apple.VoiceMemos\",\n  \"Name\": \"Voice Memos\",\n  \"TeamIdentifier\": \"0000000000\"\n}entitieslayers_fillShortcut Input"
+        }
+      ],
+      "completedUTC": "2026-12-07T17:58:40.478Z"
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "requests": [
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "method": "GET",
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    }
+  ],
+  "responses": [
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/index.html"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.css"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.css"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/preview.js"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/9ba2ef13/main.mjs"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample-provenance.json"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.cherri"
+    },
+    {
+      "case": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": 200,
+      "url": "http://127.0.0.1:44279/cherrilang.org/assets/shortcut-preview/sample.shortcut"
+    }
+  ],
+  "compilerInvocations": 0,
+  "nativeRuntimeInvocations": 0,
+  "rendererComponentTestsRun": 0,
+  "originalWebsiteCasesRun": 0,
+  "descriptorWebsiteCasesRun": 0,
+  "headerWebsiteCasesRun": 0,
+  "sitePublished": false,
+  "status": "PASS",
+  "browserVersion": "159.0.8154.6",
+  "inputsAfter": {
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/index.html": "a038217019d5231d156ffd77dda298972261bf3d8d6011790237e007cfac96d7",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/preview.js": "ae3548b7546ec5c0f140c74e4c70a9f9f3734004866069918e2d233da71eebbf",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/preview.css": "48360cf76139c926eb00240fdeb84870878ddfe741442c5463c254c2e9545f0b",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/sample.cherri": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/sample.shortcut": "40fdc9be4ce34d2617ea45e6e350cc0455afa760347f8e2275aeee30a4f513ac",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/shortcut-preview/sample-provenance.json": "ee4844ae255b66d561f67cf2ed53ae9e2f763a53a9b386aac1c0e097bfeb5d99",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/vendor/preview-shortcut/9ba2ef13/main.mjs": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/vendor/preview-shortcut/9ba2ef13/main.css": "c4901b220979857aa96dfa7790fb1e885ab785ce5aabe4728548ca010099e836",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/vendor/preview-shortcut/9ba2ef13/LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/vendor/preview-shortcut/9ba2ef13/provenance.json": "82aee3f571c9257707ffca777582561b647a17506d92b2338717b2257d375b8c",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/test_preview_consumer.mjs": "f4021576e2d8472334ea991126220e2805d5c6e95570fa4a4c12851d7c92da5b",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/test_preview_descriptors.mjs": "b016ff13acc5b2933f9645e91a0297433dcb07a96a825ce947cbc336a8d483d0",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/test_preview_header_wrap.mjs": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/fixtures/preview-catalog717/expectations.json": "6c682e9ec27b7cdb272ad5dc9aa3e282667990d079f9d919afbd05ed1d63f3fa",
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/catalog.original.json": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/fixtures/preview-catalog717/notes/legacy.shortcut": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/fixtures/preview-catalog717/notes/legacy.cherri": "de5fdb5e3f6efaaadc3e9fc0be6094703018dd8aa0fcb6d9729f7b03e8be1fff",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/fixtures/preview-catalog717/voice/legacy.shortcut": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/fixtures/preview-catalog717/voice/legacy.cherri": "af72ff1941a7d0116039cfe4eeee57f26abd54ad7616fb81298a8bda9da96563",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/test_preview_catalog717.mjs": "69d9fa13003ed43b9ed52cb030c8f453661d1152ba72ba62e2c9c24007d98db2"
+  },
+  "inputsUnchanged": true,
+  "completedUTC": "2026-12-07T17:58:40.563Z"
+}

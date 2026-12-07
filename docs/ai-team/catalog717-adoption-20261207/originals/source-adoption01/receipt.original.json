@@ -1,0 +1,95 @@
+{
+  "schema": "cherri-docs717-source-adoption/1",
+  "atUTC": "2026-12-07T17:58:00.644868+00:00",
+  "base": "4e54f216132f274f0a2b134e314a9d590d52d734",
+  "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+  "planSHA256": "d44393822a1cfae39564882e6a1db6c38d7c9c3ab91d7585cb82bceadca6a9a2",
+  "existingFiles": 218,
+  "oldFilesPreserved": 211,
+  "changedFiles": {
+    "scripts/smoke_test_snippets.py": {
+      "beforeSHA256": "ee88e329d759e279b6d3cb8fbea467c06b1b8997f2badc79ed083c9c6c14ac47",
+      "afterSHA256": "82f0e23394928d59ed2208992ca579c685b4125486abd87dbe75a64e8c0f8c05"
+    },
+    "scripts/verify_generated_reference.py": {
+      "beforeSHA256": "df866cefe7b3d4c4464ce36ea335a9d9011c117e3ff0d1dd3b9c6c3c915daaf6",
+      "afterSHA256": "e174fa023233f8a675fcc92d4e0a5fae5d774d49b2322596fe0e27e95b9e6c76"
+    },
+    "fork-language/actions.md": {
+      "beforeSHA256": "1c8b61753b5be7159789d3bacb422fe8891d3de46f8f5e4158b8a2d80f626932",
+      "afterSHA256": "9ffbfe5490aab90c8897da36c57b9f8e1d340ca0d9497022bbb54d0666abc8d3"
+    },
+    "assets/shortcut-preview/preview.js": {
+      "beforeSHA256": "01dd6c71b993765d5863c544e5d1f476702650cbfb52a784fa654bb3ecd762f4",
+      "afterSHA256": "ae3548b7546ec5c0f140c74e4c70a9f9f3734004866069918e2d233da71eebbf"
+    },
+    "assets/shortcut-preview/sample.shortcut": {
+      "beforeSHA256": "e418ffa6f9604ceabb5d55a6135b1097438d67a68c4ff5f2c54652ba7bf296e5",
+      "afterSHA256": "40fdc9be4ce34d2617ea45e6e350cc0455afa760347f8e2275aeee30a4f513ac"
+    },
+    "assets/shortcut-preview/sample-provenance.json": {
+      "beforeSHA256": "6bc78c094b704b0ae6925c99d1524b3ec8f1b702414b83c85e82ded627835f1a",
+      "afterSHA256": "ee4844ae255b66d561f67cf2ed53ae9e2f763a53a9b386aac1c0e097bfeb5d99"
+    }
+  },
+  "newFiles": {
+    "assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json": {
+      "bytes": 440279,
+      "sha256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2"
+    },
+    "scripts/test_preview_catalog717.mjs": {
+      "bytes": 18270,
+      "sha256": "69d9fa13003ed43b9ed52cb030c8f453661d1152ba72ba62e2c9c24007d98db2"
+    },
+    "scripts/fixtures/preview-catalog717/expectations.json": {
+      "bytes": 19120,
+      "sha256": "6c682e9ec27b7cdb272ad5dc9aa3e282667990d079f9d919afbd05ed1d63f3fa"
+    },
+    "assets/vendor/preview-shortcut/compiler-35e3669c/provenance.json": {
+      "bytes": 1083,
+      "sha256": "b6f9cb4e55197c011b0def314669fbc5cc117bdb4ed0d805675386c328c2cf29"
+    },
+    "scripts/fixtures/preview-catalog717/notes/legacy.shortcut": {
+      "bytes": 30559,
+      "sha256": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd"
+    },
+    "scripts/fixtures/preview-catalog717/notes/legacy.cherri": {
+      "bytes": 1747,
+      "sha256": "de5fdb5e3f6efaaadc3e9fc0be6094703018dd8aa0fcb6d9729f7b03e8be1fff"
+    },
+    "scripts/fixtures/preview-catalog717/notes/receipt.original.json": {
+      "bytes": 86098,
+      "sha256": "7cd9e0464eaa6e4027e32efb0ea1889453a9961888fc0bc70a7dd848cd8f2c6e"
+    },
+    "scripts/fixtures/preview-catalog717/voice/legacy.shortcut": {
+      "bytes": 4827,
+      "sha256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f"
+    },
+    "scripts/fixtures/preview-catalog717/voice/legacy.cherri": {
+      "bytes": 273,
+      "sha256": "af72ff1941a7d0116039cfe4eeee57f26abd54ad7616fb81298a8bda9da96563"
+    },
+    "scripts/fixtures/preview-catalog717/voice/receipt.original.json": {
+      "bytes": 78662,
+      "sha256": "7aea516a4d55a19b2bcf8c1bd19a4217601913c5c2d794554be9e4f7e97f2b60"
+    },
+    "docs/ai-team/catalog717-adoption-20261207/previous/sample.shortcut": {
+      "bytes": 7438,
+      "sha256": "e418ffa6f9604ceabb5d55a6135b1097438d67a68c4ff5f2c54652ba7bf296e5"
+    },
+    "docs/ai-team/catalog717-adoption-20261207/previous/sample-provenance.json": {
+      "bytes": 507,
+      "sha256": "6bc78c094b704b0ae6925c99d1524b3ec8f1b702414b83c85e82ded627835f1a"
+    }
+  },
+  "trackedDiffSHA256": "7d5596964369a22ef99a9bee2a599a278243caffea64735c45d1e3a3eb6a216f",
+  "old674AssetsAndProvenancePreserved": true,
+  "rendererPackageUnchanged": true,
+  "allThreeOldBrowserDriversUnchanged": true,
+  "compilerBuilds": 0,
+  "generatorInvocations": 0,
+  "nativeInvocations": 0,
+  "candidateBrowserStatus": "NOT_RUN",
+  "originalPRCI": "PENDING",
+  "publication": false
+}

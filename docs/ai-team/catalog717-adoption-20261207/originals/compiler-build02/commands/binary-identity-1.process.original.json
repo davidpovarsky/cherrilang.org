@@ -1,0 +1,61 @@
+{
+  "argv": [
+    "/mnt/development/tooling/cherri-go1.24.13-linux-amd64/go/bin/go",
+    "version",
+    "-m",
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/runtime/cherri-package-identity-10mp_vs8/tool"
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 30,
+  "effectiveCommandSeconds": 30.000011009979062,
+  "elapsedSeconds": 0.05299304297659546,
+  "error": null,
+  "exitCode": 0,
+  "finishedAt": "2026-12-07T17:54:03.985873+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "binary-identity-1",
+  "ownerElapsedSeconds": 35.65207906393334,
+  "pgid": 2166229,
+  "pid": 2166229,
+  "sid": 2166229,
+  "startedAt": "2026-12-07T17:54:03.933306+00:00",
+  "status": "PASS",
+  "stderr": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 3304,
+    "complete": true,
+    "sha256": "4257851dc84ba86d8242edc0db1e6629fcfbdb1a67f9aaee61eafd160b3f5ba8"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 600
+}

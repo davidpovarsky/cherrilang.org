@@ -12,7 +12,7 @@
 					<key>CustomOutputName</key>
 					<string>greeting</string>
 					<key>UUID</key>
-					<string>292D0AB1-AB30-4CFA-AC92-EBE96285C897</string>
+					<string>617774F4-303E-40B3-A44E-A7D0968DB575</string>
 					<key>WFTextActionText</key>
 					<string>שלום Cherri 👋</string>
 				</dict>
@@ -23,7 +23,7 @@
 				<key>WFWorkflowActionParameters</key>
 				<dict>
 					<key>GroupingIdentifier</key>
-					<string>0F79AD01-E9D7-4608-9837-14B612C741AD</string>
+					<string>BF0B6DA5-9040-42BE-A638-9F6B5E3F7A49</string>
 					<key>WFControlFlowMode</key>
 					<integer>0</integer>
 					<key>WFRepeatCount</key>
@@ -36,7 +36,7 @@
 				<key>WFWorkflowActionParameters</key>
 				<dict>
 					<key>UUID</key>
-					<string>3A1B8BD3-7709-4CC3-869F-94F36C8D4D69</string>
+					<string>039E1A02-E298-49FA-A29A-6DF3739028E6</string>
 					<key>WFInput</key>
 					<dict>
 						<key>Value</key>
@@ -65,7 +65,7 @@
 						<key>Value</key>
 						<dict>
 							<key>OutputUUID</key>
-							<string>3A1B8BD3-7709-4CC3-869F-94F36C8D4D69</string>
+							<string>039E1A02-E298-49FA-A29A-6DF3739028E6</string>
 							<key>Type</key>
 							<string>ActionOutput</string>
 						</dict>
@@ -82,7 +82,7 @@
 				<key>WFWorkflowActionParameters</key>
 				<dict>
 					<key>GroupingIdentifier</key>
-					<string>22460603-4608-445A-8B39-9FDBDF4040D2</string>
+					<string>2C438105-90BB-4EDD-920A-DAF619875454</string>
 					<key>WFCondition</key>
 					<integer>4</integer>
 					<key>WFConditionalLegacyComparisonBehavior</key>
@@ -126,7 +126,7 @@
 									<key>OutputName</key>
 									<string>greeting</string>
 									<key>OutputUUID</key>
-									<string>292D0AB1-AB30-4CFA-AC92-EBE96285C897</string>
+									<string>617774F4-303E-40B3-A44E-A7D0968DB575</string>
 									<key>Type</key>
 									<string>ActionOutput</string>
 								</dict>
@@ -145,7 +145,7 @@
 				<key>WFWorkflowActionParameters</key>
 				<dict>
 					<key>GroupingIdentifier</key>
-					<string>22460603-4608-445A-8B39-9FDBDF4040D2</string>
+					<string>2C438105-90BB-4EDD-920A-DAF619875454</string>
 					<key>WFControlFlowMode</key>
 					<integer>1</integer>
 				</dict>
@@ -183,7 +183,7 @@
 				<key>WFWorkflowActionParameters</key>
 				<dict>
 					<key>GroupingIdentifier</key>
-					<string>22460603-4608-445A-8B39-9FDBDF4040D2</string>
+					<string>2C438105-90BB-4EDD-920A-DAF619875454</string>
 					<key>WFControlFlowMode</key>
 					<integer>2</integer>
 				</dict>
@@ -194,7 +194,7 @@
 				<key>WFWorkflowActionParameters</key>
 				<dict>
 					<key>GroupingIdentifier</key>
-					<string>0F79AD01-E9D7-4608-9837-14B612C741AD</string>
+					<string>BF0B6DA5-9040-42BE-A638-9F6B5E3F7A49</string>
 					<key>WFControlFlowMode</key>
 					<integer>2</integer>
 				</dict>

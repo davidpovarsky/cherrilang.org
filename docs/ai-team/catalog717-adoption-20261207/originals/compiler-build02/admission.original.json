@@ -1,0 +1,15 @@
+{
+  "GOMEMLIMIT": "1536MiB",
+  "MemAvailable": 9394102272,
+  "MemTotal": 16762093568,
+  "conversation": "conv-11243ca6bb2d485eacb9f4d7ca21e6a5",
+  "cpus": [
+    2,
+    3
+  ],
+  "diskFreeBytes": 57388331008,
+  "existingGoProducers": [],
+  "owner": "agent-815013fd6bfc4e76a642fad9ef66aa49",
+  "runtimeMigratorSeconds": 120,
+  "standaloneBuildSeconds": 180
+}

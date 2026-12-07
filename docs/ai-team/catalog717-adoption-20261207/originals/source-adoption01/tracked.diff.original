@@ -1,0 +1,1340 @@
+diff --git a/assets/shortcut-preview/preview.js b/assets/shortcut-preview/preview.js
+index 2c510f1..009806f 100644
+--- a/assets/shortcut-preview/preview.js
++++ b/assets/shortcut-preview/preview.js
+@@ -23,8 +23,8 @@ const startupControls = [fileInput, exampleButton, clearButton, directionInput];
+ startupControls.forEach(control => { control.disabled = true; });
+ status.textContent = 'Loading action labels…';
+ try {
+-  const catalogBytes = await bytes('../vendor/preview-shortcut/6e346d0e/catalog.original.json', catalogController.signal);
+-  if (await digest(catalogBytes) !== '40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14') {
++  const catalogBytes = await bytes('../vendor/preview-shortcut/compiler-35e3669c/catalog.original.json', catalogController.signal);
++  if (await digest(catalogBytes) !== '281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2') {
+     throw new Error('Catalog identity mismatch');
+   }
+   registerActionCatalog(JSON.parse(new TextDecoder('utf-8', {fatal: true}).decode(catalogBytes)));
+diff --git a/assets/shortcut-preview/sample-provenance.json b/assets/shortcut-preview/sample-provenance.json
+index d788e41..d4f78e3 100644
+--- a/assets/shortcut-preview/sample-provenance.json
++++ b/assets/shortcut-preview/sample-provenance.json
+@@ -1,12 +1,12 @@
+ {
+   "actionCount": 11,
+-  "compilerBinarySHA256": "9eab973d6adfc0b193d4ab3fea4fc355755e7b3320772d209e9a21cb301dbb38",
+-  "compilerCommit": "4939c84014eb165ad7a47847ea970c74a604e0bd",
++  "compilerBinarySHA256": "b8ed6b5d312d8ecf839a8778ecd660bd640e46f636e1e96476ed3a7d4773ed6a",
++  "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+   "dialect": "v2",
+   "name": "Hello in two languages",
+   "nativeRuntimeInvocations": 0,
+   "schema": "cherri-site-preview-sample/1",
+-  "shortcutSHA256": "e418ffa6f9604ceabb5d55a6135b1097438d67a68c4ff5f2c54652ba7bf296e5",
++  "shortcutSHA256": "40fdc9be4ce34d2617ea45e6e350cc0455afa760347f8e2275aeee30a4f513ac",
+   "signed": false,
+   "sourceSHA256": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf"
+ }
+diff --git a/assets/shortcut-preview/sample.shortcut b/assets/shortcut-preview/sample.shortcut
+index 7befafd..0294736 100644
+--- a/assets/shortcut-preview/sample.shortcut
++++ b/assets/shortcut-preview/sample.shortcut
+@@ -12,7 +12,7 @@
+ 					<key>CustomOutputName</key>
+ 					<string>greeting</string>
+ 					<key>UUID</key>
+-					<string>292D0AB1-AB30-4CFA-AC92-EBE96285C897</string>
++					<string>617774F4-303E-40B3-A44E-A7D0968DB575</string>
+ 					<key>WFTextActionText</key>
+ 					<string>שלום Cherri 👋</string>
+ 				</dict>
+@@ -23,7 +23,7 @@
+ 				<key>WFWorkflowActionParameters</key>
+ 				<dict>
+ 					<key>GroupingIdentifier</key>
+-					<string>0F79AD01-E9D7-4608-9837-14B612C741AD</string>
++					<string>BF0B6DA5-9040-42BE-A638-9F6B5E3F7A49</string>
+ 					<key>WFControlFlowMode</key>
+ 					<integer>0</integer>
+ 					<key>WFRepeatCount</key>
+@@ -36,7 +36,7 @@
+ 				<key>WFWorkflowActionParameters</key>
+ 				<dict>
+ 					<key>UUID</key>
+-					<string>3A1B8BD3-7709-4CC3-869F-94F36C8D4D69</string>
++					<string>039E1A02-E298-49FA-A29A-6DF3739028E6</string>
+ 					<key>WFInput</key>
+ 					<dict>
+ 						<key>Value</key>
+@@ -65,7 +65,7 @@
+ 						<key>Value</key>
+ 						<dict>
+ 							<key>OutputUUID</key>
+-							<string>3A1B8BD3-7709-4CC3-869F-94F36C8D4D69</string>
++							<string>039E1A02-E298-49FA-A29A-6DF3739028E6</string>
+ 							<key>Type</key>
+ 							<string>ActionOutput</string>
+ 						</dict>
+@@ -82,7 +82,7 @@
+ 				<key>WFWorkflowActionParameters</key>
+ 				<dict>
+ 					<key>GroupingIdentifier</key>
+-					<string>22460603-4608-445A-8B39-9FDBDF4040D2</string>
++					<string>2C438105-90BB-4EDD-920A-DAF619875454</string>
+ 					<key>WFCondition</key>
+ 					<integer>4</integer>
+ 					<key>WFConditionalLegacyComparisonBehavior</key>
+@@ -126,7 +126,7 @@
+ 									<key>OutputName</key>
+ 									<string>greeting</string>
+ 									<key>OutputUUID</key>
+-									<string>292D0AB1-AB30-4CFA-AC92-EBE96285C897</string>
++									<string>617774F4-303E-40B3-A44E-A7D0968DB575</string>
+ 									<key>Type</key>
+ 									<string>ActionOutput</string>
+ 								</dict>
+@@ -145,7 +145,7 @@
+ 				<key>WFWorkflowActionParameters</key>
+ 				<dict>
+ 					<key>GroupingIdentifier</key>
+-					<string>22460603-4608-445A-8B39-9FDBDF4040D2</string>
++					<string>2C438105-90BB-4EDD-920A-DAF619875454</string>
+ 					<key>WFControlFlowMode</key>
+ 					<integer>1</integer>
+ 				</dict>
+@@ -183,7 +183,7 @@
+ 				<key>WFWorkflowActionParameters</key>
+ 				<dict>
+ 					<key>GroupingIdentifier</key>
+-					<string>22460603-4608-445A-8B39-9FDBDF4040D2</string>
++					<string>2C438105-90BB-4EDD-920A-DAF619875454</string>
+ 					<key>WFControlFlowMode</key>
+ 					<integer>2</integer>
+ 				</dict>
+@@ -194,7 +194,7 @@
+ 				<key>WFWorkflowActionParameters</key>
+ 				<dict>
+ 					<key>GroupingIdentifier</key>
+-					<string>0F79AD01-E9D7-4608-9837-14B612C741AD</string>
++					<string>BF0B6DA5-9040-42BE-A638-9F6B5E3F7A49</string>
+ 					<key>WFControlFlowMode</key>
+ 					<integer>2</integer>
+ 				</dict>
+diff --git a/fork-language/actions.md b/fork-language/actions.md
+index 990790c..88c8e69 100644
+--- a/fork-language/actions.md
++++ b/fork-language/actions.md
+@@ -10,8 +10,8 @@ permalink: /fork-language/actions
+ 
+ **Language Version:** 2.0  
+ **Catalog Schema:** 3.0  
+-**Schema Fingerprint:** `2a7d20c2295d1c82996fd8fbe6d303d6824a63edf05a3c139c8d09ae29eb80cc`  
+-**Total Actions:** 674  
++**Schema Fingerprint:** `a4ce32df657cc5e885444c89146923e828757f99ec389d99b076284c411c54f4`  
++**Total Actions:** 717  
+ 
+ This documentation is generated automatically from the canonical Cherri v2 ActionSchema registry.
+ 
+@@ -23,15 +23,15 @@ This documentation is generated automatically from the canonical Cherri v2 Actio
+ - [Contacts](#module-contacts) (4 actions)
+ - [Controlflow](#module-controlflow) (7 actions)
+ - [Device](#module-device) (45 actions)
+-- [Documents](#module-documents) (47 actions)
++- [Documents](#module-documents) (49 actions)
+ - [General](#module-general) (446 actions)
+ - [Intelligence](#module-intelligence) (1 actions)
+ - [Location](#module-location) (4 actions)
+ - [Mac](#module-mac) (1 actions)
+ - [Math](#module-math) (4 actions)
+-- [Media](#module-media) (8 actions)
++- [Media](#module-media) (12 actions)
+ - [Pdf](#module-pdf) (1 actions)
+-- [Productivity](#module-productivity) (16 actions)
++- [Productivity](#module-productivity) (53 actions)
+ - [Scripting](#module-scripting) (10 actions)
+ - [Settings](#module-settings) (5 actions)
+ - [Sharing](#module-sharing) (22 actions)
+@@ -1674,6 +1674,52 @@ filterFiles(files: AnyContent, filter?: AnyContent, limit?: Number, sortBy?: Tex
+ 
+ ---
+ 
++### `filterNotes`
++
++**Title:** Filter Notes  
++**Apple Identifier:** `is.workflow.actions.filter.notes`  
++**Returns:** `List<AnyContent>`  
++
++Get notes from the Notes library, sorted by sortBy in orderBy order, up to limit notes. Preserves the original upstream three-argument API. Use filterNotesNative for the separate explicit native predicate contract.
++
++```cherri
++filterNotes(sortBy?: Text, orderBy?: Text, limit?: Number) -> List<AnyContent>
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `sortBy` | `Text` | No | - | `WFContentItemSortProperty` | Creation Date, Folder, Last Modified Date, Name, Random |
++| `orderBy` | `Text` | No | - | `WFContentItemSortOrder` | Latest First, Oldest First, A to Z, Z to A, Ascending, Descending |
++| `limit` | `Number` | No | - | `WFContentItemLimitNumber` | - |
++
++---
++
++### `filterNotesNative`
++
++**Title:** Find Notes  
++**Apple Identifier:** `is.workflow.actions.filter.notes`  
++**Returns:** `AnyContent`  
++
++Finds Notes using a compile-time predicate table. Optional native fields remain omitted unless supplied; compoundType is 0 for Any or 1 for All.
++
++```cherri
++filterNotesNative(filter?: AnyContent, sortBy?: Text, sortOrder?: Text, limitEnabled?: Bool, limitNumber?: Number, compoundType?: Text, source?: Text) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `filter` | `AnyContent` | No | - | `WFContentItemFilter` | - |
++| `sortBy` | `Text` | No | - | `WFContentItemSortProperty` | Creation Date, Folder, Last Modified Date, Name, Random |
++| `sortOrder` | `Text` | No | - | `WFContentItemSortOrder` | - |
++| `limitEnabled` | `Bool` | No | - | `WFContentItemLimitEnabled` | - |
++| `limitNumber` | `Number` | No | - | `WFContentItemLimitNumber` | - |
++| `compoundType` | `Text` | No | - | `WFCompoundType` | 0, 1 |
++| `source` | `Text` | No | - | `WFContentItemInputParameter` | Library |
++
++**App Intent:** `NoteEntity` (Bundle: `com.apple.mobilenotes`)
++
++---
++
+ ### `flipPreviewDocuments`
+ 
+ **Title:** Flip Preview Documents  
+@@ -9972,6 +10018,44 @@ createVoiceMemosFolder(name?: Text, showWhenRun?: Bool) -> AnyContent
+ 
+ ---
+ 
++### `deleteVoiceMemos`
++
++**Title:** Delete Voice Memos  
++**Apple Identifier:** `com.apple.VoiceMemos.DeleteRecording`  
++
++Deletes the supplied Voice Memos recordings. Accepts a native collection reference or an explicit empty array.
++
++```cherri
++deleteVoiceMemos(recordings: List<AnyContent>)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `recordings` | `List<AnyContent>` | Yes | - | `entities` | - |
++
++**App Intent:** `DeleteRecording` (Bundle: `com.apple.VoiceMemos`)
++
++---
++
++### `deleteVoiceMemosFolders`
++
++**Title:** Delete Voice Memos Folders  
++**Apple Identifier:** `com.apple.VoiceMemos.DeleteFolder`  
++
++Deletes the supplied Voice Memos folders. Accepts a native collection reference or an explicit empty array. Unavailable on watchOS.
++
++```cherri
++deleteVoiceMemosFolders(folders: List<AnyContent>)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `folders` | `List<AnyContent>` | Yes | - | `entities` | - |
++
++**App Intent:** `DeleteFolder` (Bundle: `com.apple.VoiceMemos`)
++
++---
++
+ ### `importToLightroom`
+ 
+ **Title:** Import to Lightroom  
+@@ -9993,6 +10077,25 @@ importToLightroom(photos: AnyContent, applyPreset?: Bool, presetGroup?: Text, pr
+ 
+ ---
+ 
++### `openVoiceMemosFolder`
++
++**Title:** Open Voice Memos Folder  
++**Apple Identifier:** `com.apple.VoiceMemos.OpenFolder`  
++
++Opens the supplied folder in Voice Memos. Requires an existing native entity reference. Unavailable on watchOS.
++
++```cherri
++openVoiceMemosFolder(folder: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `folder` | `AnyContent` | Yes | - | `target` | - |
++
++**App Intent:** `OpenFolder` (Bundle: `com.apple.VoiceMemos`)
++
++---
++
+ ### `playVoiceMemo`
+ 
+ **Title:** Play Recording  
+@@ -10052,6 +10155,25 @@ searchVoiceMemos(search: Text) -> List<AnyContent>
+ 
+ ---
+ 
++### `selectVoiceMemo`
++
++**Title:** Select Voice Memo  
++**Apple Identifier:** `com.apple.VoiceMemos.SelectRecording`  
++
++Opens the supplied recording in Voice Memos. Requires an existing native entity reference. Unavailable on watchOS.
++
++```cherri
++selectVoiceMemo(recording: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `recording` | `AnyContent` | Yes | - | `target` | - |
++
++**App Intent:** `SelectRecording` (Bundle: `com.apple.VoiceMemos`)
++
++---
++
+ ### `stopVoiceMemoRecording`
+ 
+ **Title:** Stop Recording  
+@@ -10092,6 +10214,29 @@ getPDFText(pdfFile: AnyContent, richText?: Bool = false, combinePages?: Bool = t
+ 
+ ## Module: Productivity
+ 
++### `addFileToNote`
++
++**Title:** Add File to Note  
++**Apple Identifier:** `com.apple.Notes.AddFileAttachmentLinkAction`  
++**Returns:** `AnyContent`  
++
++Adds an attachment into a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++addFileToNote(name?: Text, file?: AnyContent, note: AnyContent, open?: Bool) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `name` | `Text` | No | - | `name` | - |
++| `file` | `AnyContent` | No | - | `file` | - |
++| `note` | `AnyContent` | Yes | - | `note` | - |
++| `open` | `Bool` | No | - | `OpenWhenRun` | - |
++
++**App Intent:** `AddFileAttachmentLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
+ ### `addFreeformFiles`
+ 
+ **Title:** Add Files to Freeform Board  
+@@ -10243,178 +10388,911 @@ addFreeformURL(board: AnyContent, url: Text) -> AnyContent
+ 
+ ---
+ 
+-### `deleteFreeformBoards`
++### `addLinkToNote`
+ 
+-**Title:** Delete Freeform Boards  
+-**Apple Identifier:** `com.apple.freeform.CRLDeleteBoardIntent`  
++**Title:** Add Link  
++**Apple Identifier:** `com.apple.Notes.AddLinkAttachmentLinkAction`  
++**Returns:** `AnyContent`  
+ 
+-Authors the original Freeform CRLDeleteBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++Adds a link into a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
+ 
+ ```cherri
+-deleteFreeformBoards(entities: List<AnyContent>)
++addLinkToNote(name?: Text, url?: Text, note: AnyContent, open?: Bool) -> AnyContent
+ ```
+ 
+ | Parameter | Type | Required | Default | Wire Key | Choices |
+ |-----------|------|----------|---------|----------|---------|
+-| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
++| `name` | `Text` | No | - | `name` | - |
++| `url` | `Text` | No | - | `url` | - |
++| `note` | `AnyContent` | Yes | - | `note` | - |
++| `open` | `Bool` | No | - | `OpenWhenRun` | - |
+ 
+-**App Intent:** `CRLDeleteBoardIntent` (Bundle: `com.apple.freeform`)
++**App Intent:** `AddLinkAttachmentLinkAction` (Bundle: `com.apple.Notes`)
+ 
+ ---
+ 
+-### `makeFreeformBoard`
++### `addNotesChecklistItem`
+ 
+-**Title:** Make Freeform Board  
+-**Apple Identifier:** `com.apple.freeform.CRLCreateBoardIntent`  
++**Title:** Append Checklist Item  
++**Apple Identifier:** `com.apple.Notes.CreateChecklistItemLinkAction`  
+ **Returns:** `AnyContent`  
+ 
+-Authors the original Freeform CRLCreateBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++Adds a checklist item to the end of a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
+ 
+ ```cherri
+-makeFreeformBoard(title?: Text) -> AnyContent
++addNotesChecklistItem(name?: Text, noteEntity?: AnyContent, open?: Bool) -> AnyContent
+ ```
+ 
+ | Parameter | Type | Required | Default | Wire Key | Choices |
+ |-----------|------|----------|---------|----------|---------|
+-| `title` | `Text` | No | - | `title` | - |
++| `name` | `Text` | No | - | `name` | - |
++| `noteEntity` | `AnyContent` | No | - | `noteEntity` | - |
++| `open` | `Bool` | No | - | `OpenWhenRun` | - |
+ 
+-**App Intent:** `CRLCreateBoardIntent` (Bundle: `com.apple.freeform`)
++**App Intent:** `CreateChecklistItemLinkAction` (Bundle: `com.apple.Notes`)
+ 
+ ---
+ 
+-### `makeFreeformBoardIOS`
++### `addTableToNote`
+ 
+-**Title:** Make Freeform Board with Deprecated iOS Intent  
+-**Apple Identifier:** `com.apple.freeform.CRLiOSCreateBoardIntent`  
++**Title:** Add Table to Note  
++**Apple Identifier:** `com.apple.Notes.CreateTableLinkAction`  
++**Returns:** `AnyContent`  
+ 
+-Authors the original Freeform CRLiOSCreateBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple marks this deprecated intent as introduced in iOS 17.0 and obsoleted on macOS. The original metadata marks this intent deprecated. Apple names CRLCreateBoardIntent as its replacement.
++Adds a table into a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
+ 
+ ```cherri
+-makeFreeformBoardIOS()
++addTableToNote(name?: Text, csvString?: Text, note: AnyContent, open?: Bool) -> AnyContent
+ ```
+ 
+-**App Intent:** `CRLiOSCreateBoardIntent` (Bundle: `com.apple.freeform`)
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `name` | `Text` | No | - | `name` | - |
++| `csvString` | `Text` | No | - | `csvString` | - |
++| `note` | `AnyContent` | Yes | - | `note` | - |
++| `open` | `Bool` | No | - | `OpenWhenRun` | - |
++
++**App Intent:** `CreateTableLinkAction` (Bundle: `com.apple.Notes`)
+ 
+ ---
+ 
+-### `openFreeformBoard`
++### `addTagsToNotes`
+ 
+-**Title:** Open Freeform Board  
+-**Apple Identifier:** `com.apple.freeform.CRLOpenBoardIntent`  
++**Title:** Add Tags to Notes  
++**Apple Identifier:** `com.apple.Notes.AddTagsToNotesLinkAction`  
++**Returns:** `AnyContent`  
+ 
+-Authors the original Freeform CRLOpenBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++Adds tags to notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
+ 
+ ```cherri
+-openFreeformBoard(target: AnyContent)
++addTagsToNotes(notes: List<AnyContent>, tags: List<AnyContent>) -> AnyContent
+ ```
+ 
+ | Parameter | Type | Required | Default | Wire Key | Choices |
+ |-----------|------|----------|---------|----------|---------|
+-| `target` | `AnyContent` | Yes | - | `target` | - |
++| `notes` | `List<AnyContent>` | Yes | - | `notes` | - |
++| `tags` | `List<AnyContent>` | Yes | - | `tags` | - |
+ 
+-**App Intent:** `CRLOpenBoardIntent` (Bundle: `com.apple.freeform`)
++**App Intent:** `AddTagsToNotesLinkAction` (Bundle: `com.apple.Notes`)
+ 
+ ---
+ 
+-### `openFreeformBoardIOS`
++### `appendTextToNote`
+ 
+-**Title:** Open Freeform Board with Deprecated iOS Intent  
+-**Apple Identifier:** `com.apple.freeform.CRLiOSOpenBoardIntent`  
++**Title:** Append to Note  
++**Apple Identifier:** `is.workflow.actions.appendnote`  
++**Returns:** `AnyContent`  
+ 
+-Authors the original Freeform CRLiOSOpenBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple marks this deprecated intent as introduced in iOS 17.0 and obsoleted on macOS. The original metadata marks this intent deprecated. Apple names CRLOpenBoardIntent as its replacement.
++Adds text to the end of a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
+ 
+ ```cherri
+-openFreeformBoardIOS(board: AnyContent)
++appendTextToNote(operation: Text, entity: AnyContent, text: Text, section?: Text, ignoreWhitespace: Bool, interpretAsMarkdown: Bool) -> AnyContent
+ ```
+ 
+ | Parameter | Type | Required | Default | Wire Key | Choices |
+ |-----------|------|----------|---------|----------|---------|
+-| `board` | `AnyContent` | Yes | - | `board` | - |
++| `operation` | `Text` | Yes | - | `operation` | append, prepend |
++| `entity` | `AnyContent` | Yes | - | `entity` | - |
++| `text` | `Text` | Yes | - | `text` | - |
++| `section` | `Text` | No | - | `section` | - |
++| `ignoreWhitespace` | `Bool` | Yes | - | `ignoreWhitespace` | - |
++| `interpretAsMarkdown` | `Bool` | Yes | - | `interpretAsMarkdown` | - |
+ 
+-**App Intent:** `CRLiOSOpenBoardIntent` (Bundle: `com.apple.freeform`)
++**App Intent:** `AppendToNoteLinkAction` (Bundle: `com.apple.Notes`)
+ 
+ ---
+ 
+-### `setFreeformDotGrid`
++### `changeNoteLock`
+ 
+-**Title:** Show or Hide Freeform Dot Grid  
+-**Apple Identifier:** `com.apple.freeform.CRLChangeBoardCanvasGridIntent`  
++**Title:** Add or Remove Note Lock  
++**Apple Identifier:** `com.apple.Notes.AddOrRemoveNoteLockLinkAction`  
+ **Returns:** `AnyContent`  
+ 
+-Authors the original Freeform CRLChangeBoardCanvasGridIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++Lock the given note so that viewing it requires a password, passcode, or biometric authentication, or remove the lock to allow unrestricted access. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
+ 
+ ```cherri
+-setFreeformDotGrid(entity: AnyContent, operation: Text) -> AnyContent
++changeNoteLock(operation: Text, target?: AnyContent, open?: Bool) -> AnyContent
+ ```
+ 
+ | Parameter | Type | Required | Default | Wire Key | Choices |
+ |-----------|------|----------|---------|----------|---------|
+-| `entity` | `AnyContent` | Yes | - | `entity` | - |
+-| `operation` | `Text` | Yes | - | `operation` | show, hide, toggle |
++| `operation` | `Text` | Yes | - | `operation` | add, remove, toggle |
++| `target` | `AnyContent` | No | - | `target` | - |
++| `open` | `Bool` | No | - | `OpenWhenRun` | - |
+ 
+-**App Intent:** `CRLChangeBoardCanvasGridIntent` (Bundle: `com.apple.freeform`)
++**App Intent:** `AddOrRemoveNoteLockLinkAction` (Bundle: `com.apple.Notes`)
+ 
+ ---
+ 
+-### `setFreeformFavorite`
++### `changeNotesTagSelection`
+ 
+-**Title:** Favorite or Unfavorite Freeform Board  
+-**Apple Identifier:** `com.apple.freeform.CRLFavoriteBoardIntent_v2`  
++**Title:** Change Tag Selection  
++**Apple Identifier:** `com.apple.Notes.ChangeTagSelectionIntent`  
+ 
+-Authors the original Freeform CRLFavoriteBoardIntent_v2. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++Changes the selected tags in the tag browser. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on watchos.
+ 
+ ```cherri
+-setFreeformFavorite(entity: AnyContent, operation: Text)
++changeNotesTagSelection(includedTags: List<AnyContent>, excludedTags: List<AnyContent>, selectionOperator: Text)
+ ```
+ 
+ | Parameter | Type | Required | Default | Wire Key | Choices |
+ |-----------|------|----------|---------|----------|---------|
+-| `entity` | `AnyContent` | Yes | - | `entity` | - |
+-| `operation` | `Text` | Yes | - | `operation` | favorite, unfavorite, toggle |
++| `includedTags` | `List<AnyContent>` | Yes | - | `includedTags` | - |
++| `excludedTags` | `List<AnyContent>` | Yes | - | `excludedTags` | - |
++| `selectionOperator` | `Text` | Yes | - | `selectionOperator` | any, all |
+ 
+-**App Intent:** `CRLFavoriteBoardIntent_v2` (Bundle: `com.apple.freeform`)
++**App Intent:** `ChangeTagSelectionIntent` (Bundle: `com.apple.Notes`)
+ 
+ ---
+ 
+-### `setFreeformObjectConnectors`
++### `closeNote`
+ 
+-**Title:** Show or Hide Freeform Object Connectors  
+-**Apple Identifier:** `com.apple.freeform.CRLChangeBoardObjectConnectorsIntent`  
+-**Returns:** `AnyContent`  
++**Title:** Close Note  
++**Apple Identifier:** `com.apple.Notes.CloseNoteLinkAction`  
+ 
+-Authors the original Freeform CRLChangeBoardObjectConnectorsIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++Closes an open note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
+ 
+ ```cherri
+-setFreeformObjectConnectors(entity: AnyContent, operation: Text) -> AnyContent
++closeNote(target: AnyContent)
+ ```
+ 
+ | Parameter | Type | Required | Default | Wire Key | Choices |
+ |-----------|------|----------|---------|----------|---------|
+-| `entity` | `AnyContent` | Yes | - | `entity` | - |
+-| `operation` | `Text` | Yes | - | `operation` | show, hide, toggle |
++| `target` | `AnyContent` | Yes | - | `target` | - |
+ 
+-**App Intent:** `CRLChangeBoardObjectConnectorsIntent` (Bundle: `com.apple.freeform`)
++**App Intent:** `CloseNoteLinkAction` (Bundle: `com.apple.Notes`)
+ 
+ ---
+ 
+-### `updateFreeformBoard`
++### `deleteFreeformBoards`
+ 
+-**Title:** Update Freeform Board  
+-**Apple Identifier:** `com.apple.freeform.CRLUpdateBoardIntent`  
+-**Returns:** `AnyContent`  
++**Title:** Delete Freeform Boards  
++**Apple Identifier:** `com.apple.freeform.CRLDeleteBoardIntent`  
+ 
+-Authors the original Freeform CRLUpdateBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++Authors the original Freeform CRLDeleteBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
+ 
+ ```cherri
+-updateFreeformBoard(target: AnyContent, title?: Text) -> AnyContent
++deleteFreeformBoards(entities: List<AnyContent>)
+ ```
+ 
+ | Parameter | Type | Required | Default | Wire Key | Choices |
+ |-----------|------|----------|---------|----------|---------|
+-| `target` | `AnyContent` | Yes | - | `target` | - |
+-| `title` | `Text` | No | - | `title` | - |
++| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
+ 
+-**App Intent:** `CRLUpdateBoardIntent` (Bundle: `com.apple.freeform`)
++**App Intent:** `CRLDeleteBoardIntent` (Bundle: `com.apple.freeform`)
++
++---
++
++### `deleteNotes`
++
++**Title:** Delete Notes  
++**Apple Identifier:** `com.apple.Notes.DeleteNotesLinkAction`  
++
++Delete notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++deleteNotes(entities: List<AnyContent>)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
++
++**App Intent:** `DeleteNotesLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `deleteNotesAttachments`
++
++**Title:** Delete Attachments  
++**Apple Identifier:** `com.apple.Notes.DeleteAttachmentsLinkAction`  
++
++Deletes attachments from a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++deleteNotesAttachments(entities: List<AnyContent>)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
++
++**App Intent:** `DeleteAttachmentsLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `deleteNotesChecklistItems`
++
++**Title:** Delete Checklist Items  
++**Apple Identifier:** `com.apple.Notes.DeleteChecklistItemsLinkAction`  
++
++Deletes checklist items from a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++deleteNotesChecklistItems(entities: List<AnyContent>)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
++
++**App Intent:** `DeleteChecklistItemsLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `deleteNotesFolders`
++
++**Title:** Delete Folders  
++**Apple Identifier:** `com.apple.Notes.DeleteFoldersLinkAction`  
++
++Deletes folders from Notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++deleteNotesFolders(entities: List<AnyContent>)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
++
++**App Intent:** `DeleteFoldersLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `deleteNotesTables`
++
++**Title:** Delete Tables  
++**Apple Identifier:** `com.apple.Notes.DeleteTablesLinkAction`  
++
++Delete tables from a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++deleteNotesTables(entities: List<AnyContent>)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
++
++**App Intent:** `DeleteTablesLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `deleteNotesTags`
++
++**Title:** Delete Tags  
++**Apple Identifier:** `com.apple.Notes.DeleteTagsLinkAction`  
++
++Delete tags from Notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on watchos.
++
++```cherri
++deleteNotesTags(entities: List<AnyContent>)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
++
++**App Intent:** `DeleteTagsLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `getLinkedNotes`
++
++**Title:** Get Linked Notes  
++**Apple Identifier:** `com.apple.Notes.GetLinkedNotesLinkAction`  
++**Returns:** `AnyContent`  
++
++Creates a list of notes that are linked to from the specified note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++getLinkedNotes(entity: AnyContent) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entity` | `AnyContent` | Yes | - | `entity` | - |
++
++**App Intent:** `GetLinkedNotesLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `insertMentionInNote`
++
++**Title:** Insert Mention  
++**Apple Identifier:** `com.apple.Notes.InsertMentionLinkAction`  
++**Returns:** `AnyContent`  
++
++Mentions another participant or all participants in a shared note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Mention uses the observed dynamic-option reference carrier; arbitrary mention text literals are unsupported.
++
++```cherri
++insertMentionInNote(target?: AnyContent, mentionText: AnyContent) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | No | - | `target` | - |
++| `mentionText` | `AnyContent` | Yes | - | `mentionText` | - |
++
++**App Intent:** `InsertMentionLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `insertNoteLink`
++
++**Title:** Insert Note Link  
++**Apple Identifier:** `com.apple.Notes.InsertNoteLinkLinkAction`  
++**Returns:** `AnyContent`  
++
++Adds a link to a note in a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++insertNoteLink(linkedNote: AnyContent, target?: AnyContent, useNoteTitleAsName: Bool) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `linkedNote` | `AnyContent` | Yes | - | `linkedNote` | - |
++| `target` | `AnyContent` | No | - | `target` | - |
++| `useNoteTitleAsName` | `Bool` | Yes | - | `useNoteTitleAsName` | - |
++
++**App Intent:** `InsertNoteLinkLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `makeFreeformBoard`
++
++**Title:** Make Freeform Board  
++**Apple Identifier:** `com.apple.freeform.CRLCreateBoardIntent`  
++**Returns:** `AnyContent`  
++
++Authors the original Freeform CRLCreateBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++
++```cherri
++makeFreeformBoard(title?: Text) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `title` | `Text` | No | - | `title` | - |
++
++**App Intent:** `CRLCreateBoardIntent` (Bundle: `com.apple.freeform`)
++
++---
++
++### `makeFreeformBoardIOS`
++
++**Title:** Make Freeform Board with Deprecated iOS Intent  
++**Apple Identifier:** `com.apple.freeform.CRLiOSCreateBoardIntent`  
++
++Authors the original Freeform CRLiOSCreateBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple marks this deprecated intent as introduced in iOS 17.0 and obsoleted on macOS. The original metadata marks this intent deprecated. Apple names CRLCreateBoardIntent as its replacement.
++
++```cherri
++makeFreeformBoardIOS()
++```
++
++**App Intent:** `CRLiOSCreateBoardIntent` (Bundle: `com.apple.freeform`)
++
++---
++
++### `makeNote`
++
++**Title:** Create Note  
++**Apple Identifier:** `com.apple.mobilenotes.SharingExtension`  
++**Returns:** `AnyContent`  
++
++Creates a new note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++makeNote(name?: Text, contents?: Text, folder?: AnyContent, interpretAsMarkdown: Bool, open?: Bool) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `name` | `Text` | No | - | `name` | - |
++| `contents` | `Text` | No | - | `contents` | - |
++| `folder` | `AnyContent` | No | - | `folder` | - |
++| `interpretAsMarkdown` | `Bool` | Yes | - | `interpretAsMarkdown` | - |
++| `open` | `Bool` | No | - | `OpenWhenRun` | - |
++
++**App Intent:** `CreateNoteLinkAction` (Bundle: `com.apple.mobilenotes`)
++
++---
++
++### `mentionAllInNote`
++
++**Title:** Insert All Mention  
++**Apple Identifier:** `com.apple.Notes.InsertAllMentionLinkAction`  
++**Returns:** `AnyContent`  
++
++Insert an all mention into the provided target note, notifying all collaborators. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++mentionAllInNote(target?: AnyContent) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | No | - | `target` | - |
++
++**App Intent:** `InsertAllMentionLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `moveNotesToFolder`
++
++**Title:** Move Notes to Folder  
++**Apple Identifier:** `com.apple.Notes.MoveNotesToFolderLinkAction`  
++
++Moves notes into a folder in Notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on watchos.
++
++```cherri
++moveNotesToFolder(container: AnyContent, entities: List<AnyContent>)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `container` | `AnyContent` | Yes | - | `container` | - |
++| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
++
++**App Intent:** `MoveNotesToFolderLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `openFreeformBoard`
++
++**Title:** Open Freeform Board  
++**Apple Identifier:** `com.apple.freeform.CRLOpenBoardIntent`  
++
++Authors the original Freeform CRLOpenBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++
++```cherri
++openFreeformBoard(target: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | Yes | - | `target` | - |
++
++**App Intent:** `CRLOpenBoardIntent` (Bundle: `com.apple.freeform`)
++
++---
++
++### `openFreeformBoardIOS`
++
++**Title:** Open Freeform Board with Deprecated iOS Intent  
++**Apple Identifier:** `com.apple.freeform.CRLiOSOpenBoardIntent`  
++
++Authors the original Freeform CRLiOSOpenBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple marks this deprecated intent as introduced in iOS 17.0 and obsoleted on macOS. The original metadata marks this intent deprecated. Apple names CRLOpenBoardIntent as its replacement.
++
++```cherri
++openFreeformBoardIOS(board: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `board` | `AnyContent` | Yes | - | `board` | - |
++
++**App Intent:** `CRLiOSOpenBoardIntent` (Bundle: `com.apple.freeform`)
++
++---
++
++### `openNotesAccount`
++
++**Title:** Open Account  
++**Apple Identifier:** `com.apple.Notes.OpenAccountLinkAction`  
++
++Opens an existing account in Notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on watchos.
++
++```cherri
++openNotesAccount(target: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | Yes | - | `target` | - |
++
++**App Intent:** `OpenAccountLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `openNotesAttachment`
++
++**Title:** Open Attachment  
++**Apple Identifier:** `com.apple.Notes.OpenAttachmentLinkAction`  
++
++Opens an attachment that’s in a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on watchos.
++
++```cherri
++openNotesAttachment(target: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | Yes | - | `target` | - |
++
++**App Intent:** `OpenAttachmentLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `openNotesChecklistItem`
++
++**Title:** Reveal Checklist Item  
++**Apple Identifier:** `com.apple.Notes.OpenChecklistItemLinkAction`  
++
++Opens the note that contains the specified checklist item. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on watchos.
++
++```cherri
++openNotesChecklistItem(target: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | Yes | - | `target` | - |
++
++**App Intent:** `OpenChecklistItemLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `openNotesFolder`
++
++**Title:** Open Folder  
++**Apple Identifier:** `com.apple.Notes.OpenFolderLinkAction`  
++
++Opens an existing folder in Notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on watchos.
++
++```cherri
++openNotesFolder(target: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | Yes | - | `target` | - |
++
++**App Intent:** `OpenFolderLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `openNotesNote`
++
++**Title:** Open Note  
++**Apple Identifier:** `is.workflow.actions.shownote`  
++
++Opens the specified note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++openNotesNote(target: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | Yes | - | `target` | - |
++
++**App Intent:** `OpenNoteLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `openNotesTable`
++
++**Title:** Reveal Table  
++**Apple Identifier:** `com.apple.Notes.OpenTableLinkAction`  
++
++Opens the note that contains the chosen table. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on watchos.
++
++```cherri
++openNotesTable(target: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | Yes | - | `target` | - |
++
++**App Intent:** `OpenTableLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `openNotesTag`
++
++**Title:** Open Tag  
++**Apple Identifier:** `com.apple.Notes.OpenTagLinkAction`  
++
++Opens a list of notes that contain a specific tag. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on watchos.
++
++```cherri
++openNotesTag(target: AnyContent)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | Yes | - | `target` | - |
++
++**App Intent:** `OpenTagLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `pinNotes`
++
++**Title:** Pin or Unpin Notes  
++**Apple Identifier:** `com.apple.Notes.PinNotesLinkAction`  
++**Returns:** `AnyContent`  
++
++Pins or unpins notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++pinNotes(operation: Text, entities: List<AnyContent>) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `operation` | `Text` | Yes | - | `operation` | add, remove |
++| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
++
++**App Intent:** `PinNotesLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `removeTagsFromNotes`
++
++**Title:** Remove Tags from Notes  
++**Apple Identifier:** `com.apple.Notes.RemoveTagsFromNotesLinkAction`  
++**Returns:** `AnyContent`  
++
++Removes tags from notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++removeTagsFromNotes(notes: List<AnyContent>, tags: List<AnyContent>) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `notes` | `List<AnyContent>` | Yes | - | `notes` | - |
++| `tags` | `List<AnyContent>` | Yes | - | `tags` | - |
++
++**App Intent:** `RemoveTagsFromNotesLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `renameNotesFolder`
++
++**Title:** Rename Folder  
++**Apple Identifier:** `com.apple.Notes.RenameFolderLinkAction`  
++**Returns:** `AnyContent`  
++
++Renames a folder in Notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++renameNotesFolder(entity: AnyContent, name: Text) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entity` | `AnyContent` | Yes | - | `entity` | - |
++| `name` | `Text` | Yes | - | `name` | - |
++
++**App Intent:** `RenameFolderLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `replaceNotesSelection`
++
++**Title:** Replace Selected Text  
++**Apple Identifier:** `com.apple.Notes.ReplaceSelectionLinkAction`  
++
++Replaces selected text with new text in a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on watchos.
++
++```cherri
++replaceNotesSelection(text: Text)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `text` | `Text` | Yes | - | `text` | - |
++
++**App Intent:** `ReplaceSelectionLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `searchNotes`
++
++**Title:** Show Note and Attachment Search Result  
++**Apple Identifier:** `com.apple.Notes.ShowNotesAppSearchResultsLinkAction`  
++
++Searches for notes and attachments in Notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++searchNotes(criteria: Text)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `criteria` | `Text` | Yes | - | `criteria` | - |
++
++**App Intent:** `ShowNotesAppSearchResultsLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `setFreeformDotGrid`
++
++**Title:** Show or Hide Freeform Dot Grid  
++**Apple Identifier:** `com.apple.freeform.CRLChangeBoardCanvasGridIntent`  
++**Returns:** `AnyContent`  
++
++Authors the original Freeform CRLChangeBoardCanvasGridIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++
++```cherri
++setFreeformDotGrid(entity: AnyContent, operation: Text) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entity` | `AnyContent` | Yes | - | `entity` | - |
++| `operation` | `Text` | Yes | - | `operation` | show, hide, toggle |
++
++**App Intent:** `CRLChangeBoardCanvasGridIntent` (Bundle: `com.apple.freeform`)
++
++---
++
++### `setFreeformFavorite`
++
++**Title:** Favorite or Unfavorite Freeform Board  
++**Apple Identifier:** `com.apple.freeform.CRLFavoriteBoardIntent_v2`  
++
++Authors the original Freeform CRLFavoriteBoardIntent_v2. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++
++```cherri
++setFreeformFavorite(entity: AnyContent, operation: Text)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entity` | `AnyContent` | Yes | - | `entity` | - |
++| `operation` | `Text` | Yes | - | `operation` | favorite, unfavorite, toggle |
++
++**App Intent:** `CRLFavoriteBoardIntent_v2` (Bundle: `com.apple.freeform`)
++
++---
++
++### `setFreeformObjectConnectors`
++
++**Title:** Show or Hide Freeform Object Connectors  
++**Apple Identifier:** `com.apple.freeform.CRLChangeBoardObjectConnectorsIntent`  
++**Returns:** `AnyContent`  
++
++Authors the original Freeform CRLChangeBoardObjectConnectorsIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++
++```cherri
++setFreeformObjectConnectors(entity: AnyContent, operation: Text) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `entity` | `AnyContent` | Yes | - | `entity` | - |
++| `operation` | `Text` | Yes | - | `operation` | show, hide, toggle |
++
++**App Intent:** `CRLChangeBoardObjectConnectorsIntent` (Bundle: `com.apple.freeform`)
++
++---
++
++### `setNotesAttachmentSize`
++
++**Title:** Set Attachment Size  
++**Apple Identifier:** `com.apple.Notes.SetAttachmentSizeLinkAction`  
++
++Sets the size of an attachment in a note. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++setNotesAttachmentSize(target: AnyContent, attachmentSize: Text)
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | Yes | - | `target` | - |
++| `attachmentSize` | `Text` | Yes | - | `attachmentSize` | defaultSize, small, medium, large |
++
++**App Intent:** `SetAttachmentSizeLinkAction` (Bundle: `com.apple.Notes`)
++
++---
++
++### `setNotesChecklistItemsChecked`
++
++**Title:** Set Checklist Items Checked  
++**Apple Identifier:** `com.apple.Notes.SetChecklistItemCheckedLinkActionv2`  
++**Returns:** `AnyContent`  
++
++Checks or unchecks items in a checklist. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++setNotesChecklistItemsChecked(changeOperation: Text, entities: List<AnyContent>, note?: AnyContent, open?: Bool) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `changeOperation` | `Text` | Yes | - | `changeOperation` | check, uncheck, toggle |
++| `entities` | `List<AnyContent>` | Yes | - | `entities` | - |
++| `note` | `AnyContent` | No | - | `note` | - |
++| `open` | `Bool` | No | - | `OpenWhenRun` | - |
++
++**App Intent:** `SetChecklistItemCheckedLinkActionv2` (Bundle: `com.apple.Notes`)
++
++---
++
++### `showNotesQuickNote`
++
++**Title:** Show Quick Note  
++**Apple Identifier:** `com.apple.Notes.ShowQuickNoteIntent`  
++
++Opens the Quick Note editor view. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately. Apple marks this intent unavailable on visionos, watchos.
++
++```cherri
++showNotesQuickNote()
++```
++
++**App Intent:** `ShowQuickNoteIntent` (Bundle: `com.apple.Notes`)
++
++---
++
++### `updateFreeformBoard`
++
++**Title:** Update Freeform Board  
++**Apple Identifier:** `com.apple.freeform.CRLUpdateBoardIntent`  
++**Returns:** `AnyContent`  
++
++Authors the original Freeform CRLUpdateBoardIntent. Board entities and file collections use qualified supplied references; array fields also accept an explicit empty array. Text and URLs retain native text-token carriers. Shape options retain the original identifier/value envelope. Optional fields remain absent; native UI defaults are not injected. Compilation does not launch Freeform, query user boards, change feature flags, or execute an action. Metadata/state acceptance does not establish provider execution or compatible runtime entities. Apple requires FeatureFlag Freeform/AppIntents=true for this intent. The compiler does not enable or prove that capability; target runtime availability remains conditional. 
++
++```cherri
++updateFreeformBoard(target: AnyContent, title?: Text) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `target` | `AnyContent` | Yes | - | `target` | - |
++| `title` | `Text` | No | - | `title` | - |
++
++**App Intent:** `CRLUpdateBoardIntent` (Bundle: `com.apple.freeform`)
++
++---
++
++### `updateNote`
++
++**Title:** Update Note  
++**Apple Identifier:** `com.apple.Notes.UpdateNoteIntent`  
++**Returns:** `AnyContent`  
++
++Updates a note in Notes. Authors the original Notes intent; supplied entity/file references are required, and collection fields also accept an explicit empty array. Optional parameters remain absent and native UI defaults are not injected. Compilation does not query user notes, launch Notes, or execute the action. Native enum context and compatible runtime entities are qualified separately.
++
++```cherri
++updateNote(name?: Text, attachments?: List<AnyContent>, isPinned?: Bool, target: AnyContent, folder?: AnyContent) -> AnyContent
++```
++
++| Parameter | Type | Required | Default | Wire Key | Choices |
++|-----------|------|----------|---------|----------|---------|
++| `name` | `Text` | No | - | `name` | - |
++| `attachments` | `List<AnyContent>` | No | - | `attachments` | - |
++| `isPinned` | `Bool` | No | - | `isPinned` | - |
++| `target` | `AnyContent` | Yes | - | `target` | - |
++| `folder` | `AnyContent` | No | - | `folder` | - |
++
++**App Intent:** `UpdateNoteIntent` (Bundle: `com.apple.Notes`)
+ 
+ ---
+ 
+diff --git a/scripts/smoke_test_snippets.py b/scripts/smoke_test_snippets.py
+index 75f44f9..921bf3d 100644
+--- a/scripts/smoke_test_snippets.py
++++ b/scripts/smoke_test_snippets.py
+@@ -18,7 +18,7 @@ import sys
+ import tempfile
+ 
+ PINNED_CHERRI_REPO = "https://github.com/davidpovarsky/cherri.git"
+-PINNED_CHERRI_COMMIT = "4939c84014eb165ad7a47847ea970c74a604e0bd"
++PINNED_CHERRI_COMMIT = "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39"
+ CACHE_RECEIPT = "compiler-receipt.json"
+ FENCES = re.compile(r"^```(?P<kind>cherri(?:-[a-z]+)*)\s*\r?\n(?P<code>.*?)^```\s*$", re.MULTILINE | re.DOTALL)
+ EXPECTATION = re.compile(r"<!--\s*cherri-test:\s*(.*?)\s*-->\s*$")
+diff --git a/scripts/verify_generated_reference.py b/scripts/verify_generated_reference.py
+index 24a7634..3ce60d9 100644
+--- a/scripts/verify_generated_reference.py
++++ b/scripts/verify_generated_reference.py
+@@ -22,7 +22,7 @@ import time
+ sys.dont_write_bytecode = True
+ import smoke_test_snippets as smoke
+ 
+-COMPILER_SHA = "4939c84014eb165ad7a47847ea970c74a604e0bd"
++COMPILER_SHA = "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39"
+ DOCS_ORIGIN = "https://github.com/davidpovarsky/cherrilang.org"
+ PACKAGE = "github.com/electrikmilk/cherri/tools/language-docs"
+ PARENTS = (

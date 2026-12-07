@@ -1,0 +1,122 @@
+{
+  "acceptedOldBrowserCasesReplayed": 0,
+  "admission": {
+    "allocation": "Root-approved three NEW website cases per baseline/candidate; no compiler/npm/Apple build.",
+    "assignedCPUs": [
+      0,
+      1
+    ],
+    "atUTC": "2026-12-07T17:58:33.670743+00:00",
+    "childSeconds": 60,
+    "cleanupSeconds": 5,
+    "diskFreeBytes": 57225621504,
+    "evidenceLimitBytes": 67108864,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 9372393472,
+    "phase": "candidate01",
+    "preservedDiskFloorBytes": 1073741824,
+    "rssLimitBytes": 1073741824,
+    "wholeSeconds": 90
+  },
+  "atUTC": "2026-12-07T17:58:41.759763+00:00",
+  "browserResultSHA256": "79e0f135b0aefef87c2ed97a31ba949a76194ac2141c6ac0f7dbc73c3dd1d511",
+  "browserStatus": "PASS",
+  "cases": [
+    {
+      "error": null,
+      "name": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": "PASS"
+    },
+    {
+      "error": null,
+      "name": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": "PASS"
+    },
+    {
+      "error": null,
+      "name": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": "PASS"
+    }
+  ],
+  "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+  "compilerInvocations": 0,
+  "driverSHA256": "69d9fa13003ed43b9ed52cb030c8f453661d1152ba72ba62e2c9c24007d98db2",
+  "externalFileCount": 24,
+  "nativeInvocations": 0,
+  "ownership": {
+    "peakRSSBytes": 162832384,
+    "pid": 2168597,
+    "samples": 87,
+    "startTicks": 60580148
+  },
+  "phase": "candidate01",
+  "planSHA256": "157bb8269099da7bff5d3b4ce8c6dea81eda5508a1b6a7486d8e8fada4918edf",
+  "process": {
+    "argv": [
+      "taskset",
+      "-c",
+      "0,1",
+      "node",
+      "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source/scripts/test_preview_catalog717.mjs"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 60,
+    "effectiveCommandSeconds": 60.00000480795279,
+    "elapsedSeconds": 5.889593187021092,
+    "error": null,
+    "exitCode": 0,
+    "finishedAt": "2026-12-07T17:58:40.615349+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "browser",
+    "ownerElapsedSeconds": 5.8896893030032516,
+    "pgid": 2168597,
+    "pid": 2168597,
+    "sid": 2168597,
+    "startedAt": "2026-12-07T17:58:34.726000+00:00",
+    "status": "PASS",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 401,
+      "complete": true,
+      "sha256": "20121f01df6c9088d89968054ddb6d7d33dea3f1b3936979638fbb8830e39978"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 90
+  },
+  "publication": false,
+  "schema": "cherri-docs717-browser-process/1",
+  "source": "4e54f216132f274f0a2b134e314a9d590d52d734",
+  "sourceFileCount": 230,
+  "sourceStatus": " M assets/shortcut-preview/preview.js\n M assets/shortcut-preview/sample-provenance.json\n M assets/shortcut-preview/sample.shortcut\n M fork-language/actions.md\n M scripts/smoke_test_snippets.py\n M scripts/verify_generated_reference.py\n?? assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json\n?? assets/vendor/preview-shortcut/compiler-35e3669c/provenance.json\n?? docs/ai-team/catalog717-adoption-20261207/previous/sample-provenance.json\n?? docs/ai-team/catalog717-adoption-20261207/previous/sample.shortcut\n?? scripts/fixtures/preview-catalog717/expectations.json\n?? scripts/fixtures/preview-catalog717/notes/legacy.cherri\n?? scripts/fixtures/preview-catalog717/notes/legacy.shortcut\n?? scripts/fixtures/preview-catalog717/notes/receipt.original.json\n?? scripts/fixtures/preview-catalog717/voice/legacy.cherri\n?? scripts/fixtures/preview-catalog717/voice/legacy.shortcut\n?? scripts/fixtures/preview-catalog717/voice/receipt.original.json\n?? scripts/test_preview_catalog717.mjs\n",
+  "sourceUnchanged": true
+}
