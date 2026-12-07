@@ -1,0 +1,36 @@
+{
+  "atUTC": "2026-12-07T15:18:40.995009+00:00",
+  "owner": "agent-9221ee8da3aa4f39bc7365bd8fc1d490",
+  "conversation": "conv-11243ca6bb2d485eacb9f4d7ca21e6a5",
+  "branch": "continuous/preview-header-site-11243ca6",
+  "worktree": "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source",
+  "base": "0a7b9b475c6dce68e56065b2cf09fdfaaabd97e7",
+  "rootComponentAcceptanceSHA256": "d78fa58435c5aded1965592ff1998e786bbdb85fdbbb3095cff7ca88ec5073ce",
+  "packageSHA256": "0a8bc58b03d536b0d6f58007e5f4b284f0babb1766b0326e43392a841496f843",
+  "allowedFiles": [
+    "assets/shortcut-preview/index.html",
+    "assets/shortcut-preview/preview.js",
+    "assets/vendor/preview-shortcut/9ba2ef13/*",
+    "scripts/test_preview_header_wrap.mjs",
+    "scripts/fixtures/preview-header-unknown.json",
+    "fork-language/preview.md",
+    "PROJECT_BOARD.md",
+    "docs/ai-team/preview-header-site-20261207/*"
+  ],
+  "protected": [
+    "all prior vendor artifacts",
+    "scripts/test_preview_consumer.mjs",
+    "scripts/test_preview_descriptors.mjs",
+    "674-entry catalog",
+    "compiler/Pure/native sources"
+  ],
+  "diskFreeBytes": 20356247552,
+  "memoryAvailableBytes": 9199292416,
+  "sourceBudgetBytes": 67108864,
+  "buildsNeeded": 0,
+  "browserCasesPlanned": 3,
+  "status": "PASS_ISOLATED_WORKTREE",
+  "stdout": "HEAD is now at 0a7b9b4 Integrate accepted native descriptor presentation into the docs preview\n",
+  "stderr": "Preparing worktree (new branch 'continuous/preview-header-site-11243ca6')\n",
+  "diskFreeAfter": 20322910208
+}

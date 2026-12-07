@@ -1,0 +1,18 @@
+{
+  "atUTC": "2026-12-07T15:32:02.109597+00:00",
+  "argv": [
+    "node",
+    "/mnt/development/projects/cherri-final-presentation-af233cf2/browser-tools/node_modules/playwright/cli.js",
+    "install",
+    "chromium-headless-shell",
+    "--no-remove",
+    "--no-progress",
+    "--dry-run"
+  ],
+  "exitCode": 0,
+  "stdout": "Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255)\n  Install location:    /mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/browser-cache/chromium_headless_shell-1255\n  Download url:        https://cdn.playwright.dev/builds/cft/159.0.8154.6/linux64/chrome-headless-shell-linux64.zip\n\nFFmpeg (playwright ffmpeg v1013)\n  Install location:    /mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/browser-cache/ffmpeg-1013\n  Download url:        https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip\n  Download fallback 1: https://playwright.download.prss.microsoft.com/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip\n  Download fallback 2: https://cdn.playwright.dev/builds/ffmpeg/1013/ffmpeg-linux.zip\n\n",
+  "stderr": "",
+  "cacheExistsAfter": false,
+  "cliSHA256": "5e79302a6aad7d835d92d5ae6b4244c91cf61b28e94d7917279090e6c231f7a1",
+  "diskFreeBytes": 25430380544
+}

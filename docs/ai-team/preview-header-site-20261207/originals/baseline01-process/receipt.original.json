@@ -1,0 +1,88 @@
+{
+  "admission": {
+    "atUTC": "2026-12-07T15:24:15.128709+00:00",
+    "childSeconds": 60,
+    "cleanupSeconds": 5,
+    "diskFreeBytes": 25357586432,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 9179365376,
+    "ownOutputBudgetBytes": 67108864,
+    "remainingFloorBytes": 1073741824,
+    "requiredAvailableMemoryBytes": 1073741824,
+    "wholeSeconds": 90
+  },
+  "atUTC": "2026-12-07T15:24:16.704873+00:00",
+  "browserResultSHA256": "809565439f1d4fcc2ac56d7aa9d9b72521d6f127a28dc3b342701a9efeb72653",
+  "browserStatus": "FAIL",
+  "builds": 0,
+  "cases": [],
+  "componentCasesReplayed": 0,
+  "driverSHA256": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea",
+  "oldDescriptorCasesReplayed": 0,
+  "oldWebsiteCasesReplayed": 0,
+  "phase": "baseline01",
+  "process": {
+    "argv": [
+      "node",
+      "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source/scripts/test_preview_header_wrap.mjs"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 60,
+    "effectiveCommandSeconds": 60.00000473600812,
+    "elapsedSeconds": 0.9186638040700927,
+    "error": null,
+    "exitCode": 1,
+    "finishedAt": "2026-12-07T15:24:16.480437+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "browser",
+    "ownerElapsedSeconds": 0.9188146240776405,
+    "pgid": 2057587,
+    "pid": 2057587,
+    "sid": 2057587,
+    "startedAt": "2026-12-07T15:24:15.562001+00:00",
+    "status": "EXIT_NONZERO",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 167,
+      "complete": true,
+      "sha256": "94ec38dfc9f229c9bddbe00c923c1fcd2bc34ebb2a8964c10520776f8cf8d54d"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 90
+  },
+  "schema": "cherri-site-header-original-process/1",
+  "source": "0a7b9b475c6dce68e56065b2cf09fdfaaabd97e7",
+  "sourceFiles": 163,
+  "sourceStatus": " M PROJECT_BOARD.md\n?? assets/vendor/preview-shortcut/9ba2ef13/\n?? scripts/fixtures/preview-header-unknown.json\n?? scripts/test_preview_header_wrap.mjs\n",
+  "sourceUnchanged": true
+}

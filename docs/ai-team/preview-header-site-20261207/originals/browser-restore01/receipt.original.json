@@ -1,0 +1,96 @@
+{
+  "atUTC": "2026-12-07T15:34:04.007076+00:00",
+  "browserRuns": 0,
+  "cacheAllocatedBytes": 300068864,
+  "cacheLogicalBytes": 299138940,
+  "dependencyFilesUnchanged": true,
+  "downloadTemporaryBytes": 0,
+  "executable": {
+    "bytes": 216255824,
+    "path": "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/browser-cache/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+    "sha256": "24eb0a14de64ab0c9c2e283a5512ca817db64af8fd853cdb4d818f19a8e23b9b"
+  },
+  "files": 294,
+  "foreignCacheDeletion": false,
+  "freeAfterBytes": 24332009472,
+  "matchesOriginal": true,
+  "normalInstallerCalls": 1,
+  "npmInstalls": 0,
+  "originalCustody": "/mnt/development/projects/cherri-final-presentation-af233cf2/custody02/scope.original.json",
+  "peakObservedOwnBytes": 423783790,
+  "permissionChanges": false,
+  "playwrightVersion": "1.65.2",
+  "process": {
+    "argv": [
+      "node",
+      "/mnt/development/projects/cherri-final-presentation-af233cf2/browser-tools/node_modules/playwright/cli.js",
+      "install",
+      "chromium-headless-shell",
+      "--no-remove",
+      "--no-progress"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 90,
+    "effectiveCommandSeconds": 90.000003491994,
+    "elapsedSeconds": 7.732703528017737,
+    "error": null,
+    "exitCode": 0,
+    "finishedAt": "2026-12-07T15:34:02.265851+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "official-install",
+    "ownerElapsedSeconds": 7.732786404900253,
+    "pgid": 2064376,
+    "pid": 2064376,
+    "sid": 2064376,
+    "startedAt": "2026-12-07T15:33:54.533413+00:00",
+    "status": "PASS",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 683,
+      "complete": true,
+      "sha256": "d00069662d5a65ebd23be2633e1c03d5f6fdb8986ee348cdaad9ff13d59a56e5"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 120
+  },
+  "schema": "cherri-preview-exact-browser-restoration/1",
+  "shell": {
+    "browserVersion": "159.0.8154.6",
+    "installByDefault": true,
+    "name": "chromium-headless-shell",
+    "revision": "1255",
+    "title": "Chrome Headless Shell"
+  },
+  "status": "PASS_EXACT_ORIGINAL_BROWSER_RESTORED",
+  "systemDependenciesInstalled": false
+}

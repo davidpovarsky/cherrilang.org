@@ -1,0 +1,11 @@
+{
+  "atUTC": "2026-12-07T15:33:54.532586+00:00",
+  "childSeconds": 90,
+  "cleanupSeconds": 5,
+  "finalReserveSeconds": 15,
+  "freeBytes": 24632254464,
+  "incrementalCapBytes": 805306368,
+  "memoryAvailableBytes": 9333440512,
+  "remainingFloorBytes": 1073741824,
+  "wholeSeconds": 120
+}

@@ -1,0 +1,25 @@
+{
+  "atUTC": "2026-12-07T15:36:30.178206+00:00",
+  "head": "5c7cb175ee549664d70654db31bb824dffa27ee0",
+  "tree": "a5e7fdcaf9b1b0f6858499436bbd14260d296a8a",
+  "base": "0a7b9b475c6dce68e56065b2cf09fdfaaabd97e7",
+  "branch": "continuous/preview-header-site-11243ca6",
+  "clean": true,
+  "files": [
+    "PROJECT_BOARD.md",
+    "assets/shortcut-preview/index.html",
+    "assets/shortcut-preview/preview.js",
+    "assets/vendor/preview-shortcut/9ba2ef13/LICENSE",
+    "assets/vendor/preview-shortcut/9ba2ef13/main.css",
+    "assets/vendor/preview-shortcut/9ba2ef13/main.mjs",
+    "assets/vendor/preview-shortcut/9ba2ef13/provenance.json",
+    "fork-language/preview.md",
+    "scripts/fixtures/preview-header-unknown.json",
+    "scripts/test_preview_header_wrap.mjs"
+  ],
+  "runtimeDiff": "diff --git a/assets/shortcut-preview/index.html b/assets/shortcut-preview/index.html\nindex bafb710..ef3be25 100644\n--- a/assets/shortcut-preview/index.html\n+++ b/assets/shortcut-preview/index.html\n@@ -5,7 +5,7 @@\n   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n   <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'\">\n   <title>Cherri Shortcut Preview</title>\n-  <link rel=\"stylesheet\" href=\"../vendor/preview-shortcut/ac789b82/main.css\">\n+  <link rel=\"stylesheet\" href=\"../vendor/preview-shortcut/9ba2ef13/main.css\">\n   <link rel=\"stylesheet\" href=\"./preview.css\">\n   <script type=\"module\" src=\"./preview.js\"></script>\n </head>\ndiff --git a/assets/shortcut-preview/preview.js b/assets/shortcut-preview/preview.js\nindex 88add92..2c510f1 100644\n--- a/assets/shortcut-preview/preview.js\n+++ b/assets/shortcut-preview/preview.js\n@@ -1,4 +1,4 @@\n-import {registerActionCatalog, ShortcutPreview} from '../vendor/preview-shortcut/ac789b82/main.mjs';\n+import {registerActionCatalog, ShortcutPreview} from '../vendor/preview-shortcut/9ba2ef13/main.mjs';\n \n const fileInput = document.querySelector('#shortcut-file');\n const exampleButton = document.querySelector('#load-example');\n",
+  "driverSHA256": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea",
+  "compilerBuilds": 0,
+  "candidateBrowserRun": "NOT_YET_RUN",
+  "commitOutput": "[continuous/preview-header-site-11243ca6 5c7cb17] Adopt readable shared Preview input headers on the website\n 10 files changed, 26062 insertions(+), 2 deletions(-)\n create mode 100644 assets/vendor/preview-shortcut/9ba2ef13/LICENSE\n create mode 100644 assets/vendor/preview-shortcut/9ba2ef13/main.css\n create mode 100644 assets/vendor/preview-shortcut/9ba2ef13/main.mjs\n create mode 100644 assets/vendor/preview-shortcut/9ba2ef13/provenance.json\n create mode 100644 scripts/fixtures/preview-header-unknown.json\n create mode 100644 scripts/test_preview_header_wrap.mjs\n"
+}

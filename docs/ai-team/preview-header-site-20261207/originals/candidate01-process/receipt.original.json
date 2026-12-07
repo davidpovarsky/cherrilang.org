@@ -1,0 +1,110 @@
+{
+  "admission": {
+    "atUTC": "2026-12-07T15:36:40.864592+00:00",
+    "childSeconds": 60,
+    "cleanupSeconds": 5,
+    "diskFreeBytes": 23937646592,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 8282337280,
+    "ownOutputBudgetBytes": 67108864,
+    "remainingFloorBytes": 1073741824,
+    "requiredAvailableMemoryBytes": 1073741824,
+    "wholeSeconds": 90
+  },
+  "atUTC": "2026-12-07T15:36:48.109528+00:00",
+  "browserExecutable": {
+    "bytes": 216255824,
+    "path": "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/browser-cache/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+    "sha256": "24eb0a14de64ab0c9c2e283a5512ca817db64af8fd853cdb4d818f19a8e23b9b"
+  },
+  "browserRestorationReceiptSHA256": "86d97583cf23a1603b75c71a8c4e93ffd05f3eda1fbcf3755abd494cee0655a0",
+  "browserResultSHA256": "4ec1b464aa791b20ba9bfc888f1927f70ae762274987b133b8ec7616c8defa0f",
+  "browserStatus": "PASS",
+  "builds": 0,
+  "cases": [
+    {
+      "error": null,
+      "name": "header/site-original-390-rtl",
+      "status": "PASS"
+    },
+    {
+      "error": null,
+      "name": "header/site-original-320-ltr",
+      "status": "PASS"
+    },
+    {
+      "error": null,
+      "name": "header/site-opaque-320-rtl",
+      "status": "PASS"
+    }
+  ],
+  "componentCasesReplayed": 0,
+  "driverSHA256": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea",
+  "oldDescriptorCasesReplayed": 0,
+  "oldWebsiteCasesReplayed": 0,
+  "phase": "candidate01",
+  "process": {
+    "argv": [
+      "node",
+      "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source/scripts/test_preview_header_wrap.mjs"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 60,
+    "effectiveCommandSeconds": 60.000005770940334,
+    "elapsedSeconds": 5.3341129429172724,
+    "error": null,
+    "exitCode": 0,
+    "finishedAt": "2026-12-07T15:36:46.428919+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "browser",
+    "ownerElapsedSeconds": 5.3342292860616,
+    "pgid": 2066991,
+    "pid": 2066991,
+    "sid": 2066991,
+    "startedAt": "2026-12-07T15:36:41.096934+00:00",
+    "status": "PASS",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 368,
+      "complete": true,
+      "sha256": "87373c3fb30da4cb3881bb7b12c8eb9b4b47e7e375a36fbf866fd80382dabbd5"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 90
+  },
+  "schema": "cherri-site-header-original-process/1",
+  "source": "5c7cb175ee549664d70654db31bb824dffa27ee0",
+  "sourceFiles": 163,
+  "sourceStatus": "",
+  "sourceUnchanged": true
+}

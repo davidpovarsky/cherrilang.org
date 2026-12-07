@@ -1,0 +1,7 @@
+Adopt readable shared Preview input headers on the website
+
+Use the independently accepted PR39 package from source9ba2ef13 and immutable delivery8263c8a1. Preserve the674-entry catalog and all prior vendor assets. Only the runtime module and stylesheet import paths change; the module bytes remain exact.
+
+Add three focused actual website file-input/direction/header geometry cases. Preserve the original three clipping failures and the initial missing-browser attempt; restore the exact original browser by its custody hash. Original eight consumer and three descriptor drivers remain unchanged.
+
+Co-Authored-By: GPT-6 Astra Pro <noreply@openai.com>

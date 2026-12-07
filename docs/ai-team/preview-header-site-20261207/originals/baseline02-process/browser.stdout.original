@@ -1,0 +1,1 @@
+{"status":"FAIL","cases":[{"name":"header/site-original-390-rtl","status":"FAIL","clipped":1},{"name":"header/site-original-320-ltr","status":"FAIL","clipped":1},{"name":"header/site-opaque-320-rtl","status":"FAIL","clipped":6}],"inputsUnchanged":true,"pageErrors":0,"consoleErrors":0,"resultSHA256":"bad86a2aa905b507104225aeae4f88ef7e2309b8252176197c971e65949773b4"}

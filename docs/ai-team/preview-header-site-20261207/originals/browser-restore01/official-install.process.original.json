@@ -1,0 +1,63 @@
+{
+  "argv": [
+    "node",
+    "/mnt/development/projects/cherri-final-presentation-af233cf2/browser-tools/node_modules/playwright/cli.js",
+    "install",
+    "chromium-headless-shell",
+    "--no-remove",
+    "--no-progress"
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 90,
+  "effectiveCommandSeconds": 90.000003491994,
+  "elapsedSeconds": 7.732703528017737,
+  "error": null,
+  "exitCode": 0,
+  "finishedAt": "2026-12-07T15:34:02.265851+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "official-install",
+  "ownerElapsedSeconds": 7.732786404900253,
+  "pgid": 2064376,
+  "pid": 2064376,
+  "sid": 2064376,
+  "startedAt": "2026-12-07T15:33:54.533413+00:00",
+  "status": "PASS",
+  "stderr": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 683,
+    "complete": true,
+    "sha256": "d00069662d5a65ebd23be2633e1c03d5f6fdb8986ee348cdaad9ff13d59a56e5"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 120
+}
