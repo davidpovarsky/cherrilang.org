@@ -1,0 +1,37 @@
+{
+  "schema": "cherri-docs717-visual-review/1",
+  "atUTC": "2026-12-07T18:08:23.408734+00:00",
+  "reviewer": "pure_preview / GPT-6 Astra Pro",
+  "method": "Actual SentinelX native image content viewed in the active conversation; no regenerated screenshots.",
+  "views": [
+    {
+      "path": "originals/baseline01/voice-site.png",
+      "observation": "Original raw Voice Memos identifiers and descriptor JSON are visible; the old catalog does not supply the new canonical titles.",
+      "bytes": 171190,
+      "sha256": "c2f1f53fda7133af6a41265c58144f6381833b5b815fcadd9a58f35791b76edc"
+    },
+    {
+      "path": "originals/candidate01/notes-site.png",
+      "observation": "All 37 Notes cards are visible in the full page screenshot; the new canonical titles and collapsed descriptor controls are shown. Historical shared aliases remain outside the 34 new-title claim.",
+      "bytes": 509201,
+      "sha256": "55e3877b88ed42b50dfba4f2421ce11cb519b12c7ef2ff08bbbd468c13131e86"
+    },
+    {
+      "path": "originals/candidate01/voice-site.png",
+      "observation": "Four new canonical Voice titles and descriptor controls are shown in RTL. Narrow folder-label clipping remains visible and is not accepted as repaired.",
+      "bytes": 123762,
+      "sha256": "1fea7862bd77920b26bda6ddf3159fe9e47ee68bfa5af9fdb624c6770df9c2cc"
+    },
+    {
+      "path": "originals/candidate01/changed-catalog-voice-site.png",
+      "observation": "Catalog warning is visible; original raw identifiers and descriptor values remain available after actual altered-byte refusal.",
+      "bytes": 189435,
+      "sha256": "7d9db4999edb6a54c82c08ce418b736759617dc7f7dae6280567f1ec3fc26d6d"
+    }
+  ],
+  "limitations": [
+    "Visual review supports these actual frames only, alongside the original browser assertions.",
+    "Known narrow parameter-label clipping remains task1221245448745058.",
+    "No Apple runtime, native app, AX Inspector, CI or public publication acceptance."
+  ]
+}

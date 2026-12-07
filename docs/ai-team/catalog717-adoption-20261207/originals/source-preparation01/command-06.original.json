@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/mnt/development/projects/cherrilang-final-consumer674-docs-af233cf2",
+    "rev-parse",
+    "HEAD"
+  ],
+  "exitCode": 0,
+  "stdout": "5da5aeba6f7137f7a315f23afb5ee8f05bf92af8\n",
+  "stderr": ""
+}

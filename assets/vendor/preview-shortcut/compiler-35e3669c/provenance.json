@@ -1,0 +1,20 @@
+{
+  "schema": "cherri-preview-compiler-catalog/1",
+  "repository": "https://github.com/davidpovarsky/cherri",
+  "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+  "compilerBinarySHA256": "b8ed6b5d312d8ecf839a8778ecd660bd640e46f636e1e96476ed3a7d4773ed6a",
+  "compilerBuildReceiptSHA256": "9e36e967db39732d9afb81b8a8870f305d1901eceab2acc0cb7bc162bbed316b",
+  "schemaFingerprint": "a4ce32df657cc5e885444c89146923e828757f99ec389d99b076284c411c54f4",
+  "catalog": {
+    "version": "2",
+    "count": 717,
+    "sha256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2"
+  },
+  "capabilitiesSHA256": "db1364c4ef7d20e7949d272bb930a917e870fc914c33e1b9350c06cace313e68",
+  "renderer": {
+    "sourceCommit": "9ba2ef136756ed0978630e9de0bbcc28202aff78",
+    "moduleSHA256": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+    "cssSHA256": "c4901b220979857aa96dfa7790fb1e885ab785ce5aabe4728548ca010099e836"
+  },
+  "scope": "Canonical compiler action metadata only. No Apple action execution, native UI, public publication or release acceptance."
+}

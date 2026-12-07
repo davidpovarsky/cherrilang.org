@@ -1,0 +1,59 @@
+{
+  "argv": [
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/cherri",
+    "--actions-json"
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 30,
+  "effectiveCommandSeconds": 30.000006895978004,
+  "elapsedSeconds": 0.10461834399029613,
+  "error": null,
+  "exitCode": 0,
+  "finishedAt": "2026-12-07T17:54:04.310581+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "catalog",
+  "ownerElapsedSeconds": 35.978180625941604,
+  "pgid": 2166237,
+  "pid": 2166237,
+  "sid": 2166237,
+  "startedAt": "2026-12-07T17:54:04.207772+00:00",
+  "status": "PASS",
+  "stderr": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 440279,
+    "complete": true,
+    "sha256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 600
+}

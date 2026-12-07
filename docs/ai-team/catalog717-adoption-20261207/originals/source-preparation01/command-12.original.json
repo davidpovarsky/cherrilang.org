@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source",
+    "remote",
+    "get-url",
+    "origin"
+  ],
+  "exitCode": 0,
+  "stdout": "https://github.com/davidpovarsky/cherrilang.org.git\n",
+  "stderr": ""
+}

@@ -1,0 +1,122 @@
+{
+  "acceptedOldBrowserCasesReplayed": 0,
+  "admission": {
+    "allocation": "Root-approved three NEW website cases per baseline/candidate; no compiler/npm/Apple build.",
+    "assignedCPUs": [
+      0,
+      1
+    ],
+    "atUTC": "2026-12-07T17:56:56.769287+00:00",
+    "childSeconds": 60,
+    "cleanupSeconds": 5,
+    "diskFreeBytes": 57233215488,
+    "evidenceLimitBytes": 67108864,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 9221558272,
+    "phase": "baseline01",
+    "preservedDiskFloorBytes": 1073741824,
+    "rssLimitBytes": 1073741824,
+    "wholeSeconds": 90
+  },
+  "atUTC": "2026-12-07T17:57:05.946519+00:00",
+  "browserResultSHA256": "15b6e52803b06444007468181745a7fe55c87fc468b9c087b1a0a0825dc032a6",
+  "browserStatus": "FAIL",
+  "cases": [
+    {
+      "error": "AssertionError [ERR_ASSERTION]: notes action 1 canonical title\n+ actual - expected\n\n+ 'com.apple.Notes.AddFileAttachmentLinkAction'\n- 'Add File to Note'\n\n    at observeNewCards (file:///mnt/development/projects/cherri-continuous-docs717-11243ca6/prepared/test_preview_catalog717.mjs:155:12)\n    at async file:///mnt/development/projects/cherri-continuous-docs717-11243ca6/prepared/test_preview_catalog717.mjs:236:9",
+      "name": "catalog717/notes37-original-file-and-34-new-contracts",
+      "status": "FAIL"
+    },
+    {
+      "error": "AssertionError [ERR_ASSERTION]: voice action 1 canonical title\n+ actual - expected\n\n+ 'com.apple.VoiceMemos.OpenFolder'\n- 'Open Voice Memos Folder'\n\n    at observeNewCards (file:///mnt/development/projects/cherri-continuous-docs717-11243ca6/prepared/test_preview_catalog717.mjs:155:12)\n    at async file:///mnt/development/projects/cherri-continuous-docs717-11243ca6/prepared/test_preview_catalog717.mjs:236:9",
+      "name": "catalog717/voice-four-native-parameter-labels-rtl",
+      "status": "FAIL"
+    },
+    {
+      "error": null,
+      "name": "catalog717/changed-catalog-bytes-keep-original-voice-data",
+      "status": "PASS"
+    }
+  ],
+  "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+  "compilerInvocations": 0,
+  "driverSHA256": "69d9fa13003ed43b9ed52cb030c8f453661d1152ba72ba62e2c9c24007d98db2",
+  "externalFileCount": 25,
+  "nativeInvocations": 0,
+  "ownership": {
+    "peakRSSBytes": 167505920,
+    "pid": 2167768,
+    "samples": 102,
+    "startTicks": 60570487
+  },
+  "phase": "baseline01",
+  "planSHA256": "790b9c65a8982f715c0e9709c7cafcc85b06a06b25e0913b12d5ad8df45f9182",
+  "process": {
+    "argv": [
+      "taskset",
+      "-c",
+      "0,1",
+      "node",
+      "/mnt/development/projects/cherri-continuous-docs717-11243ca6/prepared/test_preview_catalog717.mjs"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 60,
+    "effectiveCommandSeconds": 60.00000491598621,
+    "elapsedSeconds": 6.703424540930428,
+    "error": null,
+    "exitCode": 1,
+    "finishedAt": "2026-12-07T17:57:04.812949+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "browser",
+    "ownerElapsedSeconds": 6.703518594033085,
+    "pgid": 2167768,
+    "pid": 2167768,
+    "sid": 2167768,
+    "startedAt": "2026-12-07T17:56:58.109743+00:00",
+    "status": "EXIT_NONZERO",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 1260,
+      "complete": true,
+      "sha256": "8f688672dbaba450e426c3d1de90300458f89d3cd1a46b4c9c5d53ca306d55a1"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 90
+  },
+  "publication": false,
+  "schema": "cherri-docs717-browser-process/1",
+  "source": "4e54f216132f274f0a2b134e314a9d590d52d734",
+  "sourceFileCount": 218,
+  "sourceStatus": "",
+  "sourceUnchanged": true
+}

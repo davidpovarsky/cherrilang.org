@@ -1,0 +1,2635 @@
+{
+  "status": "PASS",
+  "startedAt": "2026-12-07T13:23:03.425908+00:00",
+  "finishedAt": "2026-12-07T13:23:07.039669+00:00",
+  "seconds": 3.614,
+  "binarySHA256": "0782fc97ae4981e3a7a485e26eedf146dab1dfbe199afe472c9e4fae06fef90a",
+  "sourceUnchanged": true,
+  "sourcePinsSHA256": "a00e7d884f18873a5e5623b13bdcb99a53fca85dbedaf9a08efb83b16edc7a78",
+  "expectedSHA256": "1b56a6d68cfabfc04b41e1719da1f0d4af4be23f56520454b1746b02b202ee00",
+  "steps": [
+    {
+      "name": "compile-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/source/tests/apple-notes-workflows-20261207/workflow-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:03.426193+00:00",
+      "pid": 1972002,
+      "pgid": 1972002,
+      "sid": 1972002,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000003847060725,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:03.478361+00:00",
+      "elapsedSeconds": 0.05255565501283854,
+      "ownerElapsedSeconds": 0.052726772031746805,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-xml-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml.shortcut",
+        "--mode=legacy",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-hybrid-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-hybrid-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:03.489870+00:00",
+      "pid": 1972006,
+      "pgid": 1972006,
+      "sid": 1972006,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00001345295459,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:03.692576+00:00",
+      "elapsedSeconds": 0.20311145693995059,
+      "ownerElapsedSeconds": 0.2669428960653022,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-xml-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-hybrid-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-hybrid-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:03.693450+00:00",
+      "pid": 1972010,
+      "pgid": 1972010,
+      "sid": 1972010,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000007062917575,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:03.744928+00:00",
+      "elapsedSeconds": 0.051753905951045454,
+      "ownerElapsedSeconds": 0.3191769740078598,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-xml-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml.shortcut",
+        "--mode=v2",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-hybrid-v2.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-hybrid-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:03.751112+00:00",
+      "pid": 1972015,
+      "pgid": 1972015,
+      "sid": 1972015,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006708083674,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:03.953700+00:00",
+      "elapsedSeconds": 0.2028896800475195,
+      "ownerElapsedSeconds": 0.5279751030029729,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-xml-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-hybrid-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-hybrid-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:03.954510+00:00",
+      "pid": 1972019,
+      "pgid": 1972019,
+      "sid": 1972019,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000490201637,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:04.056469+00:00",
+      "elapsedSeconds": 0.10227162600494921,
+      "ownerElapsedSeconds": 0.6307577079860494,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-xml-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml.shortcut",
+        "--mode=legacy",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-lossless-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-lossless-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:04.063840+00:00",
+      "pid": 1972024,
+      "pgid": 1972024,
+      "sid": 1972024,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000744406134,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:04.115461+00:00",
+      "elapsedSeconds": 0.051910315989516675,
+      "ownerElapsedSeconds": 0.6897207910660654,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-xml-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-lossless-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-lossless-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:04.116091+00:00",
+      "pid": 1972028,
+      "pgid": 1972028,
+      "sid": 1972028,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000626104884,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:04.168207+00:00",
+      "elapsedSeconds": 0.05259283201303333,
+      "ownerElapsedSeconds": 0.7426392640918493,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-xml-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml.shortcut",
+        "--mode=v2",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-lossless-v2.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-lossless-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:04.173911+00:00",
+      "pid": 1972032,
+      "pgid": 1972032,
+      "sid": 1972032,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000008770963177,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:04.225821+00:00",
+      "elapsedSeconds": 0.05221072398126125,
+      "ownerElapsedSeconds": 0.8000897320453078,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-xml-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-lossless-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-xml-lossless-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:04.226674+00:00",
+      "pid": 1972036,
+      "pgid": 1972036,
+      "sid": 1972036,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006436021067,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:04.329069+00:00",
+      "elapsedSeconds": 0.10280747408978641,
+      "ownerElapsedSeconds": 0.9034552220255136,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-binary-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary.shortcut",
+        "--mode=legacy",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-hybrid-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-hybrid-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:04.347752+00:00",
+      "pid": 1972044,
+      "pgid": 1972044,
+      "sid": 1972044,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006768968888,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:04.552793+00:00",
+      "elapsedSeconds": 0.20536619005724788,
+      "ownerElapsedSeconds": 1.1270901210373268,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-binary-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-hybrid-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-hybrid-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:04.553619+00:00",
+      "pid": 1972048,
+      "pgid": 1972048,
+      "sid": 1972048,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000005749985576,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:04.605392+00:00",
+      "elapsedSeconds": 0.05205058306455612,
+      "ownerElapsedSeconds": 1.1796433290001005,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-binary-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary.shortcut",
+        "--mode=v2",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-hybrid-v2.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-hybrid-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:04.611894+00:00",
+      "pid": 1972052,
+      "pgid": 1972052,
+      "sid": 1972052,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006758025847,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:04.814787+00:00",
+      "elapsedSeconds": 0.2031696520280093,
+      "ownerElapsedSeconds": 1.389034092077054,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-binary-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-hybrid-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-hybrid-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:04.815574+00:00",
+      "pid": 1972056,
+      "pgid": 1972056,
+      "sid": 1972056,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000590295531,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:04.917382+00:00",
+      "elapsedSeconds": 0.10208850202616304,
+      "ownerElapsedSeconds": 1.4916364420205355,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-binary-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary.shortcut",
+        "--mode=legacy",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-lossless-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-lossless-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:04.923194+00:00",
+      "pid": 1972060,
+      "pgid": 1972060,
+      "sid": 1972060,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006143003702,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:04.974952+00:00",
+      "elapsedSeconds": 0.05212017602752894,
+      "ownerElapsedSeconds": 1.549286919995211,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-binary-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-lossless-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-lossless-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:04.975701+00:00",
+      "pid": 1972064,
+      "pgid": 1972064,
+      "sid": 1972064,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006399000995,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:05.027679+00:00",
+      "elapsedSeconds": 0.05228288599755615,
+      "ownerElapsedSeconds": 1.6019585800822824,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-legacy-binary-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary.shortcut",
+        "--mode=v2",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-lossless-v2.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-lossless-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:05.033856+00:00",
+      "pid": 1972068,
+      "pgid": 1972068,
+      "sid": 1972068,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000007186084986,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:05.086003+00:00",
+      "elapsedSeconds": 0.05298074509482831,
+      "ownerElapsedSeconds": 1.660807881038636,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-legacy-binary-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-lossless-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy-binary-lossless-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:05.087389+00:00",
+      "pid": 1972072,
+      "pgid": 1972072,
+      "sid": 1972072,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000007590046152,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:05.189468+00:00",
+      "elapsedSeconds": 0.10238086199387908,
+      "ownerElapsedSeconds": 1.7637395630590618,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "compile-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/source/tests/apple-notes-workflows-20261207/workflow-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:05.194917+00:00",
+      "pid": 1972076,
+      "pgid": 1972076,
+      "sid": 1972076,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006950926036,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:05.297755+00:00",
+      "elapsedSeconds": 0.10310691094491631,
+      "ownerElapsedSeconds": 1.8719957900466397,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-xml-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml.shortcut",
+        "--mode=legacy",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-hybrid-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-hybrid-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:05.309477+00:00",
+      "pid": 1972080,
+      "pgid": 1972080,
+      "sid": 1972080,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000728899613,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:05.513993+00:00",
+      "elapsedSeconds": 0.20490185299422592,
+      "ownerElapsedSeconds": 2.0883492580614984,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-xml-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-hybrid-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-hybrid-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:05.514735+00:00",
+      "pid": 1972084,
+      "pgid": 1972084,
+      "sid": 1972084,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000636302866,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:05.566144+00:00",
+      "elapsedSeconds": 0.05177247803658247,
+      "ownerElapsedSeconds": 2.140481850015931,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-xml-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml.shortcut",
+        "--mode=v2",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-hybrid-v2.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-hybrid-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:05.571360+00:00",
+      "pid": 1972089,
+      "pgid": 1972089,
+      "sid": 1972089,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000615499448,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:05.777831+00:00",
+      "elapsedSeconds": 0.20683383499272168,
+      "ownerElapsedSeconds": 2.3521677639801055,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-xml-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-hybrid-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-hybrid-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:05.778789+00:00",
+      "pid": 1972093,
+      "pgid": 1972093,
+      "sid": 1972093,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000682810787,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:05.881375+00:00",
+      "elapsedSeconds": 0.10285184509120882,
+      "ownerElapsedSeconds": 2.455613133031875,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-xml-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml.shortcut",
+        "--mode=legacy",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-lossless-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-lossless-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:05.887039+00:00",
+      "pid": 1972098,
+      "pgid": 1972098,
+      "sid": 1972098,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000552495476,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:05.938553+00:00",
+      "elapsedSeconds": 0.051797418971545994,
+      "ownerElapsedSeconds": 2.5128108850913122,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-xml-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-lossless-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-lossless-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:05.939177+00:00",
+      "pid": 1972102,
+      "pgid": 1972102,
+      "sid": 1972102,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000005332985893,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:05.990646+00:00",
+      "elapsedSeconds": 0.05187131091952324,
+      "ownerElapsedSeconds": 2.5650253660278395,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-xml-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml.shortcut",
+        "--mode=v2",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-lossless-v2.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-lossless-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:05.995355+00:00",
+      "pid": 1972106,
+      "pgid": 1972106,
+      "sid": 1972106,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006821006536,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:06.047084+00:00",
+      "elapsedSeconds": 0.05310771497897804,
+      "ownerElapsedSeconds": 2.6224348850082606,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-xml-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-lossless-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-xml-lossless-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:06.048845+00:00",
+      "pid": 1972111,
+      "pgid": 1972111,
+      "sid": 1972111,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000007316004485,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:06.100502+00:00",
+      "elapsedSeconds": 0.05195633205585182,
+      "ownerElapsedSeconds": 2.6747717820107937,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-binary-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary.shortcut",
+        "--mode=legacy",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-hybrid-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-hybrid-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:06.110539+00:00",
+      "pid": 1972115,
+      "pgid": 1972115,
+      "sid": 1972115,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.00000725791324,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:06.312997+00:00",
+      "elapsedSeconds": 0.20288171095307916,
+      "ownerElapsedSeconds": 2.887389644049108,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-binary-hybrid-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-hybrid-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-hybrid-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:06.314097+00:00",
+      "pid": 1972119,
+      "pgid": 1972119,
+      "sid": 1972119,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000006477930583,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:06.365568+00:00",
+      "elapsedSeconds": 0.05176027293782681,
+      "ownerElapsedSeconds": 2.9398295379942283,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-binary-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary.shortcut",
+        "--mode=v2",
+        "--fidelity=hybrid",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-hybrid-v2.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-hybrid-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:06.371087+00:00",
+      "pid": 1972123,
+      "pgid": 1972123,
+      "sid": 1972123,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000007383991033,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:06.573688+00:00",
+      "elapsedSeconds": 0.2029143190011382,
+      "ownerElapsedSeconds": 3.1479725810931996,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-binary-hybrid-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-hybrid-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-hybrid-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:06.574416+00:00",
+      "pid": 1972127,
+      "pgid": 1972127,
+      "sid": 1972127,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000005634035915,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:06.676174+00:00",
+      "elapsedSeconds": 0.10207866004202515,
+      "ownerElapsedSeconds": 3.2504695570096374,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-binary-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary.shortcut",
+        "--mode=legacy",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-lossless-legacy.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-lossless-legacy.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:06.681915+00:00",
+      "pid": 1972132,
+      "pgid": 1972132,
+      "sid": 1972132,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000005788053386,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:06.733474+00:00",
+      "elapsedSeconds": 0.05195329897105694,
+      "ownerElapsedSeconds": 3.307841559057124,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-binary-lossless-legacy",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-lossless-legacy.cherri",
+        "--mode=legacy",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-lossless-legacy-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:06.734366+00:00",
+      "pid": 1972136,
+      "pgid": 1972136,
+      "sid": 1972136,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000008024042472,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:06.786095+00:00",
+      "elapsedSeconds": 0.05214783106930554,
+      "ownerElapsedSeconds": 3.3604853129945695,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "import-v2-binary-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "import",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary.shortcut",
+        "--mode=v2",
+        "--fidelity=lossless",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-lossless-v2.cherri",
+        "--plan-json=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-lossless-v2.plan.json"
+      ],
+      "startedAt": "2026-12-07T13:23:06.790755+00:00",
+      "pid": 1972140,
+      "pgid": 1972140,
+      "sid": 1972140,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000010016025044,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:06.843876+00:00",
+      "elapsedSeconds": 0.05341939302161336,
+      "ownerElapsedSeconds": 3.4181410170858726,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    },
+    {
+      "name": "recompile-v2-binary-lossless-v2",
+      "argv": [
+        "/mnt/development/cherri-final-apple-notes-af233cf2/bin/cherri-notes713-build07",
+        "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-lossless-v2.cherri",
+        "--mode=v2",
+        "--output=/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/v2-binary-lossless-v2-back.shortcut",
+        "--skip-sign"
+      ],
+      "startedAt": "2026-12-07T13:23:06.844624+00:00",
+      "pid": 1972144,
+      "pgid": 1972144,
+      "sid": 1972144,
+      "exitCode": 0,
+      "commandSeconds": 20,
+      "wholeOwnerSeconds": 240,
+      "effectiveCommandSeconds": 20.000005612964742,
+      "status": "PASS",
+      "timedOut": false,
+      "cancelled": false,
+      "error": null,
+      "groupAtParentExit": {
+        "state": "ABSENT",
+        "kernelGroupExists": false,
+        "live": false,
+        "members": []
+      },
+      "cleanup": {
+        "groupSignalAuthorized": true,
+        "signals": [],
+        "errors": [],
+        "before": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "parentReaped": true,
+        "after": {
+          "state": "ABSENT",
+          "kernelGroupExists": false,
+          "live": false,
+          "members": []
+        },
+        "noLiveGroupMembers": true
+      },
+      "cancelSignal": null,
+      "finishedAt": "2026-12-07T13:23:06.896034+00:00",
+      "elapsedSeconds": 0.05186802800744772,
+      "ownerElapsedSeconds": 3.4704672869993374,
+      "wholeDeadlineExceeded": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete": true
+      }
+    }
+  ],
+  "graphChecks": [
+    {
+      "mode": "legacy",
+      "NotesActions": 37,
+      "explicitOriginalFields": 76,
+      "actualEarlierProducerEdges": 23,
+      "edges": [
+        {
+          "consumer": "AddFileAttachmentLinkAction",
+          "field": "note",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "AddLinkAttachmentLinkAction",
+          "field": "note",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "AddOrRemoveNoteLockLinkAction",
+          "field": "target",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "AppendToNoteLinkAction",
+          "field": "entity",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "CreateChecklistItemLinkAction",
+          "field": "noteEntity",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "CreateTableLinkAction",
+          "field": "note",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "GetLinkedNotesLinkAction",
+          "field": "entity",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "InsertAllMentionLinkAction",
+          "field": "target",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "InsertMentionLinkAction",
+          "field": "target",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "InsertNoteLinkLinkAction",
+          "field": "target",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "InsertNoteLinkLinkAction",
+          "field": "linkedNote",
+          "producer": "AppendToNoteLinkAction",
+          "label": "appendedNote"
+        },
+        {
+          "consumer": "MoveNotesToFolderLinkAction",
+          "field": "entities",
+          "producer": "GetLinkedNotesLinkAction",
+          "label": "linkedNotes"
+        },
+        {
+          "consumer": "OpenAttachmentLinkAction",
+          "field": "target",
+          "producer": "AddFileAttachmentLinkAction",
+          "label": "attachment"
+        },
+        {
+          "consumer": "OpenChecklistItemLinkAction",
+          "field": "target",
+          "producer": "CreateChecklistItemLinkAction",
+          "label": "checklistItem"
+        },
+        {
+          "consumer": "OpenNoteLinkAction",
+          "field": "target",
+          "producer": "InsertNoteLinkLinkAction",
+          "label": "noteWithLink"
+        },
+        {
+          "consumer": "OpenTableLinkAction",
+          "field": "target",
+          "producer": "CreateTableLinkAction",
+          "label": "table"
+        },
+        {
+          "consumer": "PinNotesLinkAction",
+          "field": "entities",
+          "producer": "GetLinkedNotesLinkAction",
+          "label": "linkedNotes"
+        },
+        {
+          "consumer": "RemoveTagsFromNotesLinkAction",
+          "field": "notes",
+          "producer": "PinNotesLinkAction",
+          "label": "pinnedNotes"
+        },
+        {
+          "consumer": "SetAttachmentSizeLinkAction",
+          "field": "target",
+          "producer": "AddFileAttachmentLinkAction",
+          "label": "attachment"
+        },
+        {
+          "consumer": "SetChecklistItemCheckedLinkActionv2",
+          "field": "note",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "UpdateNoteIntent",
+          "field": "target",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "UpdateNoteIntent",
+          "field": "folder",
+          "producer": "RenameFolderLinkAction",
+          "label": "renamedFolder"
+        },
+        {
+          "consumer": "CloseNoteLinkAction",
+          "field": "target",
+          "producer": "UpdateNoteIntent",
+          "label": "updatedNote"
+        }
+      ],
+      "ShortcutInputReferences": 9,
+      "verifiedOutputLabels": 17,
+      "totalActions": 37,
+      "artifactSHA256": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd"
+    },
+    {
+      "originalMode": "legacy",
+      "format": "xml",
+      "fidelity": "hybrid",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "0662866e13950166383de4d77d66949d075f626742ca15b019cd1b7b0d760cf8",
+      "artifactSHA256": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd",
+      "planSHA256": "cdf89cf612cc339af8a650bea44610ab0d20f8eb313af1c766d223ad0ef31777"
+    },
+    {
+      "originalMode": "legacy",
+      "format": "xml",
+      "fidelity": "hybrid",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "2395a3dc90fa977d65f2f29112767bc9ee22f45fcd2a5d81da1a90da51e227b1",
+      "artifactSHA256": "74c7249cd7bd884998b9215a8593b8493e3ddf25b98cd624907e8303a4cd8e4a",
+      "planSHA256": "cdf89cf612cc339af8a650bea44610ab0d20f8eb313af1c766d223ad0ef31777"
+    },
+    {
+      "originalMode": "legacy",
+      "format": "xml",
+      "fidelity": "lossless",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "791607124453b41f39f899d277ad20fdf4f6bf8d5303f018e3d6bc9b567e6c57",
+      "artifactSHA256": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "legacy",
+      "format": "xml",
+      "fidelity": "lossless",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "63d96f5bbf56996d073332617aec740583104a4b6347e4ef1237cac2d0b773ec",
+      "artifactSHA256": "74c7249cd7bd884998b9215a8593b8493e3ddf25b98cd624907e8303a4cd8e4a",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "legacy",
+      "format": "binary",
+      "fidelity": "hybrid",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "0662866e13950166383de4d77d66949d075f626742ca15b019cd1b7b0d760cf8",
+      "artifactSHA256": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd",
+      "planSHA256": "764dc9c1975140d55a337c32ced546bae5a2ceb9898affc6f9e8ecd39a162a03"
+    },
+    {
+      "originalMode": "legacy",
+      "format": "binary",
+      "fidelity": "hybrid",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "2395a3dc90fa977d65f2f29112767bc9ee22f45fcd2a5d81da1a90da51e227b1",
+      "artifactSHA256": "74c7249cd7bd884998b9215a8593b8493e3ddf25b98cd624907e8303a4cd8e4a",
+      "planSHA256": "764dc9c1975140d55a337c32ced546bae5a2ceb9898affc6f9e8ecd39a162a03"
+    },
+    {
+      "originalMode": "legacy",
+      "format": "binary",
+      "fidelity": "lossless",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "791607124453b41f39f899d277ad20fdf4f6bf8d5303f018e3d6bc9b567e6c57",
+      "artifactSHA256": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "legacy",
+      "format": "binary",
+      "fidelity": "lossless",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "63d96f5bbf56996d073332617aec740583104a4b6347e4ef1237cac2d0b773ec",
+      "artifactSHA256": "74c7249cd7bd884998b9215a8593b8493e3ddf25b98cd624907e8303a4cd8e4a",
+      "planSHA256": null
+    },
+    {
+      "mode": "v2",
+      "NotesActions": 37,
+      "explicitOriginalFields": 76,
+      "actualEarlierProducerEdges": 23,
+      "edges": [
+        {
+          "consumer": "AddFileAttachmentLinkAction",
+          "field": "note",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "AddLinkAttachmentLinkAction",
+          "field": "note",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "AddOrRemoveNoteLockLinkAction",
+          "field": "target",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "AppendToNoteLinkAction",
+          "field": "entity",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "CreateChecklistItemLinkAction",
+          "field": "noteEntity",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "CreateTableLinkAction",
+          "field": "note",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "GetLinkedNotesLinkAction",
+          "field": "entity",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "InsertAllMentionLinkAction",
+          "field": "target",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "InsertMentionLinkAction",
+          "field": "target",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "InsertNoteLinkLinkAction",
+          "field": "target",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "InsertNoteLinkLinkAction",
+          "field": "linkedNote",
+          "producer": "AppendToNoteLinkAction",
+          "label": "appendedNote"
+        },
+        {
+          "consumer": "MoveNotesToFolderLinkAction",
+          "field": "entities",
+          "producer": "GetLinkedNotesLinkAction",
+          "label": "linkedNotes"
+        },
+        {
+          "consumer": "OpenAttachmentLinkAction",
+          "field": "target",
+          "producer": "AddFileAttachmentLinkAction",
+          "label": "attachment"
+        },
+        {
+          "consumer": "OpenChecklistItemLinkAction",
+          "field": "target",
+          "producer": "CreateChecklistItemLinkAction",
+          "label": "checklistItem"
+        },
+        {
+          "consumer": "OpenNoteLinkAction",
+          "field": "target",
+          "producer": "InsertNoteLinkLinkAction",
+          "label": "noteWithLink"
+        },
+        {
+          "consumer": "OpenTableLinkAction",
+          "field": "target",
+          "producer": "CreateTableLinkAction",
+          "label": "table"
+        },
+        {
+          "consumer": "PinNotesLinkAction",
+          "field": "entities",
+          "producer": "GetLinkedNotesLinkAction",
+          "label": "linkedNotes"
+        },
+        {
+          "consumer": "RemoveTagsFromNotesLinkAction",
+          "field": "notes",
+          "producer": "PinNotesLinkAction",
+          "label": "pinnedNotes"
+        },
+        {
+          "consumer": "SetAttachmentSizeLinkAction",
+          "field": "target",
+          "producer": "AddFileAttachmentLinkAction",
+          "label": "attachment"
+        },
+        {
+          "consumer": "SetChecklistItemCheckedLinkActionv2",
+          "field": "note",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "UpdateNoteIntent",
+          "field": "target",
+          "producer": "CreateNoteLinkAction",
+          "label": "note"
+        },
+        {
+          "consumer": "UpdateNoteIntent",
+          "field": "folder",
+          "producer": "RenameFolderLinkAction",
+          "label": "renamedFolder"
+        },
+        {
+          "consumer": "CloseNoteLinkAction",
+          "field": "target",
+          "producer": "UpdateNoteIntent",
+          "label": "updatedNote"
+        }
+      ],
+      "ShortcutInputReferences": 9,
+      "verifiedOutputLabels": 17,
+      "totalActions": 38,
+      "artifactSHA256": "0c381ba0d39cdb1284b60bfe0f11290b7325c38ea2985dd4483e109862a07a3c"
+    },
+    {
+      "originalMode": "v2",
+      "format": "xml",
+      "fidelity": "hybrid",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "518d51b18351c13298a970162ea849ca0b2f0296f8a8305bc585f03836cb43f6",
+      "artifactSHA256": "18b62bb4ab7eecf2c7c96ee7a7dae3068b1cdb2c441272d4c3806795576156c9",
+      "planSHA256": "778a5b023af18b1e8a82c8ccd4629db897835ae01952e1e571f672dc782e70cf"
+    },
+    {
+      "originalMode": "v2",
+      "format": "xml",
+      "fidelity": "hybrid",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "a4e95fe95f19e28aa3f92087e011e767fba2daf08a639db0acdc78239c7fcb50",
+      "artifactSHA256": "0c381ba0d39cdb1284b60bfe0f11290b7325c38ea2985dd4483e109862a07a3c",
+      "planSHA256": "778a5b023af18b1e8a82c8ccd4629db897835ae01952e1e571f672dc782e70cf"
+    },
+    {
+      "originalMode": "v2",
+      "format": "xml",
+      "fidelity": "lossless",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "712a3273be35d723b5730d234791735a6a0b185b793e17a3ca4fc3c3a870f5c6",
+      "artifactSHA256": "18b62bb4ab7eecf2c7c96ee7a7dae3068b1cdb2c441272d4c3806795576156c9",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "v2",
+      "format": "xml",
+      "fidelity": "lossless",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "93bc7714af99a527627acd85866104ce5423b14c26d679c40854e6973d7e0b4f",
+      "artifactSHA256": "0c381ba0d39cdb1284b60bfe0f11290b7325c38ea2985dd4483e109862a07a3c",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "v2",
+      "format": "binary",
+      "fidelity": "hybrid",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "518d51b18351c13298a970162ea849ca0b2f0296f8a8305bc585f03836cb43f6",
+      "artifactSHA256": "18b62bb4ab7eecf2c7c96ee7a7dae3068b1cdb2c441272d4c3806795576156c9",
+      "planSHA256": "d49d2a6c2df051a13b978e97c71a1c11bed70cc76583bb5c7ffeab29473d3bdf"
+    },
+    {
+      "originalMode": "v2",
+      "format": "binary",
+      "fidelity": "hybrid",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "a4e95fe95f19e28aa3f92087e011e767fba2daf08a639db0acdc78239c7fcb50",
+      "artifactSHA256": "0c381ba0d39cdb1284b60bfe0f11290b7325c38ea2985dd4483e109862a07a3c",
+      "planSHA256": "d49d2a6c2df051a13b978e97c71a1c11bed70cc76583bb5c7ffeab29473d3bdf"
+    },
+    {
+      "originalMode": "v2",
+      "format": "binary",
+      "fidelity": "lossless",
+      "importMode": "legacy",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "712a3273be35d723b5730d234791735a6a0b185b793e17a3ca4fc3c3a870f5c6",
+      "artifactSHA256": "18b62bb4ab7eecf2c7c96ee7a7dae3068b1cdb2c441272d4c3806795576156c9",
+      "planSHA256": null
+    },
+    {
+      "originalMode": "v2",
+      "format": "binary",
+      "fidelity": "lossless",
+      "importMode": "v2",
+      "strictFullTypedTree": true,
+      "differingPathCount": 0,
+      "sourceSHA256": "93bc7714af99a527627acd85866104ce5423b14c26d679c40854e6973d7e0b4f",
+      "artifactSHA256": "0c381ba0d39cdb1284b60bfe0f11290b7325c38ea2985dd4483e109862a07a3c",
+      "planSHA256": null
+    }
+  ],
+  "error": null,
+  "AppleActionExecution": false,
+  "signing": false,
+  "nativeEnumValidity": "16 original enum-literal native validation refusals remain OPEN; exact authoring serialization does not grant native acceptance",
+  "originalStrictComparator": "shortcutsFinalCLI01Controller.py strict function retained unchanged"
+}

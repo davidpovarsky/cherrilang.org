@@ -1,0 +1,8 @@
+let greeting = "שלום Cherri 👋"
+repeat 2 as step {
+    if step == 1 {
+        show(greeting)
+    } else {
+        show(f"Hello again — {step}")
+    }
+}

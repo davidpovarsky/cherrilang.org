@@ -1,0 +1,67 @@
+{
+  "argv": [
+    "/usr/bin/taskset",
+    "-c",
+    "2,3",
+    "/mnt/development/tooling/cherri-go1.24.13-linux-amd64/go/bin/go",
+    "build",
+    "-buildvcs=true",
+    "-trimpath",
+    "-o",
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/cherri",
+    "."
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 180,
+  "effectiveCommandSeconds": 180.00000701402314,
+  "elapsedSeconds": 12.36007100099232,
+  "error": null,
+  "exitCode": 0,
+  "finishedAt": "2026-12-07T17:54:02.881690+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "build-compiler",
+  "ownerElapsedSeconds": 34.54769892897457,
+  "pgid": 2166082,
+  "pid": 2166082,
+  "sid": 2166082,
+  "startedAt": "2026-12-07T17:53:50.521839+00:00",
+  "status": "PASS",
+  "stderr": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 600
+}

@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/cherri",
+    "--actions-json"
+  ],
+  "cancelled": false,
+  "commandSeconds": 30,
+  "effectiveCommandSeconds": 30.000006895978004,
+  "error": null,
+  "exitCode": null,
+  "name": "catalog",
+  "ownershipVerified": true,
+  "pgid": 2166237,
+  "pid": 2166237,
+  "sid": 2166237,
+  "startedAt": "2026-12-07T17:54:04.207772+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 600
+}

@@ -1,0 +1,24 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":false,\"interpreter\":\"python3\",\"sudo\":false,\"cwd\":null,\"cleanup\":true,\"command\":[\"python3\",\"/var/lib/sentinelx/uploads/.sentinelx_uploads/script_job_f24eb067b3be4ec28f4a74b0be67fd15/script.py\"],\"output\":\"Traceback (most recent call last):\\n  File \\\"/var/lib/sentinelx/uploads/.sentinelx_uploads/script_job_f24eb067b3be4ec28f4a74b0be67fd15/script.py\\\", line 11, in <module>\\n    p=run(args,40);rows.append({'argv':args,'exitCode':p.returncode,'stdout':p.stdout,'stderr':p.stderr})\\n      ^^^^^^^^^^^^\\n  File \\\"/var/lib/sentinelx/uploads/.sentinelx_uploads/script_job_f24eb067b3be4ec28f4a74b0be67fd15/script.py\\\", line 3, in run\\n    def run(args,seconds=25):return subprocess.run(args,capture_output=True,text=True,timeout=seconds,check=True)\\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3.12/subprocess.py\\\", line 571, in run\\n    raise CalledProcessError(retcode, process.args,\\nsubprocess.CalledProcessError: Command '['git', 'clone', '--local', '--no-checkout', '/mnt/development/projects/cherrilang-final-consumer674-docs-af233cf2', '/mnt/development/projects/cherri-continuous-docs717-11243ca6/source']' returned non-zero exit status 128.\",\"duration\":1.96,\"returncode\":1,\"hub_request_id\":\"hreq_565e8dd2fae14c51\"}"
+    }
+  ],
+  "structuredContent": {
+    "ok": false,
+    "interpreter": "python3",
+    "sudo": false,
+    "cwd": null,
+    "cleanup": true,
+    "command": [
+      "python3",
+      "/var/lib/sentinelx/uploads/.sentinelx_uploads/script_job_f24eb067b3be4ec28f4a74b0be67fd15/script.py"
+    ],
+    "output": "Traceback (most recent call last):\n  File \"/var/lib/sentinelx/uploads/.sentinelx_uploads/script_job_f24eb067b3be4ec28f4a74b0be67fd15/script.py\", line 11, in <module>\n    p=run(args,40);rows.append({'argv':args,'exitCode':p.returncode,'stdout':p.stdout,'stderr':p.stderr})\n      ^^^^^^^^^^^^\n  File \"/var/lib/sentinelx/uploads/.sentinelx_uploads/script_job_f24eb067b3be4ec28f4a74b0be67fd15/script.py\", line 3, in run\n    def run(args,seconds=25):return subprocess.run(args,capture_output=True,text=True,timeout=seconds,check=True)\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', 'clone', '--local', '--no-checkout', '/mnt/development/projects/cherrilang-final-consumer674-docs-af233cf2', '/mnt/development/projects/cherri-continuous-docs717-11243ca6/source']' returned non-zero exit status 128.",
+    "duration": 1.96,
+    "returncode": 1,
+    "hub_request_id": "hreq_565e8dd2fae14c51"
+  },
+  "isError": false
+}

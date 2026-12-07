@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "git",
+    "clone",
+    "--no-local",
+    "--single-branch",
+    "--branch",
+    "continuous/docs717-11243ca6",
+    "/mnt/development/projects/cherrilang-final-consumer674-docs-af233cf2",
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source"
+  ],
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "Cloning into '/mnt/development/projects/cherri-continuous-docs717-11243ca6/source'...\n"
+}

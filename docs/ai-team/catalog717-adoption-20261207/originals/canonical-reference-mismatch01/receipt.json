@@ -1,0 +1,22 @@
+{
+  "status": "BLOCKED_CANONICAL_REFERENCE_FINGERPRINT_MISMATCH",
+  "atUTC": "2026-12-07T17:40:15.565478+00:00",
+  "compilerCommit": "d19b84f7b7f26f3f35cdf3680168c58813e6d4d3",
+  "reference": {
+    "path": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/canonical-reference-mismatch01/actions-reference.original.md",
+    "bytes": 437895,
+    "sha256": "2622b93f8c29201349985a99383909be29576376f0c4ddc4ce251ad82ce4d4c6"
+  },
+  "capabilities": {
+    "path": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/canonical-reference-mismatch01/capabilities.original.json",
+    "bytes": 70598,
+    "sha256": "db1364c4ef7d20e7949d272bb930a917e870fc914c33e1b9350c06cace313e68"
+  },
+  "referenceFingerprint": "23a070e672c098bb57a959ef4ec3bc235ce530e9583282a513ce4cb1da425e78",
+  "actualCapabilityFingerprint": "a4ce32df657cc5e885444c89146923e828757f99ec389d99b076284c411c54f4",
+  "compilerBinarySHA256": "bdfd0287df9041b6e06aa5bf77c551550743b4b7305e06c4557a59df7abd655a",
+  "sourceDirty": false,
+  "producerInvocations": 0,
+  "sourceMutations": 0,
+  "requiredResolution": "Original language-docs generator regenerates canonical compiler reference, then immutable successor S and matching clean binary. Preserve all original contracts; no manual fingerprint edit."
+}

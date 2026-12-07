@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/evidence/compiler-build02/artifacts/cherri",
+    "--capabilities-json"
+  ],
+  "cancelled": false,
+  "commandSeconds": 30,
+  "effectiveCommandSeconds": 30.000006224028766,
+  "error": null,
+  "exitCode": null,
+  "name": "capabilities",
+  "ownershipVerified": true,
+  "pgid": 2166242,
+  "pid": 2166242,
+  "sid": 2166242,
+  "startedAt": "2026-12-07T17:54:04.312899+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 600
+}

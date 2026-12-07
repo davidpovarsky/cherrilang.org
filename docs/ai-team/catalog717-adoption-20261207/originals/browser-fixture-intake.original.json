@@ -1,0 +1,242 @@
+{
+  "atUTC": "2026-12-07T16:51:18.801992+00:00",
+  "status": "EXACT_ORIGINAL_FIXTURES_INTAKEN_NO_REPLAY",
+  "owner": "agent-9221ee8da3aa4f39bc7365bd8fc1d490",
+  "task": "1221245448828948",
+  "families": [
+    {
+      "family": "notes",
+      "files": [
+        {
+          "source": "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/legacy.shortcut",
+          "copy": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/browser-fixture-intake01/notes/legacy.shortcut",
+          "bytes": 30559,
+          "sha256": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd",
+          "originalMode": "0o644"
+        },
+        {
+          "source": "/mnt/development/cherri-final-apple-notes-af233cf2/evidence/final-cli02-11243ca6/receipt.json",
+          "copy": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/browser-fixture-intake01/notes/receipt.original.json",
+          "bytes": 86098,
+          "sha256": "7cd9e0464eaa6e4027e32efb0ea1889453a9961888fc0bc70a7dd848cd8f2c6e",
+          "originalMode": "0o644"
+        },
+        {
+          "source": "/mnt/development/cherri-final-apple-notes-af233cf2/source/tests/apple-notes-workflows-20261207/workflow-legacy.cherri",
+          "copy": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/browser-fixture-intake01/notes/legacy.cherri",
+          "bytes": 1747,
+          "sha256": "de5fdb5e3f6efaaadc3e9fc0be6094703018dd8aa0fcb6d9729f7b03e8be1fff",
+          "originalMode": "0o644"
+        }
+      ],
+      "originalReceiptStatus": "PASS",
+      "originalBinarySHA256": "0782fc97ae4981e3a7a485e26eedf146dab1dfbe199afe472c9e4fae06fef90a",
+      "originalStrictTypedRoots": 16,
+      "rawActions": 37,
+      "originalLegacyGraph": {
+        "mode": "legacy",
+        "NotesActions": 37,
+        "explicitOriginalFields": 76,
+        "actualEarlierProducerEdges": 23,
+        "edges": [
+          {
+            "consumer": "AddFileAttachmentLinkAction",
+            "field": "note",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "AddLinkAttachmentLinkAction",
+            "field": "note",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "AddOrRemoveNoteLockLinkAction",
+            "field": "target",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "AppendToNoteLinkAction",
+            "field": "entity",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "CreateChecklistItemLinkAction",
+            "field": "noteEntity",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "CreateTableLinkAction",
+            "field": "note",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "GetLinkedNotesLinkAction",
+            "field": "entity",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "InsertAllMentionLinkAction",
+            "field": "target",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "InsertMentionLinkAction",
+            "field": "target",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "InsertNoteLinkLinkAction",
+            "field": "target",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "InsertNoteLinkLinkAction",
+            "field": "linkedNote",
+            "producer": "AppendToNoteLinkAction",
+            "label": "appendedNote"
+          },
+          {
+            "consumer": "MoveNotesToFolderLinkAction",
+            "field": "entities",
+            "producer": "GetLinkedNotesLinkAction",
+            "label": "linkedNotes"
+          },
+          {
+            "consumer": "OpenAttachmentLinkAction",
+            "field": "target",
+            "producer": "AddFileAttachmentLinkAction",
+            "label": "attachment"
+          },
+          {
+            "consumer": "OpenChecklistItemLinkAction",
+            "field": "target",
+            "producer": "CreateChecklistItemLinkAction",
+            "label": "checklistItem"
+          },
+          {
+            "consumer": "OpenNoteLinkAction",
+            "field": "target",
+            "producer": "InsertNoteLinkLinkAction",
+            "label": "noteWithLink"
+          },
+          {
+            "consumer": "OpenTableLinkAction",
+            "field": "target",
+            "producer": "CreateTableLinkAction",
+            "label": "table"
+          },
+          {
+            "consumer": "PinNotesLinkAction",
+            "field": "entities",
+            "producer": "GetLinkedNotesLinkAction",
+            "label": "linkedNotes"
+          },
+          {
+            "consumer": "RemoveTagsFromNotesLinkAction",
+            "field": "notes",
+            "producer": "PinNotesLinkAction",
+            "label": "pinnedNotes"
+          },
+          {
+            "consumer": "SetAttachmentSizeLinkAction",
+            "field": "target",
+            "producer": "AddFileAttachmentLinkAction",
+            "label": "attachment"
+          },
+          {
+            "consumer": "SetChecklistItemCheckedLinkActionv2",
+            "field": "note",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "UpdateNoteIntent",
+            "field": "target",
+            "producer": "CreateNoteLinkAction",
+            "label": "note"
+          },
+          {
+            "consumer": "UpdateNoteIntent",
+            "field": "folder",
+            "producer": "RenameFolderLinkAction",
+            "label": "renamedFolder"
+          },
+          {
+            "consumer": "CloseNoteLinkAction",
+            "field": "target",
+            "producer": "UpdateNoteIntent",
+            "label": "updatedNote"
+          }
+        ],
+        "ShortcutInputReferences": 9,
+        "verifiedOutputLabels": 17,
+        "totalActions": 37,
+        "artifactSHA256": "57c9b3417699ede62e466e7dfe789812b00fadb3d49e3765fe12a0e78c3a9ffd"
+      },
+      "limitations": "16 original enum-literal native validation refusals remain OPEN; exact authoring serialization does not grant native acceptance"
+    },
+    {
+      "family": "voice",
+      "files": [
+        {
+          "source": "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/legacy.shortcut",
+          "copy": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/browser-fixture-intake01/voice/legacy.shortcut",
+          "bytes": 4827,
+          "sha256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f",
+          "originalMode": "0o644"
+        },
+        {
+          "source": "/mnt/development/cherri-continuous-apple-voicememos-11243ca6/evidence/final-cli01/receipt.json",
+          "copy": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/browser-fixture-intake01/voice/receipt.original.json",
+          "bytes": 78662,
+          "sha256": "7aea516a4d55a19b2bcf8c1bd19a4217601913c5c2d794554be9e4f7e97f2b60",
+          "originalMode": "0o644"
+        },
+        {
+          "source": "/mnt/development/cherri-final-apple-notes-af233cf2/source/tests/apple-voicememos-workflows-20261207/legacy.cherri",
+          "copy": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/browser-fixture-intake01/voice/legacy.cherri",
+          "bytes": 273,
+          "sha256": "af72ff1941a7d0116039cfe4eeee57f26abd54ad7616fb81298a8bda9da96563",
+          "originalMode": "0o644"
+        }
+      ],
+      "originalReceiptStatus": "PASS",
+      "originalBinarySHA256": "fd914f21a3851aee768731b2822760c7385e5e4ff3b753d1b06518027f27c4cd",
+      "originalStrictTypedRoots": 16,
+      "rawActions": 5,
+      "originalLegacyGraph": {
+        "mode": "legacy",
+        "VoiceMemosActions": 4,
+        "nativeExplicitFields": 4,
+        "actualEarlierProducerEdges": 1,
+        "edges": [
+          {
+            "consumer": 1,
+            "producer": 0,
+            "field": "target"
+          }
+        ],
+        "ShortcutInputReferencesInNativeFields": 2,
+        "verifiedProducerLabels": 1,
+        "totalActions": 5,
+        "artifactSHA256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f"
+      },
+      "limitations": "No Apple action execution or signing; synthetic original compiler output only."
+    }
+  ],
+  "newCompilerInvocations": 0,
+  "nativeCalls": 0,
+  "runtimeAcceptance": false,
+  "sourceProductChanges": 0,
+  "scope": "Existing actual synthetic CLI outputs for a future browser consumer. Original compiler versions and Notes native enum refusals remain explicit; this intake grants no current717 compilation/runtime acceptance."
+}

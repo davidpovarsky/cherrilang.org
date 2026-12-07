@@ -1,0 +1,18 @@
+{
+  "allocation": "Root-approved three NEW website cases per baseline/candidate; no compiler/npm/Apple build.",
+  "assignedCPUs": [
+    0,
+    1
+  ],
+  "atUTC": "2026-12-07T17:58:33.670743+00:00",
+  "childSeconds": 60,
+  "cleanupSeconds": 5,
+  "diskFreeBytes": 57225621504,
+  "evidenceLimitBytes": 67108864,
+  "finalReserveSeconds": 10,
+  "memoryAvailableBytes": 9372393472,
+  "phase": "candidate01",
+  "preservedDiskFloorBytes": 1073741824,
+  "rssLimitBytes": 1073741824,
+  "wholeSeconds": 90
+}

@@ -1,0 +1,63 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/mnt/development/projects/cherri-continuous-consumer717-11243ca6/compiler-source",
+    "checkout",
+    "--detach",
+    "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39"
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 30,
+  "effectiveCommandSeconds": 30.000006599002518,
+  "elapsedSeconds": 0.052061261027120054,
+  "error": null,
+  "exitCode": 0,
+  "finishedAt": "2026-12-07T17:53:44.570556+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "checkout-successor",
+  "ownerElapsedSeconds": 16.236537447897717,
+  "pgid": 2166013,
+  "pid": 2166013,
+  "sid": 2166013,
+  "startedAt": "2026-12-07T17:53:44.518685+00:00",
+  "status": "PASS",
+  "stderr": {
+    "bytes": 182,
+    "complete": true,
+    "sha256": "4952ae12994c42db8412eb5e991ebcbae6e613f6fe8423bf8b6a9f3ec3d8961e"
+  },
+  "stdout": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 600
+}

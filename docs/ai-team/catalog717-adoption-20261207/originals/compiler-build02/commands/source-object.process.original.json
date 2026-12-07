@@ -1,0 +1,64 @@
+{
+  "argv": [
+    "git",
+    "--no-replace-objects",
+    "-C",
+    "/mnt/development/projects/cherri-final-native-references-af233cf2",
+    "cat-file",
+    "-e",
+    "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39^{commit}"
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 30,
+  "effectiveCommandSeconds": 30.000005368958227,
+  "elapsedSeconds": 0.05254511395469308,
+  "error": null,
+  "exitCode": 0,
+  "finishedAt": "2026-12-07T17:53:28.386636+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "source-object",
+  "ownerElapsedSeconds": 0.052690697950311005,
+  "pgid": 2165796,
+  "pid": 2165796,
+  "sid": 2165796,
+  "startedAt": "2026-12-07T17:53:28.334367+00:00",
+  "status": "PASS",
+  "stderr": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 600
+}
