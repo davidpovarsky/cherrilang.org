@@ -1,0 +1,1249 @@
+{
+  "schema": "cherri-title-site-browser-and-source-proof/1",
+  "atUTC": "2026-12-07T20:40:51.153797+00:00",
+  "status": "PASS_NEW_WEBSITE_BROWSER_CASES_PENDING_ROOT_INTAKE",
+  "reviewer": "agent-9221ee8da3aa4f39bc7365bd8fc1d490",
+  "sourceBase": "8146b77c68a880cdb0337c407e8bc46eb853d4e0",
+  "sourceBaseTree": "ac8962710b125b1936e4a5458f824e5511883ddc",
+  "sourceBranch": "continuous/preview-title-site-11243ca6",
+  "componentDelivery": "6bf4919db61cdd0c6001483c159e5554bf24328b",
+  "componentRuntime": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "componentAcceptanceSHA256": "49238b56a4d412e5e9e981f23ec5ac55cb49ab1c4607e6218929c063646ada16",
+  "siteSourceReviewSHA256": "8e3f58fb509f42ec4e39450f14c8c9c75afd6d7f06ac5ace7eba2780d5b4b20f",
+  "sourceFilesLocatorRoot": "website repository root",
+  "sourceFiles": {
+    "assets/shortcut-preview/index.html": {
+      "bytes": 2585,
+      "sha256": "da4320e852dfc166d329cd8334d5f911bd4653ca8cf1a19efbf90b5a2a1831c8"
+    },
+    "assets/shortcut-preview/preview.js": {
+      "bytes": 6425,
+      "sha256": "72b95a85e6b8fec017c72c9bb48fe7d90801a7d15dd2319dfac6051875605f1a"
+    },
+    "assets/vendor/preview-shortcut/a5c9adf8/LICENSE": {
+      "bytes": 1070,
+      "sha256": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
+    },
+    "assets/vendor/preview-shortcut/a5c9adf8/main.css": {
+      "bytes": 2785560,
+      "sha256": "4956d69c4841ca160fd0842986e01024026b0b722749e3c64f6c7492ee0f24ec"
+    },
+    "assets/vendor/preview-shortcut/a5c9adf8/main.mjs": {
+      "bytes": 1064428,
+      "sha256": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415"
+    },
+    "assets/vendor/preview-shortcut/a5c9adf8/provenance.json": {
+      "bytes": 1862,
+      "sha256": "70afbfecda26c9f0f74d9db62913aeabaa2414e6f2e6bc21a87d6a9fead156ce"
+    },
+    "scripts/test_preview_title_labels.mjs": {
+      "bytes": 19355,
+      "sha256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2"
+    }
+  },
+  "evidenceFilesLocatorRoot": "directory containing this verification.json",
+  "evidenceFiles": {
+    "README.md": {
+      "bytes": 5394,
+      "sha256": "442a9e31a2869f0175dbfeaa9d5868fb0321aa389d5525243ad6c7758a1306b9"
+    },
+    "controllers/owned_source_process.original.py": {
+      "bytes": 13465,
+      "sha256": "4672474ddb270a5857914041ebb279f20431f87e9da173e6cd8bf83b3fb11c85"
+    },
+    "originals/evidence/baseline01/result.original.json": {
+      "bytes": 153709,
+      "sha256": "ea624c11ff487fe91b277dd90e40280ea78fbe4579d06fd03a9da353d420ae0a"
+    },
+    "originals/evidence/baseline01/site-title-label-shortcuts-320-ltr.png": {
+      "bytes": 157864,
+      "sha256": "a280267f43ad5dae65b47de20c466085f4c274577c077aa9ceccd5d6a113e3ae"
+    },
+    "originals/evidence/baseline01/site-title-label-shortcuts-320-rtl.png": {
+      "bytes": 157901,
+      "sha256": "66da5ab0abe3e5b4d1ecbac00506b82f8a2b10ecddb8b59b36d0dad3453dcbd7"
+    },
+    "originals/evidence/baseline01/site-title-label-voice-390-rtl.png": {
+      "bytes": 123762,
+      "sha256": "1fea7862bd77920b26bda6ddf3159fe9e47ee68bfa5af9fdb624c6770df9c2cc"
+    },
+    "originals/evidence/baseline01-process/admission.original.json": {
+      "bytes": 508,
+      "sha256": "a500b4e4338224d5310ac5946b8169b909742c4992790d343dc3b7b5e9cf0253"
+    },
+    "originals/evidence/baseline01-process/browser.process.original.json": {
+      "bytes": 1509,
+      "sha256": "a6d2541e67e2dbfa6b78aff6219909372b4c9190b92bf6fbc14b4125969b1a0e"
+    },
+    "originals/evidence/baseline01-process/browser.start.original.json": {
+      "bytes": 548,
+      "sha256": "d8974042b2e82d2dbe3d4af3809a007ec6828683efdf72829b0f50e190f09b07"
+    },
+    "originals/evidence/baseline01-process/browser.stderr.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/evidence/baseline01-process/browser.stdout.original": {
+      "bytes": 398,
+      "sha256": "cb990a3d4e4c81068d53e82043aa72588e37929dc1f68c371e60571825658956"
+    },
+    "originals/evidence/baseline01-process/external-after.original.json": {
+      "bytes": 1781,
+      "sha256": "8368ba79ea37ff2eed23260c1b0a591fd7d078c1818aec77d3f253486fc0c9aa"
+    },
+    "originals/evidence/baseline01-process/external-before.original.json": {
+      "bytes": 1781,
+      "sha256": "8368ba79ea37ff2eed23260c1b0a591fd7d078c1818aec77d3f253486fc0c9aa"
+    },
+    "originals/evidence/baseline01-process/independent-cause-readback.json": {
+      "bytes": 620,
+      "sha256": "a0a4bc5431e0322ca837ca80b4b0eac6c9c86ff927fc4112726da8ac886b7bcb"
+    },
+    "originals/evidence/baseline01-process/plan.original.json": {
+      "bytes": 103854,
+      "sha256": "121fa94052a7bd01930cecd879f9a9abfb625e26498978e4c7c76bb19bd189f7"
+    },
+    "originals/evidence/baseline01-process/producer.original.py": {
+      "bytes": 10284,
+      "sha256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa"
+    },
+    "originals/evidence/baseline01-process/receipt.original.json": {
+      "bytes": 5005,
+      "sha256": "caf3ee003200a30c56ddd76e891355dae4fad5ab374a1e2036b8b80a15c75846"
+    },
+    "originals/evidence/baseline01-process/source-after.original.json": {
+      "bytes": 99705,
+      "sha256": "d1479695d11491eb8128d1ba6c21b832d297a10e039d09ead8a08edf1b65eb2b"
+    },
+    "originals/evidence/baseline01-process/source-before.original.json": {
+      "bytes": 99705,
+      "sha256": "d1479695d11491eb8128d1ba6c21b832d297a10e039d09ead8a08edf1b65eb2b"
+    },
+    "originals/evidence/candidate01/result.original.json": {
+      "bytes": 150581,
+      "sha256": "9f75e856295c877fc256406b395f69ee1e41c7830dc8aa87615721d4c1cc40d9"
+    },
+    "originals/evidence/candidate01/site-title-label-shortcuts-320-ltr.png": {
+      "bytes": 159404,
+      "sha256": "3e1c9928ced03c8bd8b1c8e68f6969f3e20537663a48a52b6ed138a8d57cded0"
+    },
+    "originals/evidence/candidate01/site-title-label-shortcuts-320-rtl.png": {
+      "bytes": 159211,
+      "sha256": "844ee586ab9a5add71134af1909e58407f0b90c37150d9c10ae3de037862b9e1"
+    },
+    "originals/evidence/candidate01/site-title-label-voice-390-rtl.png": {
+      "bytes": 123974,
+      "sha256": "22d7cd4b9b4cd9056a7fe8f44c29d5a30bc0a539f166500543f0462f9f3c69bf"
+    },
+    "originals/evidence/candidate01-process/admission.original.json": {
+      "bytes": 509,
+      "sha256": "9b786e87e158547b3deea8dfeae60ffac75c3e786e9f80acdfd8954ef454e451"
+    },
+    "originals/evidence/candidate01-process/browser.process.original.json": {
+      "bytes": 1501,
+      "sha256": "f2f0cc57fe09daf3f9bcbf947202fb472ab25efdba407ed6f92faa9a76157c10"
+    },
+    "originals/evidence/candidate01-process/browser.start.original.json": {
+      "bytes": 548,
+      "sha256": "0e84c79c2d0c799047ff6af86f4e6fb62d275db329064794ec590b200f97fddc"
+    },
+    "originals/evidence/candidate01-process/browser.stderr.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/evidence/candidate01-process/browser.stdout.original": {
+      "bytes": 398,
+      "sha256": "ecafebcacc04060a042fe5f6f21623be51343d5367f2097547c1a4093ccd87fc"
+    },
+    "originals/evidence/candidate01-process/external-after.original.json": {
+      "bytes": 1781,
+      "sha256": "8368ba79ea37ff2eed23260c1b0a591fd7d078c1818aec77d3f253486fc0c9aa"
+    },
+    "originals/evidence/candidate01-process/external-before.original.json": {
+      "bytes": 1781,
+      "sha256": "8368ba79ea37ff2eed23260c1b0a591fd7d078c1818aec77d3f253486fc0c9aa"
+    },
+    "originals/evidence/candidate01-process/plan.original.json": {
+      "bytes": 103866,
+      "sha256": "bcbe730db96855d92222c472220ec527ced27d15aa8604270d291247b27f4bd0"
+    },
+    "originals/evidence/candidate01-process/producer.original.py": {
+      "bytes": 10284,
+      "sha256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa"
+    },
+    "originals/evidence/candidate01-process/receipt.original.json": {
+      "bytes": 4166,
+      "sha256": "ed8bd2718cc4fd58e0c89df8226e4b7911ad21245aab206864925a81c8fe2a58"
+    },
+    "originals/evidence/candidate01-process/source-after.original.json": {
+      "bytes": 99705,
+      "sha256": "d1479695d11491eb8128d1ba6c21b832d297a10e039d09ead8a08edf1b65eb2b"
+    },
+    "originals/evidence/candidate01-process/source-before.original.json": {
+      "bytes": 99705,
+      "sha256": "d1479695d11491eb8128d1ba6c21b832d297a10e039d09ead8a08edf1b65eb2b"
+    },
+    "originals/evidence/dispatch-admission01/receipt.json": {
+      "bytes": 675,
+      "sha256": "27c5c70f637f75e333177be9227c0190edb5f5a94ed408992c6c250c373f82b8"
+    },
+    "originals/evidence/dispatch-admission01/root-source-review.original.json": {
+      "bytes": 2087,
+      "sha256": "8e3f58fb509f42ec4e39450f14c8c9c75afd6d7f06ac5ace7eba2780d5b4b20f"
+    },
+    "originals/evidence/proof-seal-command01/review-cause.json": {
+      "bytes": 590,
+      "sha256": "d3eebe565867399e54baed695bd760cf0667a9998bae4a2a36163ffeef223cac"
+    },
+    "originals/evidence/proof-seal-command01/stderr.original": {
+      "bytes": 387,
+      "sha256": "4a0f47d380031a08e307142138d7e2435444817c015428576790f12454f4e94f"
+    },
+    "originals/evidence/proof-seal-command01/stdout.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/evidence/provider-originals01/baseline-dispatch.structured-original.json": {
+      "bytes": 775,
+      "sha256": "2ffd9d46405395d0f52770358e7da9d53171721827d5fd90796221eddc8e90dd"
+    },
+    "originals/evidence/provider-originals01/baseline-terminal.structured-original.json": {
+      "bytes": 2813,
+      "sha256": "d5f5cf156cfa5cab680692a3952d81a078f60da61e3bb57bf82e28ecafe015f2"
+    },
+    "originals/evidence/provider-originals01/candidate-dispatch.structured-original.json": {
+      "bytes": 775,
+      "sha256": "b505f433a5b27c4bc9cc987e9cee7b9ba4cbca2cbf59dfb45dc093863c331393"
+    },
+    "originals/evidence/provider-originals01/candidate-terminal.structured-original.json": {
+      "bytes": 1420,
+      "sha256": "c49788f27114b30fd4609fc3f18f6a1e2cb21b76f1225a6d3d57eee53961ec63"
+    },
+    "originals/evidence/source-preparation01/initial-object-lookup.original.json": {
+      "bytes": 101,
+      "sha256": "d2bba3cdb3194d164ed7bab1e9239d0b12889ea8fca331316e983b52e8670390"
+    },
+    "originals/evidence/source-preparation01/local-fetch.stderr.original": {
+      "bytes": 149,
+      "sha256": "d03beeee38f6d91f6ab66c350a142bbde5bc568fdbd7cd44f94bf50d6e345ee4"
+    },
+    "originals/evidence/source-preparation01/local-fetch.stdout.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/evidence/source-preparation01/receipt.json": {
+      "bytes": 1426,
+      "sha256": "90d1f91c96319135c1b888119ee019e5acae66d27fb09de142ee6a2e307d60c1"
+    },
+    "originals/evidence/source-preparation01/refs-before.original.txt": {
+      "bytes": 915,
+      "sha256": "287013acd07c5f24689a297a9244bba146636f7272c4799afdb8505a4e21d162"
+    },
+    "originals/evidence/source-preparation01/remote-heads-before.original.txt": {
+      "bytes": 6217,
+      "sha256": "f866f4596047837bf4f4e2b1bd7bd60607340450fbfb95f9c0af0a539c598a3c"
+    },
+    "originals/evidence/source-preparation01/source-before.original.json": {
+      "bytes": 65307,
+      "sha256": "ff5ce090fcebd00b553b81d0c8fc95cdd6fbc58b814669445bb704b1258b6c68"
+    },
+    "originals/evidence/source-preparation01/worktree-add.stderr.original": {
+      "bytes": 73,
+      "sha256": "55c34126911ae6be807299273fdf4eb2637d4cb973a1fa091b1bc29fc763ca06"
+    },
+    "originals/evidence/source-preparation01/worktree-add.stdout.original": {
+      "bytes": 76,
+      "sha256": "5d22cc688f0c7530e3ae259b77f6461a18bb086560ac7f0f8e52329e8d79f5c7"
+    },
+    "originals/evidence/source-preparation01/worktrees-before.original.txt": {
+      "bytes": 530,
+      "sha256": "49e8b081dce4fcbe19d426f4e416be143d559d64485483dacf204fdae7cd327f"
+    },
+    "originals/evidence/source-proposal01/driver-parse.stderr.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/evidence/source-proposal01/driver-parse.stdout.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/evidence/source-proposal01/proposal.json": {
+      "bytes": 3907,
+      "sha256": "319246a145e10d78c37d9af000f506c2cee9f3fc08c50e756f1e40965eedeb8a"
+    },
+    "originals/evidence/source-proposal01/runtime-imports.patch": {
+      "bytes": 1370,
+      "sha256": "f53ddc16e43263ee1f99253a07b5b746011c66ca6dc35d2d1c5997a00933bd81"
+    },
+    "originals/evidence/source-review02/component-root-acceptance.original.json": {
+      "bytes": 1779,
+      "sha256": "49238b56a4d412e5e9e981f23ec5ac55cb49ab1c4607e6218929c063646ada16"
+    },
+    "originals/evidence/source-review02/driver-before.original.mjs": {
+      "bytes": 15903,
+      "sha256": "4324e44a731e8dce33d141a5cfc1ece433a9f7ed8b99123186ff2d5ba2ac6dd2"
+    },
+    "originals/evidence/source-review02/driver-summary-only.diff": {
+      "bytes": 4242,
+      "sha256": "900c37c422051b99253b319acbc76d13e7fdfe2071d1fca7750fd75f27acbf87"
+    },
+    "originals/evidence/source-review02/provenance-before.original.json": {
+      "bytes": 1720,
+      "sha256": "3ea109e83b6e63a29535af533512a082b3c4b91a8f4bce9beef7d130a9f073c2"
+    },
+    "originals/evidence/source-review02/provenance.diff": {
+      "bytes": 1646,
+      "sha256": "32121439fa3338a674cd9e1245458c2011e4cbee01a789a2c75d313c83f79670"
+    },
+    "originals/evidence/source-review02/receipt.json": {
+      "bytes": 2390,
+      "sha256": "cec465e43cad798aea034c929d0ffadc4fa55706cc64be23533973b09e07b4ff"
+    },
+    "originals/evidence/source-review02/source-after.original.json": {
+      "bytes": 48353,
+      "sha256": "aff7c68a0b6b147be3467432f2495b847f72fd0a8644b7b9b1722cfda2d07387"
+    },
+    "originals/evidence/source-review02/source-before.original.json": {
+      "bytes": 48353,
+      "sha256": "0f4332cbc1aa9e0eb36c38f905a109cb08c94105965a8516bb141b8c8b514566"
+    },
+    "originals/evidence/summary-pixel-readback01/analysis.original.py": {
+      "bytes": 8235,
+      "sha256": "d799246052957c73c137a397da3ebea7911f0724608fcd8de80972e67bc835a9"
+    },
+    "originals/evidence/summary-pixel-readback01/pixels.original.json": {
+      "bytes": 48309,
+      "sha256": "457cd259df0564be86666e39fe35629d2cf557bd505c047bf358fdd6fe585fc8"
+    },
+    "originals/evidence/summary-pixel-readback01/stderr.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/evidence/summary-pixel-readback01/stdout.original": {
+      "bytes": 1552,
+      "sha256": "ddaf77ea217e791d82a814fc85e2136141f17ad44d624f499388b4b846907a70"
+    },
+    "originals/evidence/visual-readback01/receipt.json": {
+      "bytes": 2931,
+      "sha256": "19a03fd17cd62516b42f43688701cf324c90d4184469806878b12f24836105ac"
+    },
+    "originals/evidence/visual-readback01/truncated-review-parse.original.json": {
+      "bytes": 385,
+      "sha256": "60fb9f0220a36d8ea04a360ce41bbc35314339b7529e9cca4d9bc695fe40c3d2"
+    },
+    "originals/prepared/browser-source-review01/baseline01-plan.json": {
+      "bytes": 103854,
+      "sha256": "121fa94052a7bd01930cecd879f9a9abfb625e26498978e4c7c76bb19bd189f7"
+    },
+    "originals/prepared/browser-source-review01/browser-controller.py": {
+      "bytes": 10284,
+      "sha256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa"
+    },
+    "originals/prepared/browser-source-review01/candidate01-plan.json": {
+      "bytes": 103866,
+      "sha256": "bcbe730db96855d92222c472220ec527ced27d15aa8604270d291247b27f4bd0"
+    },
+    "originals/prepared/browser-source-review01/driver.full.mjs": {
+      "bytes": 19355,
+      "sha256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2"
+    },
+    "originals/prepared/browser-source-review01/imports-only.diff": {
+      "bytes": 1370,
+      "sha256": "f53ddc16e43263ee1f99253a07b5b746011c66ca6dc35d2d1c5997a00933bd81"
+    },
+    "originals/prepared/browser-source-review01/provenance.current.json": {
+      "bytes": 1862,
+      "sha256": "70afbfecda26c9f0f74d9db62913aeabaa2414e6f2e6bc21a87d6a9fead156ce"
+    },
+    "originals/prepared/browser-source-review01/review-packet.json": {
+      "bytes": 3352,
+      "sha256": "7a617a3c54870891e81d85965b703e4177f9e57e5d0bb7272ba522d9ff895e5a"
+    },
+    "originals/prepared/browser-source-review01/summary-only.diff": {
+      "bytes": 4242,
+      "sha256": "900c37c422051b99253b319acbc76d13e7fdfe2071d1fca7750fd75f27acbf87"
+    },
+    "originals/prepared/seal-site-proof01.py": {
+      "bytes": 13918,
+      "sha256": "a1ad1677fdec0fb720f6d2ebc0f72077adef72feeb82c007ad19b0a7d761b0b5"
+    },
+    "originals/prepared/seal-site-proof02.py": {
+      "bytes": 13971,
+      "sha256": "0a449fb67b14314426129bb60697c38df69c5b447e0dbdb9088853bd4773d6ec"
+    },
+    "originals/prepared/summary-visibility-source01/proposal.json": {
+      "bytes": 2743,
+      "sha256": "bbb72464f560ced938813c2e24b95866483b12a7b5549c0c4495fbe369efcd38"
+    },
+    "originals/prepared/summary-visibility-source01/summary-only.diff": {
+      "bytes": 4237,
+      "sha256": "050f2d74a17818b1b6aa03971d8666a2ea9dabaaf41e1901f9e6fbadcb9a3ccd"
+    },
+    "originals/prepared/summary-visibility-source01/syntax.stderr.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/prepared/summary-visibility-source01/syntax.stdout.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/prepared/summary-visibility-source01/test_preview_title_labels_with_summaries.mjs": {
+      "bytes": 19355,
+      "sha256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2"
+    }
+  },
+  "originalCopies": [
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01/result.original.json",
+      "copyPath": "originals/evidence/baseline01/result.original.json",
+      "bytes": 153709,
+      "sha256": "ea624c11ff487fe91b277dd90e40280ea78fbe4579d06fd03a9da353d420ae0a"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01/site-title-label-shortcuts-320-ltr.png",
+      "copyPath": "originals/evidence/baseline01/site-title-label-shortcuts-320-ltr.png",
+      "bytes": 157864,
+      "sha256": "a280267f43ad5dae65b47de20c466085f4c274577c077aa9ceccd5d6a113e3ae"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01/site-title-label-shortcuts-320-rtl.png",
+      "copyPath": "originals/evidence/baseline01/site-title-label-shortcuts-320-rtl.png",
+      "bytes": 157901,
+      "sha256": "66da5ab0abe3e5b4d1ecbac00506b82f8a2b10ecddb8b59b36d0dad3453dcbd7"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01/site-title-label-voice-390-rtl.png",
+      "copyPath": "originals/evidence/baseline01/site-title-label-voice-390-rtl.png",
+      "bytes": 123762,
+      "sha256": "1fea7862bd77920b26bda6ddf3159fe9e47ee68bfa5af9fdb624c6770df9c2cc"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/admission.original.json",
+      "copyPath": "originals/evidence/baseline01-process/admission.original.json",
+      "bytes": 508,
+      "sha256": "a500b4e4338224d5310ac5946b8169b909742c4992790d343dc3b7b5e9cf0253"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/browser.process.original.json",
+      "copyPath": "originals/evidence/baseline01-process/browser.process.original.json",
+      "bytes": 1509,
+      "sha256": "a6d2541e67e2dbfa6b78aff6219909372b4c9190b92bf6fbc14b4125969b1a0e"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/browser.start.original.json",
+      "copyPath": "originals/evidence/baseline01-process/browser.start.original.json",
+      "bytes": 548,
+      "sha256": "d8974042b2e82d2dbe3d4af3809a007ec6828683efdf72829b0f50e190f09b07"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/browser.stderr.original",
+      "copyPath": "originals/evidence/baseline01-process/browser.stderr.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/browser.stdout.original",
+      "copyPath": "originals/evidence/baseline01-process/browser.stdout.original",
+      "bytes": 398,
+      "sha256": "cb990a3d4e4c81068d53e82043aa72588e37929dc1f68c371e60571825658956"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/external-after.original.json",
+      "copyPath": "originals/evidence/baseline01-process/external-after.original.json",
+      "bytes": 1781,
+      "sha256": "8368ba79ea37ff2eed23260c1b0a591fd7d078c1818aec77d3f253486fc0c9aa"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/external-before.original.json",
+      "copyPath": "originals/evidence/baseline01-process/external-before.original.json",
+      "bytes": 1781,
+      "sha256": "8368ba79ea37ff2eed23260c1b0a591fd7d078c1818aec77d3f253486fc0c9aa"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/independent-cause-readback.json",
+      "copyPath": "originals/evidence/baseline01-process/independent-cause-readback.json",
+      "bytes": 620,
+      "sha256": "a0a4bc5431e0322ca837ca80b4b0eac6c9c86ff927fc4112726da8ac886b7bcb"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/plan.original.json",
+      "copyPath": "originals/evidence/baseline01-process/plan.original.json",
+      "bytes": 103854,
+      "sha256": "121fa94052a7bd01930cecd879f9a9abfb625e26498978e4c7c76bb19bd189f7"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/producer.original.py",
+      "copyPath": "originals/evidence/baseline01-process/producer.original.py",
+      "bytes": 10284,
+      "sha256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/receipt.original.json",
+      "copyPath": "originals/evidence/baseline01-process/receipt.original.json",
+      "bytes": 5005,
+      "sha256": "caf3ee003200a30c56ddd76e891355dae4fad5ab374a1e2036b8b80a15c75846"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/source-after.original.json",
+      "copyPath": "originals/evidence/baseline01-process/source-after.original.json",
+      "bytes": 99705,
+      "sha256": "d1479695d11491eb8128d1ba6c21b832d297a10e039d09ead8a08edf1b65eb2b"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/source-before.original.json",
+      "copyPath": "originals/evidence/baseline01-process/source-before.original.json",
+      "bytes": 99705,
+      "sha256": "d1479695d11491eb8128d1ba6c21b832d297a10e039d09ead8a08edf1b65eb2b"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/result.original.json",
+      "copyPath": "originals/evidence/candidate01/result.original.json",
+      "bytes": 150581,
+      "sha256": "9f75e856295c877fc256406b395f69ee1e41c7830dc8aa87615721d4c1cc40d9"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-shortcuts-320-ltr.png",
+      "copyPath": "originals/evidence/candidate01/site-title-label-shortcuts-320-ltr.png",
+      "bytes": 159404,
+      "sha256": "3e1c9928ced03c8bd8b1c8e68f6969f3e20537663a48a52b6ed138a8d57cded0"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-shortcuts-320-rtl.png",
+      "copyPath": "originals/evidence/candidate01/site-title-label-shortcuts-320-rtl.png",
+      "bytes": 159211,
+      "sha256": "844ee586ab9a5add71134af1909e58407f0b90c37150d9c10ae3de037862b9e1"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-voice-390-rtl.png",
+      "copyPath": "originals/evidence/candidate01/site-title-label-voice-390-rtl.png",
+      "bytes": 123974,
+      "sha256": "22d7cd4b9b4cd9056a7fe8f44c29d5a30bc0a539f166500543f0462f9f3c69bf"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/admission.original.json",
+      "copyPath": "originals/evidence/candidate01-process/admission.original.json",
+      "bytes": 509,
+      "sha256": "9b786e87e158547b3deea8dfeae60ffac75c3e786e9f80acdfd8954ef454e451"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/browser.process.original.json",
+      "copyPath": "originals/evidence/candidate01-process/browser.process.original.json",
+      "bytes": 1501,
+      "sha256": "f2f0cc57fe09daf3f9bcbf947202fb472ab25efdba407ed6f92faa9a76157c10"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/browser.start.original.json",
+      "copyPath": "originals/evidence/candidate01-process/browser.start.original.json",
+      "bytes": 548,
+      "sha256": "0e84c79c2d0c799047ff6af86f4e6fb62d275db329064794ec590b200f97fddc"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/browser.stderr.original",
+      "copyPath": "originals/evidence/candidate01-process/browser.stderr.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/browser.stdout.original",
+      "copyPath": "originals/evidence/candidate01-process/browser.stdout.original",
+      "bytes": 398,
+      "sha256": "ecafebcacc04060a042fe5f6f21623be51343d5367f2097547c1a4093ccd87fc"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/external-after.original.json",
+      "copyPath": "originals/evidence/candidate01-process/external-after.original.json",
+      "bytes": 1781,
+      "sha256": "8368ba79ea37ff2eed23260c1b0a591fd7d078c1818aec77d3f253486fc0c9aa"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/external-before.original.json",
+      "copyPath": "originals/evidence/candidate01-process/external-before.original.json",
+      "bytes": 1781,
+      "sha256": "8368ba79ea37ff2eed23260c1b0a591fd7d078c1818aec77d3f253486fc0c9aa"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/plan.original.json",
+      "copyPath": "originals/evidence/candidate01-process/plan.original.json",
+      "bytes": 103866,
+      "sha256": "bcbe730db96855d92222c472220ec527ced27d15aa8604270d291247b27f4bd0"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/producer.original.py",
+      "copyPath": "originals/evidence/candidate01-process/producer.original.py",
+      "bytes": 10284,
+      "sha256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/receipt.original.json",
+      "copyPath": "originals/evidence/candidate01-process/receipt.original.json",
+      "bytes": 4166,
+      "sha256": "ed8bd2718cc4fd58e0c89df8226e4b7911ad21245aab206864925a81c8fe2a58"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/source-after.original.json",
+      "copyPath": "originals/evidence/candidate01-process/source-after.original.json",
+      "bytes": 99705,
+      "sha256": "d1479695d11491eb8128d1ba6c21b832d297a10e039d09ead8a08edf1b65eb2b"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/source-before.original.json",
+      "copyPath": "originals/evidence/candidate01-process/source-before.original.json",
+      "bytes": 99705,
+      "sha256": "d1479695d11491eb8128d1ba6c21b832d297a10e039d09ead8a08edf1b65eb2b"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/dispatch-admission01/receipt.json",
+      "copyPath": "originals/evidence/dispatch-admission01/receipt.json",
+      "bytes": 675,
+      "sha256": "27c5c70f637f75e333177be9227c0190edb5f5a94ed408992c6c250c373f82b8"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/dispatch-admission01/root-source-review.original.json",
+      "copyPath": "originals/evidence/dispatch-admission01/root-source-review.original.json",
+      "bytes": 2087,
+      "sha256": "8e3f58fb509f42ec4e39450f14c8c9c75afd6d7f06ac5ace7eba2780d5b4b20f"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/proof-seal-command01/review-cause.json",
+      "copyPath": "originals/evidence/proof-seal-command01/review-cause.json",
+      "bytes": 590,
+      "sha256": "d3eebe565867399e54baed695bd760cf0667a9998bae4a2a36163ffeef223cac"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/proof-seal-command01/stderr.original",
+      "copyPath": "originals/evidence/proof-seal-command01/stderr.original",
+      "bytes": 387,
+      "sha256": "4a0f47d380031a08e307142138d7e2435444817c015428576790f12454f4e94f"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/proof-seal-command01/stdout.original",
+      "copyPath": "originals/evidence/proof-seal-command01/stdout.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/provider-originals01/baseline-dispatch.structured-original.json",
+      "copyPath": "originals/evidence/provider-originals01/baseline-dispatch.structured-original.json",
+      "bytes": 775,
+      "sha256": "2ffd9d46405395d0f52770358e7da9d53171721827d5fd90796221eddc8e90dd"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/provider-originals01/baseline-terminal.structured-original.json",
+      "copyPath": "originals/evidence/provider-originals01/baseline-terminal.structured-original.json",
+      "bytes": 2813,
+      "sha256": "d5f5cf156cfa5cab680692a3952d81a078f60da61e3bb57bf82e28ecafe015f2"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/provider-originals01/candidate-dispatch.structured-original.json",
+      "copyPath": "originals/evidence/provider-originals01/candidate-dispatch.structured-original.json",
+      "bytes": 775,
+      "sha256": "b505f433a5b27c4bc9cc987e9cee7b9ba4cbca2cbf59dfb45dc093863c331393"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/provider-originals01/candidate-terminal.structured-original.json",
+      "copyPath": "originals/evidence/provider-originals01/candidate-terminal.structured-original.json",
+      "bytes": 1420,
+      "sha256": "c49788f27114b30fd4609fc3f18f6a1e2cb21b76f1225a6d3d57eee53961ec63"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-preparation01/initial-object-lookup.original.json",
+      "copyPath": "originals/evidence/source-preparation01/initial-object-lookup.original.json",
+      "bytes": 101,
+      "sha256": "d2bba3cdb3194d164ed7bab1e9239d0b12889ea8fca331316e983b52e8670390"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-preparation01/local-fetch.stderr.original",
+      "copyPath": "originals/evidence/source-preparation01/local-fetch.stderr.original",
+      "bytes": 149,
+      "sha256": "d03beeee38f6d91f6ab66c350a142bbde5bc568fdbd7cd44f94bf50d6e345ee4"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-preparation01/local-fetch.stdout.original",
+      "copyPath": "originals/evidence/source-preparation01/local-fetch.stdout.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-preparation01/receipt.json",
+      "copyPath": "originals/evidence/source-preparation01/receipt.json",
+      "bytes": 1426,
+      "sha256": "90d1f91c96319135c1b888119ee019e5acae66d27fb09de142ee6a2e307d60c1"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-preparation01/refs-before.original.txt",
+      "copyPath": "originals/evidence/source-preparation01/refs-before.original.txt",
+      "bytes": 915,
+      "sha256": "287013acd07c5f24689a297a9244bba146636f7272c4799afdb8505a4e21d162"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-preparation01/remote-heads-before.original.txt",
+      "copyPath": "originals/evidence/source-preparation01/remote-heads-before.original.txt",
+      "bytes": 6217,
+      "sha256": "f866f4596047837bf4f4e2b1bd7bd60607340450fbfb95f9c0af0a539c598a3c"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-preparation01/source-before.original.json",
+      "copyPath": "originals/evidence/source-preparation01/source-before.original.json",
+      "bytes": 65307,
+      "sha256": "ff5ce090fcebd00b553b81d0c8fc95cdd6fbc58b814669445bb704b1258b6c68"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-preparation01/worktree-add.stderr.original",
+      "copyPath": "originals/evidence/source-preparation01/worktree-add.stderr.original",
+      "bytes": 73,
+      "sha256": "55c34126911ae6be807299273fdf4eb2637d4cb973a1fa091b1bc29fc763ca06"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-preparation01/worktree-add.stdout.original",
+      "copyPath": "originals/evidence/source-preparation01/worktree-add.stdout.original",
+      "bytes": 76,
+      "sha256": "5d22cc688f0c7530e3ae259b77f6461a18bb086560ac7f0f8e52329e8d79f5c7"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-preparation01/worktrees-before.original.txt",
+      "copyPath": "originals/evidence/source-preparation01/worktrees-before.original.txt",
+      "bytes": 530,
+      "sha256": "49e8b081dce4fcbe19d426f4e416be143d559d64485483dacf204fdae7cd327f"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-proposal01/driver-parse.stderr.original",
+      "copyPath": "originals/evidence/source-proposal01/driver-parse.stderr.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-proposal01/driver-parse.stdout.original",
+      "copyPath": "originals/evidence/source-proposal01/driver-parse.stdout.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-proposal01/proposal.json",
+      "copyPath": "originals/evidence/source-proposal01/proposal.json",
+      "bytes": 3907,
+      "sha256": "319246a145e10d78c37d9af000f506c2cee9f3fc08c50e756f1e40965eedeb8a"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-proposal01/runtime-imports.patch",
+      "copyPath": "originals/evidence/source-proposal01/runtime-imports.patch",
+      "bytes": 1370,
+      "sha256": "f53ddc16e43263ee1f99253a07b5b746011c66ca6dc35d2d1c5997a00933bd81"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-review02/component-root-acceptance.original.json",
+      "copyPath": "originals/evidence/source-review02/component-root-acceptance.original.json",
+      "bytes": 1779,
+      "sha256": "49238b56a4d412e5e9e981f23ec5ac55cb49ab1c4607e6218929c063646ada16"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-review02/driver-before.original.mjs",
+      "copyPath": "originals/evidence/source-review02/driver-before.original.mjs",
+      "bytes": 15903,
+      "sha256": "4324e44a731e8dce33d141a5cfc1ece433a9f7ed8b99123186ff2d5ba2ac6dd2"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-review02/driver-summary-only.diff",
+      "copyPath": "originals/evidence/source-review02/driver-summary-only.diff",
+      "bytes": 4242,
+      "sha256": "900c37c422051b99253b319acbc76d13e7fdfe2071d1fca7750fd75f27acbf87"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-review02/provenance-before.original.json",
+      "copyPath": "originals/evidence/source-review02/provenance-before.original.json",
+      "bytes": 1720,
+      "sha256": "3ea109e83b6e63a29535af533512a082b3c4b91a8f4bce9beef7d130a9f073c2"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-review02/provenance.diff",
+      "copyPath": "originals/evidence/source-review02/provenance.diff",
+      "bytes": 1646,
+      "sha256": "32121439fa3338a674cd9e1245458c2011e4cbee01a789a2c75d313c83f79670"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-review02/receipt.json",
+      "copyPath": "originals/evidence/source-review02/receipt.json",
+      "bytes": 2390,
+      "sha256": "cec465e43cad798aea034c929d0ffadc4fa55706cc64be23533973b09e07b4ff"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-review02/source-after.original.json",
+      "copyPath": "originals/evidence/source-review02/source-after.original.json",
+      "bytes": 48353,
+      "sha256": "aff7c68a0b6b147be3467432f2495b847f72fd0a8644b7b9b1722cfda2d07387"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-review02/source-before.original.json",
+      "copyPath": "originals/evidence/source-review02/source-before.original.json",
+      "bytes": 48353,
+      "sha256": "0f4332cbc1aa9e0eb36c38f905a109cb08c94105965a8516bb141b8c8b514566"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/summary-pixel-readback01/analysis.original.py",
+      "copyPath": "originals/evidence/summary-pixel-readback01/analysis.original.py",
+      "bytes": 8235,
+      "sha256": "d799246052957c73c137a397da3ebea7911f0724608fcd8de80972e67bc835a9"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/summary-pixel-readback01/pixels.original.json",
+      "copyPath": "originals/evidence/summary-pixel-readback01/pixels.original.json",
+      "bytes": 48309,
+      "sha256": "457cd259df0564be86666e39fe35629d2cf557bd505c047bf358fdd6fe585fc8"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/summary-pixel-readback01/stderr.original",
+      "copyPath": "originals/evidence/summary-pixel-readback01/stderr.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/summary-pixel-readback01/stdout.original",
+      "copyPath": "originals/evidence/summary-pixel-readback01/stdout.original",
+      "bytes": 1552,
+      "sha256": "ddaf77ea217e791d82a814fc85e2136141f17ad44d624f499388b4b846907a70"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/visual-readback01/receipt.json",
+      "copyPath": "originals/evidence/visual-readback01/receipt.json",
+      "bytes": 2931,
+      "sha256": "19a03fd17cd62516b42f43688701cf324c90d4184469806878b12f24836105ac"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/visual-readback01/truncated-review-parse.original.json",
+      "copyPath": "originals/evidence/visual-readback01/truncated-review-parse.original.json",
+      "bytes": 385,
+      "sha256": "60fb9f0220a36d8ea04a360ce41bbc35314339b7529e9cca4d9bc695fe40c3d2"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/baseline01-plan.json",
+      "copyPath": "originals/prepared/browser-source-review01/baseline01-plan.json",
+      "bytes": 103854,
+      "sha256": "121fa94052a7bd01930cecd879f9a9abfb625e26498978e4c7c76bb19bd189f7"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/browser-controller.py",
+      "copyPath": "originals/prepared/browser-source-review01/browser-controller.py",
+      "bytes": 10284,
+      "sha256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/candidate01-plan.json",
+      "copyPath": "originals/prepared/browser-source-review01/candidate01-plan.json",
+      "bytes": 103866,
+      "sha256": "bcbe730db96855d92222c472220ec527ced27d15aa8604270d291247b27f4bd0"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/driver.full.mjs",
+      "copyPath": "originals/prepared/browser-source-review01/driver.full.mjs",
+      "bytes": 19355,
+      "sha256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/imports-only.diff",
+      "copyPath": "originals/prepared/browser-source-review01/imports-only.diff",
+      "bytes": 1370,
+      "sha256": "f53ddc16e43263ee1f99253a07b5b746011c66ca6dc35d2d1c5997a00933bd81"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/provenance.current.json",
+      "copyPath": "originals/prepared/browser-source-review01/provenance.current.json",
+      "bytes": 1862,
+      "sha256": "70afbfecda26c9f0f74d9db62913aeabaa2414e6f2e6bc21a87d6a9fead156ce"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/review-packet.json",
+      "copyPath": "originals/prepared/browser-source-review01/review-packet.json",
+      "bytes": 3352,
+      "sha256": "7a617a3c54870891e81d85965b703e4177f9e57e5d0bb7272ba522d9ff895e5a"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/summary-only.diff",
+      "copyPath": "originals/prepared/browser-source-review01/summary-only.diff",
+      "bytes": 4242,
+      "sha256": "900c37c422051b99253b319acbc76d13e7fdfe2071d1fca7750fd75f27acbf87"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/seal-site-proof01.py",
+      "copyPath": "originals/prepared/seal-site-proof01.py",
+      "bytes": 13918,
+      "sha256": "a1ad1677fdec0fb720f6d2ebc0f72077adef72feeb82c007ad19b0a7d761b0b5"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/seal-site-proof02.py",
+      "copyPath": "originals/prepared/seal-site-proof02.py",
+      "bytes": 13971,
+      "sha256": "0a449fb67b14314426129bb60697c38df69c5b447e0dbdb9088853bd4773d6ec"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/summary-visibility-source01/proposal.json",
+      "copyPath": "originals/prepared/summary-visibility-source01/proposal.json",
+      "bytes": 2743,
+      "sha256": "bbb72464f560ced938813c2e24b95866483b12a7b5549c0c4495fbe369efcd38"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/summary-visibility-source01/summary-only.diff",
+      "copyPath": "originals/prepared/summary-visibility-source01/summary-only.diff",
+      "bytes": 4237,
+      "sha256": "050f2d74a17818b1b6aa03971d8666a2ea9dabaaf41e1901f9e6fbadcb9a3ccd"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/summary-visibility-source01/syntax.stderr.original",
+      "copyPath": "originals/prepared/summary-visibility-source01/syntax.stderr.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/summary-visibility-source01/syntax.stdout.original",
+      "copyPath": "originals/prepared/summary-visibility-source01/syntax.stdout.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/summary-visibility-source01/test_preview_title_labels_with_summaries.mjs",
+      "copyPath": "originals/prepared/summary-visibility-source01/test_preview_title_labels_with_summaries.mjs",
+      "bytes": 19355,
+      "sha256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2"
+    },
+    {
+      "originalPath": "/mnt/development/projects/cherri-final-native-references-af233cf2/tools/ci/distinct_functions/owned_source_process.py",
+      "copyPath": "controllers/owned_source_process.original.py",
+      "bytes": 13465,
+      "sha256": "4672474ddb270a5857914041ebb279f20431f87e9da173e6cd8bf83b3fb11c85"
+    }
+  ],
+  "originalCopyCount": 86,
+  "originalCopyBytes": 2427613,
+  "baseline": {
+    "acceptedOldBrowserCasesReplayed": 0,
+    "admission": {
+      "allocation": "Execute only after root's explicit allocation for this exact frozen plan; three NEW website cases only.",
+      "assignedCPUs": [
+        0,
+        1
+      ],
+      "atUTC": "2026-12-07T20:25:20.925429+00:00",
+      "childSeconds": 60,
+      "cleanupSeconds": 5,
+      "diskFreeBytes": 51425591296,
+      "evidenceLimitBytes": 67108864,
+      "finalReserveSeconds": 10,
+      "memoryAvailableBytes": 9299181568,
+      "phase": "baseline01",
+      "preservedDiskFloorBytes": 1073741824,
+      "rssLimitBytes": 1073741824,
+      "wholeSeconds": 90
+    },
+    "atUTC": "2026-12-07T20:25:26.768751+00:00",
+    "browserResultSHA256": "ea624c11ff487fe91b277dd90e40280ea78fbe4579d06fd03a9da353d420ae0a",
+    "browserStatus": "FAIL",
+    "cases": [
+      {
+        "error": "AssertionError [ERR_ASSERTION]: Visible action title/parameter label text clipped: [{\"kind\":\"label\",\"index\":0,\"text\":\"name\",\"rect\":{\"left\":44,\"right\":84.8125,\"top\":1469.1875,\"bottom\":1485.1875,\"width\":40.8125,\"height\":16}},{\"kind\":\"title\",\"index\":1,\"text\":\"Add Shortcut to Home Screen\",\"rect\":{\"left\":71.1875,\"right\":312.3125,\"top\":1582.234375,\"bottom\":1598.234375,\"width\":241.125,\"height\":16}}]\n\n2 !== 0\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs:246:14",
+        "name": "title-label/site-shortcuts-320-ltr",
+        "status": "FAIL",
+        "summaryCount": 7
+      },
+      {
+        "error": "AssertionError [ERR_ASSERTION]: Visible action title/parameter label text clipped: [{\"kind\":\"label\",\"index\":0,\"text\":\"name\",\"rect\":{\"left\":235.1875,\"right\":276,\"top\":1469.1875,\"bottom\":1485.1875,\"width\":40.8125,\"height\":16}},{\"kind\":\"title\",\"index\":1,\"text\":\"Add Shortcut to Home Screen\",\"rect\":{\"left\":10.875,\"right\":252,\"top\":1582.234375,\"bottom\":1598.234375,\"width\":241.125,\"height\":16}}]\n\n2 !== 0\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs:246:14",
+        "name": "title-label/site-shortcuts-320-rtl",
+        "status": "FAIL",
+        "summaryCount": 7
+      },
+      {
+        "error": null,
+        "name": "title-label/site-voice-folder-labels-390-rtl",
+        "status": "PASS",
+        "summaryCount": 4
+      }
+    ],
+    "compilerInvocations": 0,
+    "controllerSHA256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa",
+    "driverSHA256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2",
+    "externalFileCount": 9,
+    "nativeInvocations": 0,
+    "ownership": {
+      "peakRSSBytes": 161431552,
+      "pid": 2248117,
+      "samples": 64,
+      "startTicks": 61460770
+    },
+    "packageBuilds": 0,
+    "phase": "baseline01",
+    "planSHA256": "121fa94052a7bd01930cecd879f9a9abfb625e26498978e4c7c76bb19bd189f7",
+    "process": {
+      "argv": [
+        "taskset",
+        "-c",
+        "0,1",
+        "node",
+        "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs"
+      ],
+      "cancelSignal": null,
+      "cancelled": false,
+      "cleanup": {
+        "after": {
+          "kernelGroupExists": false,
+          "live": false,
+          "members": [],
+          "state": "ABSENT"
+        },
+        "before": {
+          "kernelGroupExists": false,
+          "live": false,
+          "members": [],
+          "state": "ABSENT"
+        },
+        "errors": [],
+        "groupSignalAuthorized": true,
+        "noLiveGroupMembers": true,
+        "parentReaped": true,
+        "signals": []
+      },
+      "commandSeconds": 60,
+      "effectiveCommandSeconds": 60.00000446091872,
+      "elapsedSeconds": 4.357617732952349,
+      "error": null,
+      "exitCode": 1,
+      "finishedAt": "2026-12-07T20:25:25.294448+00:00",
+      "groupAtParentExit": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "name": "browser",
+      "ownerElapsedSeconds": 4.357709046918899,
+      "pgid": 2248117,
+      "pid": 2248117,
+      "sid": 2248117,
+      "startedAt": "2026-12-07T20:25:20.937059+00:00",
+      "status": "EXIT_NONZERO",
+      "stderr": {
+        "bytes": 0,
+        "complete": true,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 398,
+        "complete": true,
+        "sha256": "cb990a3d4e4c81068d53e82043aa72588e37929dc1f68c371e60571825658956"
+      },
+      "timedOut": false,
+      "wholeDeadlineExceeded": false,
+      "wholeOwnerSeconds": 90
+    },
+    "publication": false,
+    "schema": "cherri-title-site-browser-process/1",
+    "source": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source",
+    "sourceAndInputsUnchanged": true,
+    "sourceFileCounts": {
+      "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source": 344,
+      "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source": 349
+    },
+    "sourceHead": "19a9ca09261003f59cd7b350435746ccb3038012",
+    "sourceStatus": ""
+  },
+  "candidate": {
+    "acceptedOldBrowserCasesReplayed": 0,
+    "admission": {
+      "allocation": "Execute only after root's explicit allocation for this exact frozen plan; three NEW website cases only.",
+      "assignedCPUs": [
+        0,
+        1
+      ],
+      "atUTC": "2026-12-07T20:27:39.364386+00:00",
+      "childSeconds": 60,
+      "cleanupSeconds": 5,
+      "diskFreeBytes": 49002672128,
+      "evidenceLimitBytes": 67108864,
+      "finalReserveSeconds": 10,
+      "memoryAvailableBytes": 9346449408,
+      "phase": "candidate01",
+      "preservedDiskFloorBytes": 1073741824,
+      "rssLimitBytes": 1073741824,
+      "wholeSeconds": 90
+    },
+    "atUTC": "2026-12-07T20:27:44.402528+00:00",
+    "browserResultSHA256": "9f75e856295c877fc256406b395f69ee1e41c7830dc8aa87615721d4c1cc40d9",
+    "browserStatus": "PASS",
+    "cases": [
+      {
+        "error": null,
+        "name": "title-label/site-shortcuts-320-ltr",
+        "status": "PASS",
+        "summaryCount": 7
+      },
+      {
+        "error": null,
+        "name": "title-label/site-shortcuts-320-rtl",
+        "status": "PASS",
+        "summaryCount": 7
+      },
+      {
+        "error": null,
+        "name": "title-label/site-voice-folder-labels-390-rtl",
+        "status": "PASS",
+        "summaryCount": 4
+      }
+    ],
+    "compilerInvocations": 0,
+    "controllerSHA256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa",
+    "driverSHA256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2",
+    "externalFileCount": 9,
+    "nativeInvocations": 0,
+    "ownership": {
+      "peakRSSBytes": 160710656,
+      "pid": 2249079,
+      "samples": 55,
+      "startTicks": 61474614
+    },
+    "packageBuilds": 0,
+    "phase": "candidate01",
+    "planSHA256": "bcbe730db96855d92222c472220ec527ced27d15aa8604270d291247b27f4bd0",
+    "process": {
+      "argv": [
+        "taskset",
+        "-c",
+        "0,1",
+        "node",
+        "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs"
+      ],
+      "cancelSignal": null,
+      "cancelled": false,
+      "cleanup": {
+        "after": {
+          "kernelGroupExists": false,
+          "live": false,
+          "members": [],
+          "state": "ABSENT"
+        },
+        "before": {
+          "kernelGroupExists": false,
+          "live": false,
+          "members": [],
+          "state": "ABSENT"
+        },
+        "errors": [],
+        "groupSignalAuthorized": true,
+        "noLiveGroupMembers": true,
+        "parentReaped": true,
+        "signals": []
+      },
+      "commandSeconds": 60,
+      "effectiveCommandSeconds": 60.00001358706504,
+      "elapsedSeconds": 3.775744113023393,
+      "error": null,
+      "exitCode": 0,
+      "finishedAt": "2026-12-07T20:27:43.150349+00:00",
+      "groupAtParentExit": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "name": "browser",
+      "ownerElapsedSeconds": 3.775855720974505,
+      "pgid": 2249079,
+      "pid": 2249079,
+      "sid": 2249079,
+      "startedAt": "2026-12-07T20:27:39.374876+00:00",
+      "status": "PASS",
+      "stderr": {
+        "bytes": 0,
+        "complete": true,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 398,
+        "complete": true,
+        "sha256": "ecafebcacc04060a042fe5f6f21623be51343d5367f2097547c1a4093ccd87fc"
+      },
+      "timedOut": false,
+      "wholeDeadlineExceeded": false,
+      "wholeOwnerSeconds": 90
+    },
+    "publication": false,
+    "schema": "cherri-title-site-browser-process/1",
+    "source": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source",
+    "sourceAndInputsUnchanged": true,
+    "sourceFileCounts": {
+      "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source": 344,
+      "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source": 349
+    },
+    "sourceHead": "8146b77c68a880cdb0337c407e8bc46eb853d4e0",
+    "sourceStatus": " M assets/shortcut-preview/index.html\n M assets/shortcut-preview/preview.js\n?? assets/vendor/preview-shortcut/a5c9adf8/LICENSE\n?? assets/vendor/preview-shortcut/a5c9adf8/main.css\n?? assets/vendor/preview-shortcut/a5c9adf8/main.mjs\n?? assets/vendor/preview-shortcut/a5c9adf8/provenance.json\n?? scripts/test_preview_title_labels.mjs\n"
+  },
+  "visualReadback": {
+    "relativePath": "originals/evidence/visual-readback01/receipt.json",
+    "bytes": 2931,
+    "sha256": "19a03fd17cd62516b42f43688701cf324c90d4184469806878b12f24836105ac"
+  },
+  "screenshots": [
+    {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-shortcuts-320-ltr.png",
+      "bytes": 159404,
+      "sha256": "3e1c9928ced03c8bd8b1c8e68f6969f3e20537663a48a52b6ed138a8d57cded0",
+      "observation": "Viewed original MCP image: seven action titles are readable; Add Shortcut to Home Screen wraps onto two lines. All ordinary parameter labels are complete, including wrapped name and attribute; all seven Action details summaries and triangular markers appear visible."
+    },
+    {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-shortcuts-320-rtl.png",
+      "bytes": 159211,
+      "sha256": "844ee586ab9a5add71134af1909e58407f0b90c37150d9c10ae3de037862b9e1",
+      "observation": "Viewed original MCP image: seven titles and the parameter labels are readable in the RTL cards, but the media rendering depicts blank summary rows. This contradictory image-render interpretation is retained; original PNG regions were then decoded read-only and each of the seven equals the visibly readable LTR region byte-for-byte."
+    },
+    {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-voice-390-rtl.png",
+      "bytes": 123974,
+      "sha256": "22d7cd4b9b4cd9056a7fe8f44c29d5a30bc0a539f166500543f0462f9f3c69bf",
+      "observation": "Viewed original MCP image: four Voice action titles and folder/recording/folders/recordings labels are readable; folder wraps to retain every character, native input token remains visible, and all four Action details summaries and markers appear visible."
+    }
+  ],
+  "sourcePreservation": {
+    "baselineFiles": 344,
+    "candidateInputFiles": 349,
+    "allBeforeAfterSnapshotsEqual": true,
+    "allInputFilesFreshReadBackAtSeal": true,
+    "externalInputPins": 9,
+    "changedOriginalFiles": [
+      "assets/shortcut-preview/index.html",
+      "assets/shortcut-preview/preview.js"
+    ],
+    "unchangedOriginalFiles": 342,
+    "addedRuntimeAndDriverFiles": [
+      "assets/vendor/preview-shortcut/a5c9adf8/LICENSE",
+      "assets/vendor/preview-shortcut/a5c9adf8/main.css",
+      "assets/vendor/preview-shortcut/a5c9adf8/main.mjs",
+      "assets/vendor/preview-shortcut/a5c9adf8/provenance.json",
+      "scripts/test_preview_title_labels.mjs"
+    ],
+    "originalBrowserDriverFiles": {
+      "scripts/test_preview_catalog717.mjs": {
+        "bytes": 18270,
+        "sha256": "69d9fa13003ed43b9ed52cb030c8f453661d1152ba72ba62e2c9c24007d98db2"
+      },
+      "scripts/test_preview_consumer.mjs": {
+        "bytes": 18911,
+        "sha256": "f4021576e2d8472334ea991126220e2805d5c6e95570fa4a4c12851d7c92da5b"
+      },
+      "scripts/test_preview_descriptors.mjs": {
+        "bytes": 12844,
+        "sha256": "b016ff13acc5b2933f9645e91a0297433dcb07a96a825ce947cbc336a8d483d0"
+      },
+      "scripts/test_preview_header_wrap.mjs": {
+        "bytes": 12201,
+        "sha256": "1f86a160088124ca11fec5913524e82ce759fa8797ad00066e963de4e8b836ea"
+      }
+    },
+    "canonical717CatalogSHA256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+    "allOtherOriginalTrackedFilesByteExact": true,
+    "oldWebsiteCasesReplayed": 0,
+    "oldComponentTestsReplayed": 0
+  },
+  "newActualBrowserCases": 3,
+  "browserProcesses": 2,
+  "rootWebsiteAcceptance": "PENDING",
+  "ci": "NOT_STARTED",
+  "websitePublication": false,
+  "compilerInvocations": 0,
+  "nativeInvocations": 0,
+  "packageBuilds": 0
+}

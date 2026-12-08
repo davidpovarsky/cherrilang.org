@@ -1,0 +1,130 @@
+{
+  "acceptedOldBrowserCasesReplayed": 0,
+  "admission": {
+    "allocation": "Execute only after root's explicit allocation for this exact frozen plan; three NEW website cases only.",
+    "assignedCPUs": [
+      0,
+      1
+    ],
+    "atUTC": "2026-12-07T20:25:20.925429+00:00",
+    "childSeconds": 60,
+    "cleanupSeconds": 5,
+    "diskFreeBytes": 51425591296,
+    "evidenceLimitBytes": 67108864,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 9299181568,
+    "phase": "baseline01",
+    "preservedDiskFloorBytes": 1073741824,
+    "rssLimitBytes": 1073741824,
+    "wholeSeconds": 90
+  },
+  "atUTC": "2026-12-07T20:25:26.768751+00:00",
+  "browserResultSHA256": "ea624c11ff487fe91b277dd90e40280ea78fbe4579d06fd03a9da353d420ae0a",
+  "browserStatus": "FAIL",
+  "cases": [
+    {
+      "error": "AssertionError [ERR_ASSERTION]: Visible action title/parameter label text clipped: [{\"kind\":\"label\",\"index\":0,\"text\":\"name\",\"rect\":{\"left\":44,\"right\":84.8125,\"top\":1469.1875,\"bottom\":1485.1875,\"width\":40.8125,\"height\":16}},{\"kind\":\"title\",\"index\":1,\"text\":\"Add Shortcut to Home Screen\",\"rect\":{\"left\":71.1875,\"right\":312.3125,\"top\":1582.234375,\"bottom\":1598.234375,\"width\":241.125,\"height\":16}}]\n\n2 !== 0\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs:246:14",
+      "name": "title-label/site-shortcuts-320-ltr",
+      "status": "FAIL",
+      "summaryCount": 7
+    },
+    {
+      "error": "AssertionError [ERR_ASSERTION]: Visible action title/parameter label text clipped: [{\"kind\":\"label\",\"index\":0,\"text\":\"name\",\"rect\":{\"left\":235.1875,\"right\":276,\"top\":1469.1875,\"bottom\":1485.1875,\"width\":40.8125,\"height\":16}},{\"kind\":\"title\",\"index\":1,\"text\":\"Add Shortcut to Home Screen\",\"rect\":{\"left\":10.875,\"right\":252,\"top\":1582.234375,\"bottom\":1598.234375,\"width\":241.125,\"height\":16}}]\n\n2 !== 0\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs:246:14",
+      "name": "title-label/site-shortcuts-320-rtl",
+      "status": "FAIL",
+      "summaryCount": 7
+    },
+    {
+      "error": null,
+      "name": "title-label/site-voice-folder-labels-390-rtl",
+      "status": "PASS",
+      "summaryCount": 4
+    }
+  ],
+  "compilerInvocations": 0,
+  "controllerSHA256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa",
+  "driverSHA256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2",
+  "externalFileCount": 9,
+  "nativeInvocations": 0,
+  "ownership": {
+    "peakRSSBytes": 161431552,
+    "pid": 2248117,
+    "samples": 64,
+    "startTicks": 61460770
+  },
+  "packageBuilds": 0,
+  "phase": "baseline01",
+  "planSHA256": "121fa94052a7bd01930cecd879f9a9abfb625e26498978e4c7c76bb19bd189f7",
+  "process": {
+    "argv": [
+      "taskset",
+      "-c",
+      "0,1",
+      "node",
+      "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 60,
+    "effectiveCommandSeconds": 60.00000446091872,
+    "elapsedSeconds": 4.357617732952349,
+    "error": null,
+    "exitCode": 1,
+    "finishedAt": "2026-12-07T20:25:25.294448+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "browser",
+    "ownerElapsedSeconds": 4.357709046918899,
+    "pgid": 2248117,
+    "pid": 2248117,
+    "sid": 2248117,
+    "startedAt": "2026-12-07T20:25:20.937059+00:00",
+    "status": "EXIT_NONZERO",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 398,
+      "complete": true,
+      "sha256": "cb990a3d4e4c81068d53e82043aa72588e37929dc1f68c371e60571825658956"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 90
+  },
+  "publication": false,
+  "schema": "cherri-title-site-browser-process/1",
+  "source": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source",
+  "sourceAndInputsUnchanged": true,
+  "sourceFileCounts": {
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source": 344,
+    "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source": 349
+  },
+  "sourceHead": "19a9ca09261003f59cd7b350435746ccb3038012",
+  "sourceStatus": ""
+}

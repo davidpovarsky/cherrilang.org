@@ -1,0 +1,29 @@
+{
+  "schema": "cherri-preview-vendored-package/1",
+  "repository": "https://github.com/davidpovarsky/preview-shortcut",
+  "sourceCommit": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "deliveryCommit": "17ef686b30db5a03ef719dbfc7c8ff5792c83089",
+  "packageSHA256": "83092970543251251e1d425b380bc48747934792b29b125e74124cd91e787be9",
+  "files": {
+    "main.mjs": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+    "main.css": "4956d69c4841ca160fd0842986e01024026b0b722749e3c64f6c7492ee0f24ec",
+    "LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
+  },
+  "catalog": {
+    "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+    "version": "2",
+    "count": 717,
+    "sha256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+    "assetPath": "assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json"
+  },
+  "runtimeBase": {
+    "sourceCommit": "9ba2ef136756ed0978630e9de0bbcc28202aff78",
+    "deliveryCommit": "8263c8a1c8fefda431218a6ed88050d85849af79",
+    "packageSHA256": "0a8bc58b03d536b0d6f58007e5f4b284f0babb1766b0326e43392a841496f843",
+    "javascriptByteIdentical": true,
+    "onlyRuntimeDifference": "93 added minified CSS bytes; existing declarations preserved."
+  },
+  "componentQualificationSHA256": "85cc51e6db02fdad2ce5ab9a214657ffd7eb7b18765e0517f4042bfbf815e4da",
+  "independentReviewStatus": "PENDING_ROOT_COMPONENT_PROOF_REVIEW",
+  "qualification": "Source-only website adoption proposal. Original shared component three-case evidence remains source-bound; independent root component intake and all website layout cases are pending. No browser, package rebuild, native or publication acceptance is claimed."
+}

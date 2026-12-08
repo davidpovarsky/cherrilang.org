@@ -1,0 +1,1863 @@
+{
+  "schema": "cherri-title-site-original-summary-pixels/1",
+  "atUTC": "2026-12-07T20:35:14.322101+00:00",
+  "scope": "Read-only decode of original PNG bytes and retained actual summary geometry; no new DOM or browser execution.",
+  "decoderOriginal": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/png-pixel-comparison.original.py",
+    "bytes": 7027,
+    "sha256": "5b58cfe2ac01745a2c7b08dab107f2baf68253909fcc85bff27c0cd51165dc29"
+  },
+  "decoderFunctionByteExact": true,
+  "analysisScript": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/summary-pixel-readback01/analysis.original.py",
+    "bytes": 8235,
+    "sha256": "d799246052957c73c137a397da3ebea7911f0724608fcd8de80972e67bc835a9"
+  },
+  "records": {
+    "baseline-rtl": {
+      "png": {
+        "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01/site-title-label-shortcuts-320-rtl.png",
+        "bytes": 157901,
+        "sha256": "66da5ab0abe3e5b4d1ecbac00506b82f8a2b10ecddb8b59b36d0dad3453dcbd7"
+      },
+      "result": {
+        "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01/result.original.json",
+        "bytes": 153709,
+        "sha256": "ea624c11ff487fe91b277dd90e40280ea78fbe4579d06fd03a9da353d420ae0a"
+      },
+      "format": {
+        "width": 320,
+        "height": 2970,
+        "color": "RGB8",
+        "interlace": 0,
+        "chunks": [
+          {
+            "kind": "IHDR",
+            "bytes": 13,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 1722,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 6,
+            "crcValid": true
+          },
+          {
+            "kind": "IEND",
+            "bytes": 0,
+            "crcValid": true
+          }
+        ],
+        "filterCounts": {
+          "4": 709,
+          "2": 2108,
+          "1": 153
+        }
+      },
+      "regions": [
+        {
+          "actionIndex": 0,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 1395.484375,
+            "bottom": 1446.671875,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1410.484375,
+              "bottom": 1430.484375,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1408,
+            180,
+            1433
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 1,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 1612.765625,
+            "bottom": 1663.953125,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1627.765625,
+              "bottom": 1647.765625,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1625,
+            180,
+            1650
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 2,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 1865.546875,
+            "bottom": 1916.734375,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1880.546875,
+              "bottom": 1900.546875,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1878,
+            180,
+            1903
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 3,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2030.328125,
+            "bottom": 2081.515625,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2045.328125,
+              "bottom": 2065.328125,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2043,
+            180,
+            2068
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 4,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2247.609375,
+            "bottom": 2298.796875,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2262.609375,
+              "bottom": 2282.609375,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2260,
+            180,
+            2285
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 5,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2562.484375,
+            "bottom": 2613.671875,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2577.484375,
+              "bottom": 2597.484375,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2575,
+            180,
+            2600
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 6,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2771.265625,
+            "bottom": 2822.453125,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2786.265625,
+              "bottom": 2806.265625,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2784,
+            180,
+            2809
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "90742e82a4d20a9c21edcb3ff697fe5f26a9eabef9cae37dce6a90e9ad9f0b7e",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        }
+      ]
+    },
+    "candidate-ltr": {
+      "png": {
+        "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-shortcuts-320-ltr.png",
+        "bytes": 159404,
+        "sha256": "3e1c9928ced03c8bd8b1c8e68f6969f3e20537663a48a52b6ed138a8d57cded0"
+      },
+      "result": {
+        "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/result.original.json",
+        "bytes": 150581,
+        "sha256": "9f75e856295c877fc256406b395f69ee1e41c7830dc8aa87615721d4c1cc40d9"
+      },
+      "format": {
+        "width": 320,
+        "height": 2989,
+        "color": "RGB8",
+        "interlace": 0,
+        "chunks": [
+          {
+            "kind": "IHDR",
+            "bytes": 13,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 3225,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 6,
+            "crcValid": true
+          },
+          {
+            "kind": "IEND",
+            "bytes": 0,
+            "crcValid": true
+          }
+        ],
+        "filterCounts": {
+          "4": 698,
+          "2": 2143,
+          "1": 148
+        }
+      },
+      "regions": [
+        {
+          "actionIndex": 0,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 1395.484375,
+            "bottom": 1446.671875,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1410.484375,
+              "bottom": 1430.484375,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1408,
+            180,
+            1433
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 1,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 1630.859375,
+            "bottom": 1682.046875,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1645.859375,
+              "bottom": 1665.859375,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1643,
+            180,
+            1668
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 2,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 1883.640625,
+            "bottom": 1934.828125,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1898.640625,
+              "bottom": 1918.640625,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1896,
+            180,
+            1921
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 3,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2048.421875,
+            "bottom": 2099.609375,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2063.421875,
+              "bottom": 2083.421875,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2061,
+            180,
+            2086
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 4,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2265.703125,
+            "bottom": 2316.890625,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2280.703125,
+              "bottom": 2300.703125,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2278,
+            180,
+            2303
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "e334db84dd12156dc4a6ea2d0a1c2cefb0744e0846319e7591dc1b1b0b2d4dce",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 5,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2580.578125,
+            "bottom": 2631.765625,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2595.578125,
+              "bottom": 2615.578125,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2593,
+            180,
+            2618
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 6,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2789.359375,
+            "bottom": 2840.546875,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2804.359375,
+              "bottom": 2824.359375,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2802,
+            180,
+            2827
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        }
+      ]
+    },
+    "candidate-rtl": {
+      "png": {
+        "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-shortcuts-320-rtl.png",
+        "bytes": 159211,
+        "sha256": "844ee586ab9a5add71134af1909e58407f0b90c37150d9c10ae3de037862b9e1"
+      },
+      "result": {
+        "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/result.original.json",
+        "bytes": 150581,
+        "sha256": "9f75e856295c877fc256406b395f69ee1e41c7830dc8aa87615721d4c1cc40d9"
+      },
+      "format": {
+        "width": 320,
+        "height": 2989,
+        "color": "RGB8",
+        "interlace": 0,
+        "chunks": [
+          {
+            "kind": "IHDR",
+            "bytes": 13,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 3032,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 6,
+            "crcValid": true
+          },
+          {
+            "kind": "IEND",
+            "bytes": 0,
+            "crcValid": true
+          }
+        ],
+        "filterCounts": {
+          "4": 700,
+          "2": 2135,
+          "1": 154
+        }
+      },
+      "regions": [
+        {
+          "actionIndex": 0,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 1395.484375,
+            "bottom": 1446.671875,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1410.484375,
+              "bottom": 1430.484375,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1408,
+            180,
+            1433
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 1,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 1630.859375,
+            "bottom": 1682.046875,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1645.859375,
+              "bottom": 1665.859375,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1643,
+            180,
+            1668
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 2,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 1883.640625,
+            "bottom": 1934.828125,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1898.640625,
+              "bottom": 1918.640625,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1896,
+            180,
+            1921
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 3,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2048.421875,
+            "bottom": 2099.609375,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2063.421875,
+              "bottom": 2083.421875,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2061,
+            180,
+            2086
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 4,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2265.703125,
+            "bottom": 2316.890625,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2280.703125,
+              "bottom": 2300.703125,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2278,
+            180,
+            2303
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "e334db84dd12156dc4a6ea2d0a1c2cefb0744e0846319e7591dc1b1b0b2d4dce",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 5,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2580.578125,
+            "bottom": 2631.765625,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2595.578125,
+              "bottom": 2615.578125,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2593,
+            180,
+            2618
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 6,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 292,
+            "top": 2789.359375,
+            "bottom": 2840.546875,
+            "width": 264,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 2804.359375,
+              "bottom": 2824.359375,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            2802,
+            180,
+            2827
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        }
+      ]
+    },
+    "candidate-voice": {
+      "png": {
+        "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-voice-390-rtl.png",
+        "bytes": 123974,
+        "sha256": "22d7cd4b9b4cd9056a7fe8f44c29d5a30bc0a539f166500543f0462f9f3c69bf"
+      },
+      "result": {
+        "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/result.original.json",
+        "bytes": 150581,
+        "sha256": "9f75e856295c877fc256406b395f69ee1e41c7830dc8aa87615721d4c1cc40d9"
+      },
+      "format": {
+        "width": 390,
+        "height": 2006,
+        "color": "RGB8",
+        "interlace": 0,
+        "chunks": [
+          {
+            "kind": "IHDR",
+            "bytes": 13,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 4096,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 659,
+            "crcValid": true
+          },
+          {
+            "kind": "IDAT",
+            "bytes": 6,
+            "crcValid": true
+          },
+          {
+            "kind": "IEND",
+            "bytes": 0,
+            "crcValid": true
+          }
+        ],
+        "filterCounts": {
+          "4": 498,
+          "2": 1392,
+          "1": 116
+        }
+      },
+      "regions": [
+        {
+          "actionIndex": 1,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 362,
+            "top": 1294.640625,
+            "bottom": 1345.828125,
+            "width": 334,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1309.640625,
+              "bottom": 1329.640625,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1307,
+            180,
+            1332
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 2,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 362,
+            "top": 1477.515625,
+            "bottom": 1528.703125,
+            "width": 334,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1492.515625,
+              "bottom": 1512.515625,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1490,
+            180,
+            1515
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "2bb4388cc12b577f1c9b6888dfae0290a15506eb3caf935d8a061bfb32626c99",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "37991675629e6ef755a89e48521ce3a29cca55e1b7055b63055d88f1bae7254c",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 3,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 362,
+            "top": 1642.296875,
+            "bottom": 1693.484375,
+            "width": 334,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1657.296875,
+              "bottom": 1677.296875,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1655,
+            180,
+            1680
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        },
+        {
+          "actionIndex": 4,
+          "text": "Action details",
+          "summaryBox": {
+            "left": 28,
+            "right": 362,
+            "top": 1807.078125,
+            "bottom": 1858.265625,
+            "width": 334,
+            "height": 51.1875
+          },
+          "textRects": [
+            {
+              "left": 62.015625,
+              "right": 177.296875,
+              "top": 1822.078125,
+              "bottom": 1842.078125,
+              "width": 115.28125,
+              "height": 20
+            }
+          ],
+          "region": [
+            40,
+            1820,
+            180,
+            1845
+          ],
+          "rgbBytes": 10500,
+          "rgbSHA256": "15933975a4ae533ca9f3f3da6e5aed346cc859ccb2eb96ccdac7bf3ac818479f",
+          "darkPixelCount": 297,
+          "darkMaskSHA256": "70b66469dcfd4a8b0c58ac1ca09c9cddb772ddede6485c23e6d8a52a861ea62e",
+          "hasMarkerInk": true,
+          "hasTextInk": true
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "actionIndex": 0,
+      "candidateLTRAndRTLFullRGBEqual": true,
+      "candidateLTRAndRTLDarkMaskEqual": true,
+      "baselineAndCandidateFullRGBEqual": true,
+      "darkCounts": [
+        297,
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 1,
+      "candidateLTRAndRTLFullRGBEqual": true,
+      "candidateLTRAndRTLDarkMaskEqual": true,
+      "baselineAndCandidateFullRGBEqual": true,
+      "darkCounts": [
+        297,
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 2,
+      "candidateLTRAndRTLFullRGBEqual": true,
+      "candidateLTRAndRTLDarkMaskEqual": true,
+      "baselineAndCandidateFullRGBEqual": true,
+      "darkCounts": [
+        297,
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 3,
+      "candidateLTRAndRTLFullRGBEqual": true,
+      "candidateLTRAndRTLDarkMaskEqual": true,
+      "baselineAndCandidateFullRGBEqual": true,
+      "darkCounts": [
+        297,
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 4,
+      "candidateLTRAndRTLFullRGBEqual": true,
+      "candidateLTRAndRTLDarkMaskEqual": true,
+      "baselineAndCandidateFullRGBEqual": false,
+      "darkCounts": [
+        297,
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 5,
+      "candidateLTRAndRTLFullRGBEqual": true,
+      "candidateLTRAndRTLDarkMaskEqual": true,
+      "baselineAndCandidateFullRGBEqual": false,
+      "darkCounts": [
+        297,
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 6,
+      "candidateLTRAndRTLFullRGBEqual": true,
+      "candidateLTRAndRTLDarkMaskEqual": true,
+      "baselineAndCandidateFullRGBEqual": false,
+      "darkCounts": [
+        297,
+        297,
+        297
+      ]
+    }
+  ],
+  "allOriginalSummaryRegionsContainTextAndMarkerInk": true,
+  "allSevenCandidateLTRAndRTLFullRGBEqual": true,
+  "allSevenBaselineAndCandidateFullRGBEqual": false,
+  "observedMediaRendering": "Initial MCP rendering depicted blank candidate 320 RTL summaries; LTR and Voice summaries appeared visible. This interpretation is retained and checked against original pixels.",
+  "browserInvocations": 0,
+  "packageBuilds": 0,
+  "imageEdits": 0,
+  "originalPNGsUnchanged": true
+}

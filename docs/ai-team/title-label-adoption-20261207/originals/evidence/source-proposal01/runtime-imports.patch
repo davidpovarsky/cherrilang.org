@@ -1,0 +1,23 @@
+diff --git a/assets/shortcut-preview/index.html b/assets/shortcut-preview/index.html
+index ef3be25..ecf3a55 100644
+--- a/assets/shortcut-preview/index.html
++++ b/assets/shortcut-preview/index.html
+@@ -5,7 +5,7 @@
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'">
+   <title>Cherri Shortcut Preview</title>
+-  <link rel="stylesheet" href="../vendor/preview-shortcut/9ba2ef13/main.css">
++  <link rel="stylesheet" href="../vendor/preview-shortcut/a5c9adf8/main.css">
+   <link rel="stylesheet" href="./preview.css">
+   <script type="module" src="./preview.js"></script>
+ </head>
+diff --git a/assets/shortcut-preview/preview.js b/assets/shortcut-preview/preview.js
+index 009806f..07e87e3 100644
+--- a/assets/shortcut-preview/preview.js
++++ b/assets/shortcut-preview/preview.js
+@@ -1,4 +1,4 @@
+-import {registerActionCatalog, ShortcutPreview} from '../vendor/preview-shortcut/9ba2ef13/main.mjs';
++import {registerActionCatalog, ShortcutPreview} from '../vendor/preview-shortcut/a5c9adf8/main.mjs';
+ 
+ const fileInput = document.querySelector('#shortcut-file');
+ const exampleButton = document.querySelector('#load-example');

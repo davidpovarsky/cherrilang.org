@@ -1,0 +1,35 @@
+{
+  "schema": "cherri-title-website-source-preparation/1",
+  "atUTC": "2026-12-07T19:21:35.014559+00:00",
+  "owner": "agent-9221ee8da3aa4f39bc7365bd8fc1d490",
+  "conversation": "conv-11243ca6bb2d485eacb9f4d7ca21e6a5",
+  "task": "1221245448745058",
+  "base": "8146b77c68a880cdb0337c407e8bc46eb853d4e0",
+  "tree": "ac8962710b125b1936e4a5458f824e5511883ddc",
+  "source": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source",
+  "branch": "continuous/preview-title-site-11243ca6",
+  "normalLocalObjectFetchOnly": true,
+  "internetSourceDownload": false,
+  "existingCheckoutsExactBeforeAfter": {
+    "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source": {
+      "head": "d2307cdf5e5d3eb1a6aad61dee6c16dc55f6735a",
+      "status": ""
+    },
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source": {
+      "head": "19a9ca09261003f59cd7b350435746ccb3038012",
+      "status": ""
+    },
+    "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/source": {
+      "head": "17ef686b30db5a03ef719dbfc7c8ff5792c83089",
+      "status": ""
+    }
+  },
+  "trackedSourceFiles": 344,
+  "logicalSourceBytes": 43679377,
+  "sourcePinsSHA256": "ff5ce090fcebd00b553b81d0c8fc95cdd6fbc58b814669445bb704b1258b6c68",
+  "runtimeChanged": false,
+  "packageBuild": false,
+  "browserRun": false,
+  "nativeProducer": false,
+  "status": "SOURCE_ONLY_PREPARED"
+}

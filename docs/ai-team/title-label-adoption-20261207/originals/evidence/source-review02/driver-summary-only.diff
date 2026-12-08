@@ -1,0 +1,58 @@
+--- original4324/test_preview_title_labels.mjs
++++ prepared-e68b/test_preview_title_labels.mjs
+@@ -183,8 +183,55 @@
+           documentWidth: document.documentElement.clientWidth,
+           documentScrollWidth: document.documentElement.scrollWidth};
+       }, fixture.expectedCards.map(card => card.index));
++      // Observe the original browser-native summaries separately from the title
++      // direction checks: their dir="auto" English label remains LTR in RTL cards.
++      row.disclosures = await page.evaluate(indices => {
++        const plain = r => ({left: r.left, right: r.right, top: r.top, bottom: r.bottom,
++          width: r.width, height: r.height});
++        return indices.map(index => {
++          const card = document.querySelector('#shortcut-preview .card[data-action-index="' + index + '"]');
++          const disclosures = card?.querySelectorAll('details.sp-app-intent-disclosure') ?? [];
++          if (disclosures.length !== 1) throw new Error('Expected one original disclosure at ' + index);
++          const details = disclosures[0];
++          const summaries = details.querySelectorAll(':scope > summary');
++          if (summaries.length !== 1) throw new Error('Expected one direct native summary at ' + index);
++          const summary = summaries[0], box = summary.getBoundingClientRect();
++          const style = getComputedStyle(summary);
++          const range = document.createRange();
++          range.selectNodeContents(summary);
++          const textRects = [...range.getClientRects()].filter(r => r.width > 0 && r.height > 0).map(plain);
++          const ancestors = [];
++          for (let node = summary; node; node = node.parentElement) {
++            const computed = getComputedStyle(node);
++            ancestors.push({tag: node.tagName, display: computed.display,
++              visibility: computed.visibility, opacity: computed.opacity,
++              contentVisibility: computed.contentVisibility});
++            if (node.id === 'shortcut-preview') break;
++          }
++          return {index, text: summary.textContent, directSummaryCount: summaries.length,
++            closed: !details.open, ownsOriginalCard: summary.closest('[data-action-index]') === card,
++            box: plain(box), card: plain(card.getBoundingClientRect()), textRects,
++            clipped: textRects.filter(r => r.left < box.left - 1 || r.right > box.right + 1 ||
++              r.top < box.top - 1 || r.bottom > box.bottom + 1),
++            hasClientRects: summary.getClientRects().length > 0, display: style.display,
++            direction: style.direction, color: style.color, listStyleType: style.listStyleType,
++            listStylePosition: style.listStylePosition,
++            markerContent: getComputedStyle(summary, '::marker').content, ancestors,
++            visibleThroughAncestors: ancestors.every(a => a.display !== 'none' &&
++              a.visibility !== 'hidden' && a.visibility !== 'collapse' &&
++              Number(a.opacity) > 0 && a.contentVisibility !== 'hidden')};
++        });
++      }, fixture.expectedCards.map(card => card.index));
+       await page.screenshot({path: resolve(output, 'site-title-label-' + spec.family + '-' + spec.width + '-' + spec.direction + '.png'),
+         fullPage: true});
++      assert.deepEqual(row.disclosures.map(d => d.index), fixture.expectedCards.map(card => card.index));
++      assert.ok(row.disclosures.every(d => d.text === 'Action details' && d.directSummaryCount === 1 &&
++        d.closed && d.ownsOriginalCard && d.hasClientRects && d.visibleThroughAncestors &&
++        d.display === 'list-item' && d.listStyleType !== 'none' &&
++        d.box.width > 0 && d.box.height > 0 && d.textRects.length > 0 && d.clipped.length === 0 &&
++        d.box.left >= d.card.left - 1 && d.box.right <= d.card.right + 1 &&
++        d.box.top >= d.card.top - 1 && d.box.bottom <= d.card.bottom + 1),
++      'All original Action details summaries must remain visible and contained');
+       assert.deepEqual(row.geometry.cards, fixture.expectedCards.map(({index, title, labels}) => ({index, title, labels})),
+         'Original canonical action titles and visible parameter labels');
+       assert.equal(row.geometry.previewDirection, spec.direction);

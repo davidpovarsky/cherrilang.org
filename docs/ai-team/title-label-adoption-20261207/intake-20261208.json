@@ -1,0 +1,34 @@
+{
+  "schema": "cherri-preview-title-site-restoration/1",
+  "at": 1796701307.509722,
+  "base": "8146b77c68a880cdb0337c407e8bc46eb853d4e0",
+  "source": "/mnt/development/projects/cherri-release-first-site-56e4fbd8/source",
+  "branch": "release/preview-title-site-56e4fbd8",
+  "sourceFilesCopied": 7,
+  "evidencePinsVerified": 87,
+  "originalCopiesVerified": 86,
+  "allHashChecks": 360,
+  "allOriginalBytesPreserved": true,
+  "unrelatedDirtyZipPins": {
+    "assets/cherri-brand-kit.zip": "a3c64e7e0f94777ba8422de57b5d490721b59f34b9d67da8137c3d4aedc3cabf",
+    "docs/ai-team/evidence/20261121-d9-candidate/originals.zip": "6b0d3a8f35534f87753d99b2514bbf028c59f6d20463369bd51fe3d489239b22",
+    "docs/ai-team/evidence/20261122-d10-s4-generation/d10-s4-generation-originals-20261122.zip": "f94f7ed148617d0b2e1eb5523a23378c0743940df054ae03b742891ac49020b9"
+  },
+  "reusedActualBrowserResults": {
+    "baseline": [
+      "FAIL",
+      "FAIL",
+      "PASS"
+    ],
+    "candidate": [
+      "PASS",
+      "PASS",
+      "PASS"
+    ],
+    "candidateReceiptSHA256": "ed8bd2718cc4fd58e0c89df8226e4b7911ad21245aab206864925a81c8fe2a58"
+  },
+  "newBrowserExecutions": 0,
+  "newBuilds": 0,
+  "rootAcceptance": "PENDING",
+  "publication": false
+}

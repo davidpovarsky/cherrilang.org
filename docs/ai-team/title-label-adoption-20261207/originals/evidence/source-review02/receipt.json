@@ -1,0 +1,58 @@
+{
+  "schema": "cherri-title-site-source-preparation/2",
+  "atUTC": "2026-12-07T20:17:35.299481+00:00",
+  "status": "PREPARED_PENDING_ROOT_SOURCE_REVIEW",
+  "source": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source",
+  "head": "8146b77c68a880cdb0337c407e8bc46eb853d4e0",
+  "branch": "continuous/preview-title-site-11243ca6",
+  "originalDriverSHA256": "4324e44a731e8dce33d141a5cfc1ece433a9f7ed8b99123186ff2d5ba2ac6dd2",
+  "driverSHA256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2",
+  "additiveLines": 47,
+  "reverseOriginalExact": true,
+  "allOldDriverBytesAndAssertionsPreserved": true,
+  "sourceFilesBefore": 349,
+  "changedOnlyFromPreviousProposal": [
+    "assets/vendor/preview-shortcut/a5c9adf8/provenance.json",
+    "scripts/test_preview_title_labels.mjs"
+  ],
+  "newProvenanceSHA256": "70afbfecda26c9f0f74d9db62913aeabaa2414e6f2e6bc21a87d6a9fead156ce",
+  "componentRootReviewSHA256": "49238b56a4d412e5e9e981f23ec5ac55cb49ab1c4607e6218929c063646ada16",
+  "componentDelivery": "6bf4919db61cdd0c6001483c159e5554bf24328b",
+  "componentDraftPR": "https://github.com/davidpovarsky/preview-shortcut/pull/40",
+  "siteDriverSourceReview": "PENDING_ROOT",
+  "browserInvocations": 0,
+  "packageBuilds": 0,
+  "compilerInvocations": 0,
+  "nativeInvocations": 0,
+  "publication": false,
+  "files": {
+    "component-root-acceptance.original.json": {
+      "bytes": 1779,
+      "sha256": "49238b56a4d412e5e9e981f23ec5ac55cb49ab1c4607e6218929c063646ada16"
+    },
+    "driver-before.original.mjs": {
+      "bytes": 15903,
+      "sha256": "4324e44a731e8dce33d141a5cfc1ece433a9f7ed8b99123186ff2d5ba2ac6dd2"
+    },
+    "driver-summary-only.diff": {
+      "bytes": 4242,
+      "sha256": "900c37c422051b99253b319acbc76d13e7fdfe2071d1fca7750fd75f27acbf87"
+    },
+    "provenance-before.original.json": {
+      "bytes": 1720,
+      "sha256": "3ea109e83b6e63a29535af533512a082b3c4b91a8f4bce9beef7d130a9f073c2"
+    },
+    "provenance.diff": {
+      "bytes": 1646,
+      "sha256": "32121439fa3338a674cd9e1245458c2011e4cbee01a789a2c75d313c83f79670"
+    },
+    "source-after.original.json": {
+      "bytes": 48353,
+      "sha256": "aff7c68a0b6b147be3467432f2495b847f72fd0a8644b7b9b1722cfda2d07387"
+    },
+    "source-before.original.json": {
+      "bytes": 48353,
+      "sha256": "0f4332cbc1aa9e0eb36c38f905a109cb08c94105965a8516bb141b8c8b514566"
+    }
+  }
+}

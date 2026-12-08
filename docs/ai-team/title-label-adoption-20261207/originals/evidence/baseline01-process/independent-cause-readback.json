@@ -1,0 +1,20 @@
+{
+  "atUTC": "2026-12-07T20:27:22.360774+00:00",
+  "status": "EXPECTED_BASELINE_TITLE_LABEL_CLIPPING_ONLY",
+  "processReceiptSHA256": "caf3ee003200a30c56ddd76e891355dae4fad5ab374a1e2036b8b80a15c75846",
+  "browserResultSHA256": "ea624c11ff487fe91b277dd90e40280ea78fbe4579d06fd03a9da353d420ae0a",
+  "summaryCounts": [
+    7,
+    7,
+    4
+  ],
+  "all18SummariesPass": true,
+  "pageErrors": 0,
+  "consoleErrors": 0,
+  "allResponses200": true,
+  "sourceAndInputsUnchanged": true,
+  "conditionalCandidateWithinRootAllocation": true,
+  "producerScan": [],
+  "diskFreeBytes": 49037701120,
+  "memoryAvailableBytes": 9461510144
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS_COMPONENT_SOURCE_AND_ACTUAL_BROWSER_SCOPE",
+  "atUTC": "2026-12-07T20:07:31.517632+00:00",
+  "reviewer": "agent-9fa04e096836498dacd4766a1cd25f94",
+  "implementation": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "delivery": "17ef686b30db5a03ef719dbfc7c8ff5792c83089",
+  "custodyReceiptSHA256": "a3611ce91cf0ead210b22bedfb971d817df454ddde9716a08840d12b744ac318",
+  "priorVisualHoldSHA256": "62fceba1fc2d619cd7e6e086479f21e056d1a0d9ed1c09639ed2e4abee3958d8",
+  "diagnosisReceiptSHA256": "e28dd6086f60e5c9da13586aaae66967a06ef5846df5d36794ca4610ea1e7692",
+  "rootReadOriginalDecoderInFull": true,
+  "rootIndependentOriginalPixelReadback": {
+    "regions": 7,
+    "rgbBytesEach": 21600,
+    "nonblankDarkPixelsEach": 297,
+    "fullRGBEquality": true,
+    "originalPNGHashesUnchanged": true,
+    "geometryBound": true
+  },
+  "visualDisposition": "The initial blank-summary visual impression is contradicted by actual identical nonblank original pixel bytes. Root corrects that observation; no product/CSS/paint regression established. Preserve original HOLD and diagnostic failures as history.",
+  "baselineBrowserCases": "2FAIL1PASS for title clipping",
+  "candidateBrowserCases": "3PASS for all7 titles15parameter labels in320LTR/320RTL/390RTL",
+  "packageSHA256": "83092970543251251e1d425b380bc48747934792b29b125e74124cd91e787be9",
+  "tarMembers": 102,
+  "unchangedTarMembers": 101,
+  "changedTarMember": "package/dist/main.css",
+  "cssAddedBytes": 93,
+  "jsUnchanged": true,
+  "protectedPureSourceUnchanged": true,
+  "newBrowserOrBuildInvocations": 0,
+  "websitePublication": "NOT_YET_FOR_THIS_TITLE_CHANGE",
+  "next": "Normal source publication and separately reviewed same3 NEW website consumer cases; no component browser replay or CSS repair required."
+}

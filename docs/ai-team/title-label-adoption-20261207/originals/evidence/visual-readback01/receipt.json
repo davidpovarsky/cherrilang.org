@@ -1,0 +1,35 @@
+{
+  "schema": "cherri-title-site-original-image-readback/1",
+  "atUTC": "2026-12-07T20:38:17.465437+00:00",
+  "reviewer": "agent-9221ee8da3aa4f39bc7365bd8fc1d490",
+  "candidateScreenshots": [
+    {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-shortcuts-320-ltr.png",
+      "bytes": 159404,
+      "sha256": "3e1c9928ced03c8bd8b1c8e68f6969f3e20537663a48a52b6ed138a8d57cded0",
+      "observation": "Viewed original MCP image: seven action titles are readable; Add Shortcut to Home Screen wraps onto two lines. All ordinary parameter labels are complete, including wrapped name and attribute; all seven Action details summaries and triangular markers appear visible."
+    },
+    {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-shortcuts-320-rtl.png",
+      "bytes": 159211,
+      "sha256": "844ee586ab9a5add71134af1909e58407f0b90c37150d9c10ae3de037862b9e1",
+      "observation": "Viewed original MCP image: seven titles and the parameter labels are readable in the RTL cards, but the media rendering depicts blank summary rows. This contradictory image-render interpretation is retained; original PNG regions were then decoded read-only and each of the seven equals the visibly readable LTR region byte-for-byte."
+    },
+    {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01/site-title-label-voice-390-rtl.png",
+      "bytes": 123974,
+      "sha256": "22d7cd4b9b4cd9056a7fe8f44c29d5a30bc0a539f166500543f0462f9f3c69bf",
+      "observation": "Viewed original MCP image: four Voice action titles and folder/recording/folders/recordings labels are readable; folder wraps to retain every character, native input token remains visible, and all four Action details summaries and markers appear visible."
+    }
+  ],
+  "pixelReceipt": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/summary-pixel-readback01/pixels.original.json",
+    "sha256": "457cd259df0564be86666e39fe35629d2cf557bd505c047bf358fdd6fe585fc8"
+  },
+  "resolution": "Candidate title and parameter rendering is readable in all three original images. Initial candidate RTL summary impression contradicts the original PNG bytes: all seven geometry-bound regions match the visibly readable LTR originals exactly, contain text and marker ink, and the actual browser independently passed all native summary geometry/visibility controls. No missing-summary product defect is established.",
+  "baselinePixelLimit": "Four baseline RTL summary regions match candidate exactly; three differ. All contain 297 dark pixels. No blanket baseline/candidate pixel identity or new paint-timing cause is claimed.",
+  "imageEdits": 0,
+  "browserReruns": 0,
+  "websitePublication": false,
+  "rootIndependentAcceptance": "PENDING"
+}

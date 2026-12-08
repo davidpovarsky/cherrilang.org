@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "job": {
+    "id": "job_30438ab9f0d1",
+    "type": "job_result",
+    "source": "exec@host_d9371d7904a92eba",
+    "severity": "warning",
+    "tool": "exec",
+    "host": "host_d9371d7904a92eba",
+    "status": "failed",
+    "exit_code": 1,
+    "created_at": 1796675118.2163475,
+    "started_at": "2026-12-07T20:25:18.245542+00:00",
+    "finished_at": "2026-12-07T20:25:26.788099+00:00",
+    "duration_s": 8.54,
+    "error": null,
+    "output_truncated": false,
+    "timeout_s": 120,
+    "read": true,
+    "notified": {
+      "telegram": null,
+      "resend": null
+    },
+    "notify_spec": {},
+    "output": "{\"phase\": \"baseline01\", \"processStatus\": \"EXIT_NONZERO\", \"exitCode\": 1, \"elapsedSeconds\": 4.357617732952349, \"peakRSSBytes\": 161431552, \"browserStatus\": \"FAIL\", \"cases\": [{\"name\": \"title-label/site-shortcuts-320-ltr\", \"status\": \"FAIL\", \"error\": \"AssertionError [ERR_ASSERTION]: Visible action title/parameter label text clipped: [{\\\"kind\\\":\\\"label\\\",\\\"index\\\":0,\\\"text\\\":\\\"name\\\",\\\"rect\\\":{\\\"left\\\":44,\\\"right\\\":84.8125,\\\"top\\\":1469.1875,\\\"bottom\\\":1485.1875,\\\"width\\\":40.8125,\\\"height\\\":16}},{\\\"kind\\\":\\\"title\\\",\\\"index\\\":1,\\\"text\\\":\\\"Add Shortcut to Home Screen\\\",\\\"rect\\\":{\\\"left\\\":71.1875,\\\"right\\\":312.3125,\\\"top\\\":1582.234375,\\\"bottom\\\":1598.234375,\\\"width\\\":241.125,\\\"height\\\":16}}]\\n\\n2 !== 0\\n\\n    at file:///mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs:246:14\", \"summaryCount\": 7}, {\"name\": \"title-label/site-shortcuts-320-rtl\", \"status\": \"FAIL\", \"error\": \"AssertionError [ERR_ASSERTION]: Visible action title/parameter label text clipped: [{\\\"kind\\\":\\\"label\\\",\\\"index\\\":0,\\\"text\\\":\\\"name\\\",\\\"rect\\\":{\\\"left\\\":235.1875,\\\"right\\\":276,\\\"top\\\":1469.1875,\\\"bottom\\\":1485.1875,\\\"width\\\":40.8125,\\\"height\\\":16}},{\\\"kind\\\":\\\"title\\\",\\\"index\\\":1,\\\"text\\\":\\\"Add Shortcut to Home Screen\\\",\\\"rect\\\":{\\\"left\\\":10.875,\\\"right\\\":252,\\\"top\\\":1582.234375,\\\"bottom\\\":1598.234375,\\\"width\\\":241.125,\\\"height\\\":16}}]\\n\\n2 !== 0\\n\\n    at file:///mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs:246:14\", \"summaryCount\": 7}, {\"name\": \"title-label/site-voice-folder-labels-390-rtl\", \"status\": \"PASS\", \"error\": null, \"summaryCount\": 4}], \"sourceAndInputsUnchanged\": true, \"receipt\": \"/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/baseline01-process/receipt.original.json\", \"sha256\": \"caf3ee003200a30c56ddd76e891355dae4fad5ab374a1e2036b8b80a15c75846\"}"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "acceptedOldBrowserCasesReplayed": 0,
+  "admission": {
+    "allocation": "Execute only after root's explicit allocation for this exact frozen plan; three NEW website cases only.",
+    "assignedCPUs": [
+      0,
+      1
+    ],
+    "atUTC": "2026-12-07T20:27:39.364386+00:00",
+    "childSeconds": 60,
+    "cleanupSeconds": 5,
+    "diskFreeBytes": 49002672128,
+    "evidenceLimitBytes": 67108864,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 9346449408,
+    "phase": "candidate01",
+    "preservedDiskFloorBytes": 1073741824,
+    "rssLimitBytes": 1073741824,
+    "wholeSeconds": 90
+  },
+  "atUTC": "2026-12-07T20:27:44.402528+00:00",
+  "browserResultSHA256": "9f75e856295c877fc256406b395f69ee1e41c7830dc8aa87615721d4c1cc40d9",
+  "browserStatus": "PASS",
+  "cases": [
+    {
+      "error": null,
+      "name": "title-label/site-shortcuts-320-ltr",
+      "status": "PASS",
+      "summaryCount": 7
+    },
+    {
+      "error": null,
+      "name": "title-label/site-shortcuts-320-rtl",
+      "status": "PASS",
+      "summaryCount": 7
+    },
+    {
+      "error": null,
+      "name": "title-label/site-voice-folder-labels-390-rtl",
+      "status": "PASS",
+      "summaryCount": 4
+    }
+  ],
+  "compilerInvocations": 0,
+  "controllerSHA256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa",
+  "driverSHA256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2",
+  "externalFileCount": 9,
+  "nativeInvocations": 0,
+  "ownership": {
+    "peakRSSBytes": 160710656,
+    "pid": 2249079,
+    "samples": 55,
+    "startTicks": 61474614
+  },
+  "packageBuilds": 0,
+  "phase": "candidate01",
+  "planSHA256": "bcbe730db96855d92222c472220ec527ced27d15aa8604270d291247b27f4bd0",
+  "process": {
+    "argv": [
+      "taskset",
+      "-c",
+      "0,1",
+      "node",
+      "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 60,
+    "effectiveCommandSeconds": 60.00001358706504,
+    "elapsedSeconds": 3.775744113023393,
+    "error": null,
+    "exitCode": 0,
+    "finishedAt": "2026-12-07T20:27:43.150349+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "browser",
+    "ownerElapsedSeconds": 3.775855720974505,
+    "pgid": 2249079,
+    "pid": 2249079,
+    "sid": 2249079,
+    "startedAt": "2026-12-07T20:27:39.374876+00:00",
+    "status": "PASS",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 398,
+      "complete": true,
+      "sha256": "ecafebcacc04060a042fe5f6f21623be51343d5367f2097547c1a4093ccd87fc"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 90
+  },
+  "publication": false,
+  "schema": "cherri-title-site-browser-process/1",
+  "source": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source",
+  "sourceAndInputsUnchanged": true,
+  "sourceFileCounts": {
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source": 344,
+    "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source": 349
+  },
+  "sourceHead": "8146b77c68a880cdb0337c407e8bc46eb853d4e0",
+  "sourceStatus": " M assets/shortcut-preview/index.html\n M assets/shortcut-preview/preview.js\n?? assets/vendor/preview-shortcut/a5c9adf8/LICENSE\n?? assets/vendor/preview-shortcut/a5c9adf8/main.css\n?? assets/vendor/preview-shortcut/a5c9adf8/main.mjs\n?? assets/vendor/preview-shortcut/a5c9adf8/provenance.json\n?? scripts/test_preview_title_labels.mjs\n"
+}

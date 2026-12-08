@@ -1,0 +1,18 @@
+{
+  "allocation": "Execute only after root's explicit allocation for this exact frozen plan; three NEW website cases only.",
+  "assignedCPUs": [
+    0,
+    1
+  ],
+  "atUTC": "2026-12-07T20:27:39.364386+00:00",
+  "childSeconds": 60,
+  "cleanupSeconds": 5,
+  "diskFreeBytes": 49002672128,
+  "evidenceLimitBytes": 67108864,
+  "finalReserveSeconds": 10,
+  "memoryAvailableBytes": 9346449408,
+  "phase": "candidate01",
+  "preservedDiskFloorBytes": 1073741824,
+  "rssLimitBytes": 1073741824,
+  "wholeSeconds": 90
+}

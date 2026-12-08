@@ -1,0 +1,12 @@
+worktree /mnt/development/projects/cherrilang-final-consumer674-docs-af233cf2
+HEAD 5da5aeba6f7137f7a315f23afb5ee8f05bf92af8
+detached
+
+worktree /mnt/development/projects/cherri-continuous-preview-descriptor-site-11243ca6/source
+HEAD d74a299fc76e08c19d116867af1055aa30aa8e9d
+branch refs/heads/continuous/preview-descriptor-site-11243ca6
+
+worktree /mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/source
+HEAD d2307cdf5e5d3eb1a6aad61dee6c16dc55f6735a
+branch refs/heads/continuous/preview-header-site-11243ca6
+

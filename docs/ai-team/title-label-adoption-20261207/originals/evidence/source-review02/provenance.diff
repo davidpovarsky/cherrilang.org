@@ -1,0 +1,21 @@
+--- pending/provenance.json
++++ accepted-component/provenance.json
+@@ -2,7 +2,7 @@
+   "schema": "cherri-preview-vendored-package/1",
+   "repository": "https://github.com/davidpovarsky/preview-shortcut",
+   "sourceCommit": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+-  "deliveryCommit": "17ef686b30db5a03ef719dbfc7c8ff5792c83089",
++  "deliveryCommit": "6bf4919db61cdd0c6001483c159e5554bf24328b",
+   "packageSHA256": "83092970543251251e1d425b380bc48747934792b29b125e74124cd91e787be9",
+   "files": {
+     "main.mjs": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+@@ -24,6 +24,7 @@
+     "onlyRuntimeDifference": "93 added minified CSS bytes; existing declarations preserved."
+   },
+   "componentQualificationSHA256": "85cc51e6db02fdad2ce5ab9a214657ffd7eb7b18765e0517f4042bfbf815e4da",
+-  "independentReviewStatus": "PENDING_ROOT_COMPONENT_PROOF_REVIEW",
+-  "qualification": "Source-only website adoption proposal. Original shared component three-case evidence remains source-bound; independent root component intake and all website layout cases are pending. No browser, package rebuild, native or publication acceptance is claimed."
++  "independentReviewStatus": "PASS_COMPONENT_SOURCE_AND_ACTUAL_BROWSER_SCOPE",
++  "qualification": "The shared component source, original three-case browser evidence and package were independently accepted by root. This website adoption and its three new title, label and native-summary cases are prepared for source review and have not run. No website or publication acceptance is claimed.",
++  "independentReviewSHA256": "49238b56a4d412e5e9e981f23ec5ac55cb49ab1c4607e6218929c063646ada16"
+ }

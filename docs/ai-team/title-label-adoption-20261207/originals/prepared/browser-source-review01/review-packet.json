@@ -1,0 +1,79 @@
+{
+  "schema": "cherri-title-site-browser-source-review/1",
+  "atUTC": "2026-12-07T20:19:17.229630+00:00",
+  "status": "PENDING_ROOT_FULL_DRIVER_AND_CONTROLLER_REVIEW",
+  "source": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source",
+  "base": "8146b77c68a880cdb0337c407e8bc46eb853d4e0",
+  "driver": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs",
+    "bytes": 19355,
+    "sha256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2"
+  },
+  "controller": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/browser-controller.py",
+    "bytes": 10284,
+    "sha256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa",
+    "astParse": true
+  },
+  "originalDriverSHA256": "4324e44a731e8dce33d141a5cfc1ece433a9f7ed8b99123186ff2d5ba2ac6dd2",
+  "additiveSummaryLines": 47,
+  "originalDriverReverseExact": true,
+  "componentAcceptanceSHA256": "49238b56a4d412e5e9e981f23ec5ac55cb49ab1c4607e6218929c063646ada16",
+  "sourcePreparationReceipt": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/source-review02/receipt.json",
+    "sha256": "cec465e43cad798aea034c929d0ffadc4fa55706cc64be23533973b09e07b4ff"
+  },
+  "plans": {
+    "baseline01": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/baseline01-plan.json",
+      "bytes": 103854,
+      "sha256": "121fa94052a7bd01930cecd879f9a9abfb625e26498978e4c7c76bb19bd189f7"
+    },
+    "candidate01": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/browser-source-review01/candidate01-plan.json",
+      "bytes": 103866,
+      "sha256": "bcbe730db96855d92222c472220ec527ced27d15aa8604270d291247b27f4bd0"
+    }
+  },
+  "sourceFileCounts": {
+    "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source": 344,
+    "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source": 349
+  },
+  "packageRebuilds": 0,
+  "browserInvocations": 0,
+  "compilerInvocations": 0,
+  "nativeInvocations": 0,
+  "websitePublication": false,
+  "originalDriverAndResultsPreserved": true,
+  "actualAllocationRequired": true,
+  "files": {
+    "baseline01-plan.json": {
+      "bytes": 103854,
+      "sha256": "121fa94052a7bd01930cecd879f9a9abfb625e26498978e4c7c76bb19bd189f7"
+    },
+    "browser-controller.py": {
+      "bytes": 10284,
+      "sha256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa"
+    },
+    "candidate01-plan.json": {
+      "bytes": 103866,
+      "sha256": "bcbe730db96855d92222c472220ec527ced27d15aa8604270d291247b27f4bd0"
+    },
+    "driver.full.mjs": {
+      "bytes": 19355,
+      "sha256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2"
+    },
+    "imports-only.diff": {
+      "bytes": 1370,
+      "sha256": "f53ddc16e43263ee1f99253a07b5b746011c66ca6dc35d2d1c5997a00933bd81"
+    },
+    "provenance.current.json": {
+      "bytes": 1862,
+      "sha256": "70afbfecda26c9f0f74d9db62913aeabaa2414e6f2e6bc21a87d6a9fead156ce"
+    },
+    "summary-only.diff": {
+      "bytes": 4242,
+      "sha256": "900c37c422051b99253b319acbc76d13e7fdfe2071d1fca7750fd75f27acbf87"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/seal-site-proof01.py", line 18, in <module>
+    assert baseline_record['process']['status']=='FAIL' and baseline_record['process']['exitCode']==1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

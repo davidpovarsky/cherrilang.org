@@ -1,0 +1,19 @@
+{
+  "atUTC": "2026-12-07T20:25:05.987011+00:00",
+  "uid": 999,
+  "rootSourceReviewSHA256": "8e3f58fb509f42ec4e39450f14c8c9c75afd6d7f06ac5ace7eba2780d5b4b20f",
+  "rootAllocation": "One baseline121fa/controller2e84; candidatebcbe only if baseline failures are expected clipping and all summaries/guards intact. Received in active collaboration.",
+  "diskFreeBytes": 51518271488,
+  "memoryAvailableBytes": 9417048064,
+  "cpus": [
+    0,
+    1
+  ],
+  "rssLimitBytes": 1073741824,
+  "evidenceLimitBytes": 67108864,
+  "diskFloorBytes": 1073741824,
+  "observedRelevantProducers": [],
+  "unreadableCandidatePIDs": [],
+  "conflicts": [],
+  "noClaimAboutInaccessibleProcesses": true
+}

@@ -148,3 +148,9 @@ Older completed/superseded items that still have historical value.
 
 - Adopt the independently accepted PR39 package from source 9ba2ef13 / delivery 8263c8a1, preserving all prior immutable assets and the 674-entry catalog. Only the shared header CSS changes; the actual module bytes remain exact.
 - The same new website driver observed three original clipping failures and three candidate passes on clean source 5c7cb175. All three candidate screenshots were reviewed. Original eight consumer and three descriptor drivers remain byte-identical and were not rerun. Preserve the first zero-case missing-browser failure, exact one-time browser restoration and all original process/geometry evidence in the [source-bound proof](docs/ai-team/preview-header-site-20261207/README.md). Independent integration, required CI and actual publication remain separate.
+
+
+## 2026-12-08 — Preserved title and label adoption
+
+- Restore the previously qualified website title/label package in an isolated branch from published `8146b77c`. All seven source additions/changes, 87 evidence pins and 86 original evidence copies match the December 7 packet. The original two clipping failures and three candidate passes remain scoped to their tested source; no browser or package producer was repeated.
+- Preserve the two runtime import changes, exact JavaScript/license, 717 catalog, original drivers and all historical failures. The previous source workspace and its unrelated modified ZIP files remain untouched. [Original results and the source intake](docs/ai-team/title-label-adoption-20261207/README.md) are retained for root integration and required publication gates. Compiler 719 documentation is a separate source branch; this title-only change does not claim that catalog update or site publication.

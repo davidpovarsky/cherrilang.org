@@ -1,0 +1,46 @@
+{
+  "status": "PASS_FULL_NEW_WEBSITE_DRIVER_AND_CONTROLLER_SOURCE_REVIEW",
+  "atUTC": "2026-12-07T20:24:01.808351+00:00",
+  "packetSHA256": "7a617a3c54870891e81d85965b703e4177f9e57e5d0bb7272ba522d9ff895e5a",
+  "driverSHA256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2",
+  "controllerSHA256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa",
+  "rootReadEntireDriverLines": 286,
+  "rootReadEntireController": true,
+  "plans": {
+    "baseline01": {
+      "sha256": "121fa94052a7bd01930cecd879f9a9abfb625e26498978e4c7c76bb19bd189f7",
+      "sourceFiles": {
+        "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source": 344,
+        "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source": 349
+      },
+      "externalFiles": 9,
+      "controllerSHA256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa"
+    },
+    "candidate01": {
+      "sha256": "bcbe730db96855d92222c472220ec527ced27d15aa8604270d291247b27f4bd0",
+      "sourceFiles": {
+        "/mnt/development/projects/cherri-continuous-docs717-11243ca6/source": 344,
+        "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source": 349
+      },
+      "externalFiles": 9,
+      "controllerSHA256": "2e84f029ac9792b54155efc2928fb3b601f9ea97f23a91b40ef206eb10872cfa"
+    }
+  },
+  "componentAcceptance": "49238b56a4d412e5e9e981f23ec5ac55cb49ab1c4607e6218929c063646ada16",
+  "scope": "3newwebsitecases; originalruntimeJS/catalog/old17cases untouched; authentic page upload/resources, titles/labels, native details ownership/visibility and before-afterpins",
+  "allocation": "one baseline then inspect original cause; one candidate only if baseline failure is expected title/label clipping; unexpected failure stops for causal review",
+  "bounds": {
+    "childSeconds": 60,
+    "wholeSeconds": 90,
+    "cleanupSeconds": 5,
+    "finalReserveSeconds": 10,
+    "CPUs": [
+      0,
+      1
+    ],
+    "RSSBytes": 1073741824,
+    "evidenceBytes": 67108864
+  },
+  "browserInvokedByReview": false,
+  "publication": false
+}

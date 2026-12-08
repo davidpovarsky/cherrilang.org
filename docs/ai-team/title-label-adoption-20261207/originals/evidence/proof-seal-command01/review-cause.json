@@ -1,0 +1,10 @@
+{
+  "scope": "Proof assembly only",
+  "originalSealerSHA256": "a1ad1677fdec0fb720f6d2ebc0f72077adef72feeb82c007ad19b0a7d761b0b5",
+  "observedOriginalProcessStatus": "EXIT_NONZERO",
+  "observedOriginalBrowserStatus": "FAIL",
+  "observedOriginalExitCode": 1,
+  "incorrectReviewerAssumption": "Expected FAIL as the owned-process status; actual helper uses EXIT_NONZERO for exit 1.",
+  "correction": "Match original process EXIT_NONZERO and independently require original browser FAIL and exit 1. No browser/source/fixture/result changed or rerun.",
+  "proofDirectoryExistedAtFailure": false
+}

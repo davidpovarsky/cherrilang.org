@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "job": {
+    "id": "job_a72ad4d7a4d0",
+    "type": "job_result",
+    "source": "exec@host_d9371d7904a92eba",
+    "severity": "info",
+    "tool": "exec",
+    "host": "host_d9371d7904a92eba",
+    "status": "succeeded",
+    "exit_code": 0,
+    "created_at": 1796675257.180219,
+    "started_at": "2026-12-07T20:27:37.206664+00:00",
+    "finished_at": "2026-12-07T20:27:44.419686+00:00",
+    "duration_s": 7.21,
+    "error": null,
+    "output_truncated": false,
+    "timeout_s": 120,
+    "read": true,
+    "notified": {
+      "telegram": null,
+      "resend": null
+    },
+    "notify_spec": {},
+    "output": "{\"phase\": \"candidate01\", \"processStatus\": \"PASS\", \"exitCode\": 0, \"elapsedSeconds\": 3.775744113023393, \"peakRSSBytes\": 160710656, \"browserStatus\": \"PASS\", \"cases\": [{\"name\": \"title-label/site-shortcuts-320-ltr\", \"status\": \"PASS\", \"error\": null, \"summaryCount\": 7}, {\"name\": \"title-label/site-shortcuts-320-rtl\", \"status\": \"PASS\", \"error\": null, \"summaryCount\": 7}, {\"name\": \"title-label/site-voice-folder-labels-390-rtl\", \"status\": \"PASS\", \"error\": null, \"summaryCount\": 4}], \"sourceAndInputsUnchanged\": true, \"receipt\": \"/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/evidence/candidate01-process/receipt.original.json\", \"sha256\": \"ed8bd2718cc4fd58e0c89df8226e4b7911ad21245aab206864925a81c8fe2a58\"}"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "scope": "Review assembly only; no product or browser execution",
+  "operation": "JSON.parse on a truncated, oversized sentinel script stdout containing two complete geometry reports",
+  "error": "SyntaxError: Unexpected end of JSON input",
+  "resolution": "Read only compact selected fields from the same retained original files; no source/test/PNG mutation or runtime replay."
+}

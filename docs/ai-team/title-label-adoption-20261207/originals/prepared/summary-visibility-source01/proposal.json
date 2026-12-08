@@ -1,0 +1,72 @@
+{
+  "schema": "cherri-title-site-summary-visibility-source-proposal/1",
+  "atUTC": "2026-12-07T20:06:25.818369+00:00",
+  "status": "SOURCE_PROPOSAL_NOT_APPLIED_OR_EXECUTED",
+  "existingProposalSHA256": "319246a145e10d78c37d9af000f506c2cee9f3fc08c50e756f1e40965eedeb8a",
+  "originalDriver": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/test_preview_title_labels.mjs",
+    "bytes": 15903,
+    "sha256": "4324e44a731e8dce33d141a5cfc1ece433a9f7ed8b99123186ff2d5ba2ac6dd2"
+  },
+  "proposedDriver": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/summary-visibility-source01/test_preview_title_labels_with_summaries.mjs",
+    "bytes": 19355,
+    "sha256": "e68b5edc61626ca6119e05e121f5c72dd7da0ce18d2ec2b28453fde256144cc2"
+  },
+  "diff": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/prepared/summary-visibility-source01/summary-only.diff",
+    "bytes": 4237,
+    "sha256": "050f2d74a17818b1b6aa03971d8666a2ea9dabaaf41e1901f9e6fbadcb9a3ccd"
+  },
+  "originalFixtures": [
+    {
+      "name": "shortcuts",
+      "original": {
+        "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/fixtures/preview-catalog-shortcuts.shortcut",
+        "bytes": 8075,
+        "sha256": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a"
+      },
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expectedSummaries": 7
+    },
+    {
+      "name": "voice",
+      "original": {
+        "path": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source/scripts/fixtures/preview-catalog717/voice/legacy.shortcut",
+        "bytes": 4827,
+        "sha256": "e22741dab46745feeffb1c80149182a8f3c1d46b65faafee57495a7fc446aa2f"
+      },
+      "indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "expectedSummaries": 4
+    }
+  ],
+  "checks": {
+    "exactAdditiveReverse": true,
+    "allOriginalCasesAndAssertionsUnchanged": true,
+    "noNewBrowserCases": true,
+    "rawWorkflowUnchanged": true,
+    "summaryTextAndNativeOwnership": true,
+    "computedVisibilityAndMarkerStyle": true,
+    "textRangeAndCardContainment": true,
+    "autoSummaryDirectionSeparateFromRTLTitleAssertions": true,
+    "syntaxOnlyExitCode": 0
+  },
+  "scope": "Adds observation to the three future website cases if root chooses; does not rerun any historical component/browser proof. This is coverage preparation, not a CSS fix or response to a proven product regression.",
+  "browserInvocations": 0,
+  "productionMutations": 0,
+  "frozenSiteSourceChanged": false,
+  "rootDecisionPending": true
+}

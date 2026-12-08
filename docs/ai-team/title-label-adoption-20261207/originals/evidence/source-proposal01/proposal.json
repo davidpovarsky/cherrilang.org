@@ -1,0 +1,90 @@
+{
+  "schema": "cherri-title-website-source-adoption-proposal/1",
+  "atUTC": "2026-12-07T19:27:50.828624+00:00",
+  "owner": "agent-9221ee8da3aa4f39bc7365bd8fc1d490",
+  "conversation": "conv-11243ca6bb2d485eacb9f4d7ca21e6a5",
+  "task": "1221245448745058",
+  "source": "/mnt/development/projects/cherri-continuous-preview-title-site-11243ca6/source",
+  "branch": "continuous/preview-title-site-11243ca6",
+  "base": "8146b77c68a880cdb0337c407e8bc46eb853d4e0",
+  "baseTree": "ac8962710b125b1936e4a5458f824e5511883ddc",
+  "packagePath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/preview-shortcut-1.3.4.tgz",
+  "packageSHA256": "83092970543251251e1d425b380bc48747934792b29b125e74124cd91e787be9",
+  "packageMemberCount": 102,
+  "runtimeFiles": [
+    {
+      "path": "assets/vendor/preview-shortcut/a5c9adf8/main.mjs",
+      "member": "package/dist/main.mjs",
+      "bytes": 1064428,
+      "sha256": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+      "priorBytes": 1064428,
+      "priorSHA256": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415",
+      "identicalToCurrentPublicRuntime": true
+    },
+    {
+      "path": "assets/vendor/preview-shortcut/a5c9adf8/main.css",
+      "member": "package/dist/main.css",
+      "bytes": 2785560,
+      "sha256": "4956d69c4841ca160fd0842986e01024026b0b722749e3c64f6c7492ee0f24ec",
+      "priorBytes": 2785467,
+      "priorSHA256": "c4901b220979857aa96dfa7790fb1e885ab785ce5aabe4728548ca010099e836",
+      "identicalToCurrentPublicRuntime": false
+    },
+    {
+      "path": "assets/vendor/preview-shortcut/a5c9adf8/LICENSE",
+      "member": "package/LICENSE",
+      "bytes": 1070,
+      "sha256": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+      "priorBytes": 1070,
+      "priorSHA256": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+      "identicalToCurrentPublicRuntime": true
+    }
+  ],
+  "sourceAncestryVerified": [
+    "9ba2ef136756ed0978630e9de0bbcc28202aff78",
+    "8263c8a1c8fefda431218a6ed88050d85849af79",
+    "a5c9adf83eab7cee05166ac80f4a9108a5a76241"
+  ],
+  "oldRuntimeImports": [
+    {
+      "path": "assets/shortcut-preview/index.html",
+      "beforeSHA256": "a038217019d5231d156ffd77dda298972261bf3d8d6011790237e007cfac96d7",
+      "afterSHA256": "da4320e852dfc166d329cd8334d5f911bd4653ca8cf1a19efbf90b5a2a1831c8",
+      "inverseExact": true
+    },
+    {
+      "path": "assets/shortcut-preview/preview.js",
+      "beforeSHA256": "ae3548b7546ec5c0f140c74e4c70a9f9f3734004866069918e2d233da71eebbf",
+      "afterSHA256": "72b95a85e6b8fec017c72c9bb48fe7d90801a7d15dd2319dfac6051875605f1a",
+      "inverseExact": true
+    }
+  ],
+  "original344SourceFiles": {
+    "unchanged": 342,
+    "changedOnly": [
+      "assets/shortcut-preview/index.html",
+      "assets/shortcut-preview/preview.js"
+    ]
+  },
+  "all717CatalogAndSampleAndPriorFixturesAndFourOldBrowserDriversExact": true,
+  "newDriver": {
+    "path": "scripts/test_preview_title_labels.mjs",
+    "bytes": 15903,
+    "sha256": "4324e44a731e8dce33d141a5cfc1ece433a9f7ed8b99123186ff2d5ba2ac6dd2",
+    "parseExitCode": 0,
+    "cases": [
+      "320LTR originalShortcuts7 titles15 labels",
+      "320RTL originalShortcuts7 titles15 labels",
+      "390RTL originalVoice4 native titles4 labels and5 total actions"
+    ],
+    "originalWebsiteCasesReplayed": 0,
+    "browserExecution": "NOT_RUN",
+    "independentComponentReviewRequiredBeforeBrowserLaunch": true
+  },
+  "status": "SOURCE_PROPOSAL_NOT_RUN_AWAITING_COMPONENT_REVIEW_AND_ROOT_ALLOCATION",
+  "packageBuild": false,
+  "compilerProducer": false,
+  "nativeProducer": false,
+  "publication": false,
+  "next": "Root accepts component proof; record actual independentReviewSHA256 in provenance, then allocate original bounded baseline/candidate website cases. Do not fabricate digest or run while review is pending."
+}

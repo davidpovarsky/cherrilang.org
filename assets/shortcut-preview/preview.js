@@ -1,4 +1,4 @@
-import {registerActionCatalog, ShortcutPreview} from '../vendor/preview-shortcut/9ba2ef13/main.mjs';
+import {registerActionCatalog, ShortcutPreview} from '../vendor/preview-shortcut/a5c9adf8/main.mjs';
 
 const fileInput = document.querySelector('#shortcut-file');
 const exampleButton = document.querySelector('#load-example');
