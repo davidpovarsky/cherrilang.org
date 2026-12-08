@@ -1,0 +1,9 @@
+{
+  "originalProducer": "/mnt/development/projects/cherri-continuous-docs717-11243ca6/evidence/sample01/producer.original.py",
+  "originalSHA256": "87e35b77707755a699c08d09698afd396a09cba9b2a605e5091a91ff34397770",
+  "adaptedProducer": "/mnt/development/projects/cherri-release-first-site719-56e4fbd8/prepared/sample719-producer.py",
+  "adaptedSHA256": "e36e48886d247dbc44bea30ad88fe57ae16fb8c347c115d2bad269ad9c8a6a85",
+  "onlyDifference": "ROOT constant relocates owned source/evidence; exact reversal recovers original bytes",
+  "assertionsAndLimitsUnchanged": true,
+  "planSHA256": "861afa7e2c944896189e80916c962ab23031b369903a493d3d567dd9e960d0fb"
+}

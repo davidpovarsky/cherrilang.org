@@ -1,0 +1,16 @@
+{
+  "schema": "cherri-site-canonical-catalog/1",
+  "compilerCommit": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
+  "compilerBinarySHA256": "2a92a9c997f71bf9c6954c46be24564717ef356811235cabd5470d5b17025a54",
+  "catalogSHA256": "2d5925b596ce6dc2c2e3618bbc82083ee8ec552c45068071252fd3e1a996f21c",
+  "count": 719,
+  "origin": "Original --actions-json bytes from compiler-core/linux-cli-receipt.json",
+  "sourceReceiptSHA256": "98320710f4f2f8827b76bc762b044b2cfdafce27fc4d729a27a0ca23be09fcd9",
+  "previousCatalogSHA256": "281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2",
+  "unchangedPreviousRows": 717,
+  "addedActions": [
+    "createJournalEntry",
+    "searchJournalEntries"
+  ],
+  "nativeRuntimeInvocations": 0
+}

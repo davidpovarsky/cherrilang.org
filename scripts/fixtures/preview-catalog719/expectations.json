@@ -1,0 +1,108 @@
+{
+  "schema": "cherri-site-native-catalog719-fixtures/1",
+  "status": "FROZEN_SOURCE_BOUND_EXPECTATIONS",
+  "compilerCommit": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
+  "catalogPath": "assets/vendor/preview-shortcut/compiler-257acc23/catalog.original.json",
+  "catalogSHA256": "2d5925b596ce6dc2c2e3618bbc82083ee8ec552c45068071252fd3e1a996f21c",
+  "fixtureBoundary": "Previously qualified original Journal outputs; no current257 fixture recompilation or native runtime claimed. Current sample is separately compiled by original producer.",
+  "fixtures": {
+    "legacy": {
+      "path": "legacy/original.shortcut",
+      "sha256": "76428ad6f8907adb23074e2e4f301ad043959de3d167e9aabe976c7c045500df",
+      "sourcePath": "legacy/original.cherri",
+      "sourceSHA256": "7f23426ac164d1dcaf6b53050161d582040e500e3af7433c64cb03833f9e4443",
+      "filename": "Journal-legacy.shortcut",
+      "actionCount": 2,
+      "expectedCards": [
+        {
+          "index": 0,
+          "identifier": "com.apple.journal.CreateEntryIntent",
+          "title": "Create Entry",
+          "labels": [
+            "open",
+            "entryBookmark",
+            "entryDate",
+            "location",
+            "locationName",
+            "mediaItems",
+            "message",
+            "title"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "CreateEntryIntent",
+            "BundleIdentifier": "com.apple.journal",
+            "Name": "Journal",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 1,
+          "identifier": "com.apple.journal.SearchEntriesIntent",
+          "title": "Search Entries",
+          "labels": [
+            "criteria"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "SearchEntriesIntent",
+            "BundleIdentifier": "com.apple.journal",
+            "Name": "Journal",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      ],
+      "nativeRuntimeInvocations": 0,
+      "originalProcessSHA256": "b894516250cc86cd66c65c31f3b9a0b537335778f425addea7fe31ab4ba0ac40",
+      "originalStrictReceiptSHA256": "2394845752cc343dcae09931c3936de07911b78709118ba72d11278cf3c2a104",
+      "clientVersion": "5037.0.17"
+    },
+    "v2": {
+      "path": "v2/original.shortcut",
+      "sha256": "d8778174e5dd357e673406e3ae9f1bd15e1bf6cac17dac8a42d15f1d2d3e0b26",
+      "sourcePath": "v2/original.cherri",
+      "sourceSHA256": "f8a95bf3037b3883de5e5f98469a026ea4977fad06a59917c12d4afde6c84257",
+      "filename": "Journal-v2.shortcut",
+      "actionCount": 3,
+      "expectedCards": [
+        {
+          "index": 0,
+          "identifier": "com.apple.journal.CreateEntryIntent",
+          "title": "Create Entry",
+          "labels": [
+            "open",
+            "entryBookmark",
+            "entryDate",
+            "location",
+            "locationName",
+            "mediaItems",
+            "message",
+            "title"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "CreateEntryIntent",
+            "BundleIdentifier": "com.apple.journal",
+            "Name": "Journal",
+            "TeamIdentifier": "0000000000"
+          }
+        },
+        {
+          "index": 1,
+          "identifier": "com.apple.journal.SearchEntriesIntent",
+          "title": "Search Entries",
+          "labels": [
+            "criteria"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "SearchEntriesIntent",
+            "BundleIdentifier": "com.apple.journal",
+            "Name": "Journal",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      ],
+      "nativeRuntimeInvocations": 0,
+      "originalProcessSHA256": "dd94bfa0f8f752112eddd282d89a3bc227c0d20a8dda9506a141195e328665e7",
+      "originalStrictReceiptSHA256": "2394845752cc343dcae09931c3936de07911b78709118ba72d11278cf3c2a104",
+      "clientVersion": "18.0"
+    }
+  }
+}

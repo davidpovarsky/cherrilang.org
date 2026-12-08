@@ -23,8 +23,8 @@ const startupControls = [fileInput, exampleButton, clearButton, directionInput];
 startupControls.forEach(control => { control.disabled = true; });
 status.textContent = 'Loading action labels…';
 try {
-  const catalogBytes = await bytes('../vendor/preview-shortcut/compiler-35e3669c/catalog.original.json', catalogController.signal);
-  if (await digest(catalogBytes) !== '281c01c2046f544c8604381110cdd4e3e03fe09026e20a78965942176641ebb2') {
+  const catalogBytes = await bytes('../vendor/preview-shortcut/compiler-257acc23/catalog.original.json', catalogController.signal);
+  if (await digest(catalogBytes) !== '2d5925b596ce6dc2c2e3618bbc82083ee8ec552c45068071252fd3e1a996f21c') {
     throw new Error('Catalog identity mismatch');
   }
   registerActionCatalog(JSON.parse(new TextDecoder('utf-8', {fatal: true}).decode(catalogBytes)));

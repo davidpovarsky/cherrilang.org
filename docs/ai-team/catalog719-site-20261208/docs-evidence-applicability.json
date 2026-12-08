@@ -1,0 +1,16 @@
+{
+  "schema": "cherri-site719-docs-evidence-applicability/1",
+  "testedDocsCommit": "b1c4b057fd32597522e684772557624054e449ce",
+  "compilerCommit": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
+  "unchangedGeneratorAndReferenceFiles": {
+    "fork-language/actions.md": "00853745eb3a2c70d41f7606a2a9b0548482471b05251079a39f07015ea2bb4b",
+    "fork-language/triggers.md": "ebcae40c8a15a69fd9d59173ae784cba03adc68eece0457e144b7082b0ce729b",
+    "scripts/smoke_test_snippets.py": "6a26d9f974a6e57caa073bf964217bd6fcf73293aaa95753a2f9438cc71e4b6b",
+    "scripts/verify_generated_reference.py": "86ad1c319106f987f1d3687b98e379fae858d95b9009337abeb1e54d18362490",
+    "scripts/test_generated_reference_contract.py": "73813fc18b63018b85ae9351b322a52addbc308fc1102fd1dc29f6e1e13477c8"
+  },
+  "originalGenerationReportSHA256": "37feefbbd77a9fc01a30d77fbd7c6a7b5a4a1fbd08853196f7161594058a71bb",
+  "originalNamedPasses": 19,
+  "newGeneratorExecutions": 0,
+  "boundary": "Reused source-equivalent generation and contract evidence only. Final hosted site/snippet/cache CI and Journal browser integration remain due."
+}

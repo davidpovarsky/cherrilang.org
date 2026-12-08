@@ -154,3 +154,9 @@ Older completed/superseded items that still have historical value.
 
 - Restore the previously qualified website title/label package in an isolated branch from published `8146b77c`. All seven source additions/changes, 87 evidence pins and 86 original evidence copies match the December 7 packet. The original two clipping failures and three candidate passes remain scoped to their tested source; no browser or package producer was repeated.
 - Preserve the two runtime import changes, exact JavaScript/license, 717 catalog, original drivers and all historical failures. The previous source workspace and its unrelated modified ZIP files remain untouched. [Original results and the source intake](docs/ai-team/title-label-adoption-20261207/README.md) are retained for root integration and required publication gates. Compiler 719 documentation is a separate source branch; this title-only change does not claim that catalog update or site publication.
+
+
+## 2026-12-08 — Current719 documentation and Preview tuple
+
+- Combine the exact current compiler documentation and accepted title wrapping, then adopt the unchanged original current719 catalog bytes. All 717 prior records remain exact; only the two qualified Journal records are added. Preserve the historical catalogs, fixtures and browser drivers.
+- The original sample producer compiled the existing nested Hebrew example once with compiler257acc and retained all 11 identifiers. Prepare separate Journal Legacy/V2/fallback consumer cases without replaying accepted component or site suites. [Source and actual sample provenance](docs/ai-team/catalog719-site-20261208/README.md) retain the original boundaries; required hosted CI and public deployment remain pending.

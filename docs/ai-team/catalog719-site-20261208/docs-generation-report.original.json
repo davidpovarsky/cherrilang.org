@@ -1,0 +1,2317 @@
+{
+  "after": {
+    "cache": {
+      "binary": {
+        "bytes": 29566649,
+        "device": 2049,
+        "inode": 11063287,
+        "mtime_ns": 1796700277322423864,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/cherri",
+        "sha256": "2a92a9c997f71bf9c6954c46be24564717ef356811235cabd5470d5b17025a54"
+      },
+      "receipt": {
+        "binarySha256": "2a92a9c997f71bf9c6954c46be24564717ef356811235cabd5470d5b17025a54",
+        "compilerCommit": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
+        "compilerRepository": "https://github.com/davidpovarsky/cherri.git",
+        "formatVersion": 1,
+        "vcsModified": false
+      },
+      "receipt_file": {
+        "bytes": 270,
+        "device": 2049,
+        "inode": 11088672,
+        "mtime_ns": 1796700277911101647,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/compiler-receipt.json",
+        "sha256": "06de7591717ada86b03a3a10aa26de68a53d1639af7427620ff346f9e67aaa8a"
+      }
+    },
+    "compiler": {
+      "clean": true,
+      "files": {
+        "docs/language-v2/actions-reference.md": {
+          "bytes": 439692,
+          "device": 2049,
+          "git_blob": "9a6a59ff900f30c45b8b70e1ab1b02d78b63f341",
+          "inode": 11052663,
+          "mtime_ns": 1796700106878755330,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/docs/language-v2/actions-reference.md",
+          "sha256": "f0573281c057860589b53f847c6eba905c5c03094a0a15ac2fd2ab1dc8949b00"
+        },
+        "docs/language-v2/triggers-reference.md": {
+          "bytes": 12752,
+          "device": 2049,
+          "git_blob": "c5d65b47e069ca7f5d7406991a396174dba04a82",
+          "inode": 11058693,
+          "mtime_ns": 1796700109662098526,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/docs/language-v2/triggers-reference.md",
+          "sha256": "437171c719513195c11124614ca5eaa8429c81cb79a891d2ff8a4668258cec53"
+        },
+        "go.mod": {
+          "bytes": 1752,
+          "device": 2049,
+          "git_blob": "67badf935b469116947d5bb4f428caced8d64d34",
+          "inode": 11058786,
+          "mtime_ns": 1796700109728050693,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/go.mod",
+          "sha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53"
+        },
+        "go.sum": {
+          "bytes": 11884,
+          "device": 2049,
+          "git_blob": "00552c157626f542aee6906578955f7ded0ebf4c",
+          "inode": 11058787,
+          "mtime_ns": 1796700109728050693,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/go.sum",
+          "sha256": "8128f7aca3ed35d26eced1b2b2e3fc2f0e942f1c46b94c27d6c023991e1d3f5c"
+        },
+        "internal/language/schema/trigger_catalog.go": {
+          "bytes": 3426,
+          "device": 2049,
+          "git_blob": "555492f01190e8d139fc999d88468b796dbaf58f",
+          "inode": 11059069,
+          "mtime_ns": 1796700109785056602,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/internal/language/schema/trigger_catalog.go",
+          "sha256": "f815e5549b11e12659cf555db8f37295705e4b0329f2a6924b7433fb68c7bb4f"
+        },
+        "tools/language-docs/macro_metadata_test.go": {
+          "bytes": 973,
+          "device": 2049,
+          "git_blob": "6d03cd6b7a8801c2fdba697025812c085f798da9",
+          "inode": 11061222,
+          "mtime_ns": 1796700110351115281,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/tools/language-docs/macro_metadata_test.go",
+          "sha256": "9c2593d0325637d8eb29f801938048b84dec036247414e76496370b4854402f1"
+        },
+        "tools/language-docs/main.go": {
+          "bytes": 8381,
+          "device": 2049,
+          "git_blob": "0763dc3756d09b9c28849798b8d5533b2ab687ed",
+          "inode": 11061223,
+          "mtime_ns": 1796700110351843009,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/tools/language-docs/main.go",
+          "sha256": "2ea2bdf736429a9fc3004b8ff69538610016b7ed45f0cbbdfca148faf98a97a1"
+        },
+        "tools/language-docs/p15_contract_test.go": {
+          "bytes": 15809,
+          "device": 2049,
+          "git_blob": "e9daade0a6812bfb7db592b5aa246cf8d00abfb6",
+          "inode": 11061224,
+          "mtime_ns": 1796700110351843009,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/tools/language-docs/p15_contract_test.go",
+          "sha256": "aed9eda6791cddd9ce63f857f523edc563c235e4add402e628ac2ef8f64c8109"
+        },
+        "tools/language-docs/triggers.go": {
+          "bytes": 2525,
+          "device": 2049,
+          "git_blob": "25cf71ddf9831c48a18223e378e3ecacdbf2fd6a",
+          "inode": 11061226,
+          "mtime_ns": 1796700110355115696,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/tools/language-docs/triggers.go",
+          "sha256": "a02b2a244fb1005b32665c6d3327c6ae1f2b37720151e1249f831d4fb5f74dd6"
+        }
+      },
+      "head": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
+      "root": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "tracked_flags_sha256": "cc86473c6eb733a1b499090c16574dc84d7322c0c47016d662233f651d8f2469",
+      "tracked_stage_sha256": "9a7490628d6793abed791558e075d5e4720926417884f7950d4dfdd60a40aace"
+    },
+    "docs": {
+      "clean": true,
+      "files": {
+        ".github/workflows/docs-smoke-test.yml": {
+          "bytes": 4386,
+          "device": 2049,
+          "git_blob": "972e9dcc4c2a5bcedb0531b1a59a62b2276f9692",
+          "inode": 11062874,
+          "mtime_ns": 1796700111928510884,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/.github/workflows/docs-smoke-test.yml",
+          "sha256": "2bae748c4350f317de27a4ef0cdb4dbbaa7af3d321639eb512052cd135cf4d33"
+        },
+        "fork-language/actions.md": {
+          "bytes": 439811,
+          "device": 2049,
+          "git_blob": "acfb4dced3295150f2a1985b7eddedd9b147b1eb",
+          "inode": 11063188,
+          "mtime_ns": 1796700154562173806,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/fork-language/actions.md",
+          "sha256": "00853745eb3a2c70d41f7606a2a9b0548482471b05251079a39f07015ea2bb4b"
+        },
+        "fork-language/triggers.md": {
+          "bytes": 12872,
+          "device": 2049,
+          "git_blob": "fe7f1a7f00ad48fb1e8a017ee2291a9c5be716b3",
+          "inode": 11063193,
+          "mtime_ns": 1796700154563133086,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/fork-language/triggers.md",
+          "sha256": "ebcae40c8a15a69fd9d59173ae784cba03adc68eece0457e144b7082b0ce729b"
+        },
+        "scripts/fixtures/generated-reference-s708-go-controls.jsonl": {
+          "bytes": 13483,
+          "device": 2049,
+          "git_blob": "4cebe1c3f8dafc7aabf8edcc18d1ee49655ebcb7",
+          "inode": 11063248,
+          "mtime_ns": 1796700112431865850,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/fixtures/generated-reference-s708-go-controls.jsonl",
+          "sha256": "96bd2bac51ece5f7d18793038e23bb1da12500894315339f5b98307e885b82ae"
+        },
+        "scripts/fixtures/generated-reference-s708-go-process.json": {
+          "bytes": 1354,
+          "device": 2049,
+          "git_blob": "6a55a778cb917634096af49da66dd6e99e06b4fe",
+          "inode": 11063249,
+          "mtime_ns": 1796700112432002075,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/fixtures/generated-reference-s708-go-process.json",
+          "sha256": "34be61664c09971b43229c64c1ca7a70ebf01ee19a070bc87b6b014d4147fe59"
+        },
+        "scripts/smoke_test_snippets.py": {
+          "bytes": 15771,
+          "device": 2049,
+          "git_blob": "1852bb111a2b2095c5136a2a1f756cb80c69dd50",
+          "inode": 11063263,
+          "mtime_ns": 1796700154514453334,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/smoke_test_snippets.py",
+          "sha256": "6a26d9f974a6e57caa073bf964217bd6fcf73293aaa95753a2f9438cc71e4b6b"
+        },
+        "scripts/test_generated_reference_contract.py": {
+          "bytes": 31723,
+          "device": 2049,
+          "git_blob": "3e6eff2e25763a585198b76796087c60500c2540",
+          "inode": 11063264,
+          "mtime_ns": 1796700112434495135,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/test_generated_reference_contract.py",
+          "sha256": "73813fc18b63018b85ae9351b322a52addbc308fc1102fd1dc29f6e1e13477c8"
+        },
+        "scripts/test_smoke_test_snippets.py": {
+          "bytes": 19741,
+          "device": 2049,
+          "git_blob": "a0eb5c61e4d4deeb89b67c58d2ebffe4d8315314",
+          "inode": 11063270,
+          "mtime_ns": 1796700112436331439,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/test_smoke_test_snippets.py",
+          "sha256": "c0745b59438f087bf101e96cdd7a0fa3a5bc8bdccbeeee913620a06cc8cd7ee9"
+        },
+        "scripts/verify_generated_reference.py": {
+          "bytes": 30954,
+          "device": 2049,
+          "git_blob": "bfb33113e7f04a6c76321d7038da1d217aa42889",
+          "inode": 11063272,
+          "mtime_ns": 1796700154507460039,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/verify_generated_reference.py",
+          "sha256": "86ad1c319106f987f1d3687b98e379fae858d95b9009337abeb1e54d18362490"
+        }
+      },
+      "head": "b1c4b057fd32597522e684772557624054e449ce",
+      "origin": "https://github.com/davidpovarsky/cherrilang.org.git",
+      "root": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "tracked_flags_sha256": "4fec805e406fc3ce6266721e3ac290f7d67da6b5abf18ed227e2e7840adf0d81",
+      "tracked_stage_sha256": "9d730acf29b90340ea077fabbc882dc65c87aeebdbd8e6e1d5691a5839f9379d"
+    }
+  },
+  "apple_runtime_proved": false,
+  "before": {
+    "cache": {
+      "binary": {
+        "bytes": 29566649,
+        "device": 2049,
+        "inode": 11063287,
+        "mtime_ns": 1796700277322423864,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/cherri",
+        "sha256": "2a92a9c997f71bf9c6954c46be24564717ef356811235cabd5470d5b17025a54"
+      },
+      "receipt": {
+        "binarySha256": "2a92a9c997f71bf9c6954c46be24564717ef356811235cabd5470d5b17025a54",
+        "compilerCommit": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
+        "compilerRepository": "https://github.com/davidpovarsky/cherri.git",
+        "formatVersion": 1,
+        "vcsModified": false
+      },
+      "receipt_file": {
+        "bytes": 270,
+        "device": 2049,
+        "inode": 11088672,
+        "mtime_ns": 1796700277911101647,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/compiler-receipt.json",
+        "sha256": "06de7591717ada86b03a3a10aa26de68a53d1639af7427620ff346f9e67aaa8a"
+      }
+    },
+    "compiler": {
+      "clean": true,
+      "files": {
+        "docs/language-v2/actions-reference.md": {
+          "bytes": 439692,
+          "device": 2049,
+          "git_blob": "9a6a59ff900f30c45b8b70e1ab1b02d78b63f341",
+          "inode": 11052663,
+          "mtime_ns": 1796700106878755330,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/docs/language-v2/actions-reference.md",
+          "sha256": "f0573281c057860589b53f847c6eba905c5c03094a0a15ac2fd2ab1dc8949b00"
+        },
+        "docs/language-v2/triggers-reference.md": {
+          "bytes": 12752,
+          "device": 2049,
+          "git_blob": "c5d65b47e069ca7f5d7406991a396174dba04a82",
+          "inode": 11058693,
+          "mtime_ns": 1796700109662098526,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/docs/language-v2/triggers-reference.md",
+          "sha256": "437171c719513195c11124614ca5eaa8429c81cb79a891d2ff8a4668258cec53"
+        },
+        "go.mod": {
+          "bytes": 1752,
+          "device": 2049,
+          "git_blob": "67badf935b469116947d5bb4f428caced8d64d34",
+          "inode": 11058786,
+          "mtime_ns": 1796700109728050693,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/go.mod",
+          "sha256": "34c29861931deaf11572abd63be752e5edbad045fad721f9d7c7b33dce016f53"
+        },
+        "go.sum": {
+          "bytes": 11884,
+          "device": 2049,
+          "git_blob": "00552c157626f542aee6906578955f7ded0ebf4c",
+          "inode": 11058787,
+          "mtime_ns": 1796700109728050693,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/go.sum",
+          "sha256": "8128f7aca3ed35d26eced1b2b2e3fc2f0e942f1c46b94c27d6c023991e1d3f5c"
+        },
+        "internal/language/schema/trigger_catalog.go": {
+          "bytes": 3426,
+          "device": 2049,
+          "git_blob": "555492f01190e8d139fc999d88468b796dbaf58f",
+          "inode": 11059069,
+          "mtime_ns": 1796700109785056602,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/internal/language/schema/trigger_catalog.go",
+          "sha256": "f815e5549b11e12659cf555db8f37295705e4b0329f2a6924b7433fb68c7bb4f"
+        },
+        "tools/language-docs/macro_metadata_test.go": {
+          "bytes": 973,
+          "device": 2049,
+          "git_blob": "6d03cd6b7a8801c2fdba697025812c085f798da9",
+          "inode": 11061222,
+          "mtime_ns": 1796700110351115281,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/tools/language-docs/macro_metadata_test.go",
+          "sha256": "9c2593d0325637d8eb29f801938048b84dec036247414e76496370b4854402f1"
+        },
+        "tools/language-docs/main.go": {
+          "bytes": 8381,
+          "device": 2049,
+          "git_blob": "0763dc3756d09b9c28849798b8d5533b2ab687ed",
+          "inode": 11061223,
+          "mtime_ns": 1796700110351843009,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/tools/language-docs/main.go",
+          "sha256": "2ea2bdf736429a9fc3004b8ff69538610016b7ed45f0cbbdfca148faf98a97a1"
+        },
+        "tools/language-docs/p15_contract_test.go": {
+          "bytes": 15809,
+          "device": 2049,
+          "git_blob": "e9daade0a6812bfb7db592b5aa246cf8d00abfb6",
+          "inode": 11061224,
+          "mtime_ns": 1796700110351843009,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/tools/language-docs/p15_contract_test.go",
+          "sha256": "aed9eda6791cddd9ce63f857f523edc563c235e4add402e628ac2ef8f64c8109"
+        },
+        "tools/language-docs/triggers.go": {
+          "bytes": 2525,
+          "device": 2049,
+          "git_blob": "25cf71ddf9831c48a18223e378e3ecacdbf2fd6a",
+          "inode": 11061226,
+          "mtime_ns": 1796700110355115696,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src/tools/language-docs/triggers.go",
+          "sha256": "a02b2a244fb1005b32665c6d3327c6ae1f2b37720151e1249f831d4fb5f74dd6"
+        }
+      },
+      "head": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
+      "root": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "tracked_flags_sha256": "cc86473c6eb733a1b499090c16574dc84d7322c0c47016d662233f651d8f2469",
+      "tracked_stage_sha256": "9a7490628d6793abed791558e075d5e4720926417884f7950d4dfdd60a40aace"
+    },
+    "docs": {
+      "clean": true,
+      "files": {
+        ".github/workflows/docs-smoke-test.yml": {
+          "bytes": 4386,
+          "device": 2049,
+          "git_blob": "972e9dcc4c2a5bcedb0531b1a59a62b2276f9692",
+          "inode": 11062874,
+          "mtime_ns": 1796700111928510884,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/.github/workflows/docs-smoke-test.yml",
+          "sha256": "2bae748c4350f317de27a4ef0cdb4dbbaa7af3d321639eb512052cd135cf4d33"
+        },
+        "fork-language/actions.md": {
+          "bytes": 439811,
+          "device": 2049,
+          "git_blob": "acfb4dced3295150f2a1985b7eddedd9b147b1eb",
+          "inode": 11063188,
+          "mtime_ns": 1796700154562173806,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/fork-language/actions.md",
+          "sha256": "00853745eb3a2c70d41f7606a2a9b0548482471b05251079a39f07015ea2bb4b"
+        },
+        "fork-language/triggers.md": {
+          "bytes": 12872,
+          "device": 2049,
+          "git_blob": "fe7f1a7f00ad48fb1e8a017ee2291a9c5be716b3",
+          "inode": 11063193,
+          "mtime_ns": 1796700154563133086,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/fork-language/triggers.md",
+          "sha256": "ebcae40c8a15a69fd9d59173ae784cba03adc68eece0457e144b7082b0ce729b"
+        },
+        "scripts/fixtures/generated-reference-s708-go-controls.jsonl": {
+          "bytes": 13483,
+          "device": 2049,
+          "git_blob": "4cebe1c3f8dafc7aabf8edcc18d1ee49655ebcb7",
+          "inode": 11063248,
+          "mtime_ns": 1796700112431865850,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/fixtures/generated-reference-s708-go-controls.jsonl",
+          "sha256": "96bd2bac51ece5f7d18793038e23bb1da12500894315339f5b98307e885b82ae"
+        },
+        "scripts/fixtures/generated-reference-s708-go-process.json": {
+          "bytes": 1354,
+          "device": 2049,
+          "git_blob": "6a55a778cb917634096af49da66dd6e99e06b4fe",
+          "inode": 11063249,
+          "mtime_ns": 1796700112432002075,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/fixtures/generated-reference-s708-go-process.json",
+          "sha256": "34be61664c09971b43229c64c1ca7a70ebf01ee19a070bc87b6b014d4147fe59"
+        },
+        "scripts/smoke_test_snippets.py": {
+          "bytes": 15771,
+          "device": 2049,
+          "git_blob": "1852bb111a2b2095c5136a2a1f756cb80c69dd50",
+          "inode": 11063263,
+          "mtime_ns": 1796700154514453334,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/smoke_test_snippets.py",
+          "sha256": "6a26d9f974a6e57caa073bf964217bd6fcf73293aaa95753a2f9438cc71e4b6b"
+        },
+        "scripts/test_generated_reference_contract.py": {
+          "bytes": 31723,
+          "device": 2049,
+          "git_blob": "3e6eff2e25763a585198b76796087c60500c2540",
+          "inode": 11063264,
+          "mtime_ns": 1796700112434495135,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/test_generated_reference_contract.py",
+          "sha256": "73813fc18b63018b85ae9351b322a52addbc308fc1102fd1dc29f6e1e13477c8"
+        },
+        "scripts/test_smoke_test_snippets.py": {
+          "bytes": 19741,
+          "device": 2049,
+          "git_blob": "a0eb5c61e4d4deeb89b67c58d2ebffe4d8315314",
+          "inode": 11063270,
+          "mtime_ns": 1796700112436331439,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/test_smoke_test_snippets.py",
+          "sha256": "c0745b59438f087bf101e96cdd7a0fa3a5bc8bdccbeeee913620a06cc8cd7ee9"
+        },
+        "scripts/verify_generated_reference.py": {
+          "bytes": 30954,
+          "device": 2049,
+          "git_blob": "bfb33113e7f04a6c76321d7038da1d217aa42889",
+          "inode": 11063272,
+          "mtime_ns": 1796700154507460039,
+          "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs/scripts/verify_generated_reference.py",
+          "sha256": "86ad1c319106f987f1d3687b98e379fae858d95b9009337abeb1e54d18362490"
+        }
+      },
+      "head": "b1c4b057fd32597522e684772557624054e449ce",
+      "origin": "https://github.com/davidpovarsky/cherrilang.org.git",
+      "root": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "tracked_flags_sha256": "4fec805e406fc3ce6266721e3ac290f7d67da6b5abf18ed227e2e7840adf0d81",
+      "tracked_stage_sha256": "9d730acf29b90340ea077fabbc882dc65c87aeebdbd8e6e1d5691a5839f9379d"
+    }
+  },
+  "commands": {
+    "action_catalog": {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/cherri",
+        "--actions-json"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.276335,
+      "finished_utc": "2026-12-08T03:25:04.522412+00:00",
+      "label": "action-catalog",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505693,
+      "process_group": 2505693,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:04.245744+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088744,
+        "mtime_ns": 1796700304246214838,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/action-catalog.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 442323,
+        "device": 2049,
+        "inode": 11088743,
+        "mtime_ns": 1796700304468237854,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/action-catalog.stdout.original",
+        "sha256": "2d5925b596ce6dc2c2e3618bbc82083ee8ec552c45068071252fd3e1a996f21c"
+      },
+      "timed_out": false
+    },
+    "check": {
+      "budget_seconds": 180,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "run",
+        "-p=2",
+        "./tools/language-docs",
+        "--check",
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/actions-reference.generated.md"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.525396,
+      "finished_utc": "2026-12-08T03:24:58.206767+00:00",
+      "label": "check",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505400,
+      "process_group": 2505400,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:57.678949+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088735,
+        "mtime_ns": 1796700297680534227,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/check.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 189,
+        "device": 2049,
+        "inode": 11088734,
+        "mtime_ns": 1796700298146582538,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/check.stdout.original",
+        "sha256": "0f0be621afb3d092e6e3bc870bec2990d0b544e715c172548ade136ce1c1508d"
+      },
+      "timed_out": false
+    },
+    "generation": {
+      "budget_seconds": 180,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "run",
+        "-p=2",
+        "./tools/language-docs",
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/actions-reference.generated.md"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 17.470747,
+      "finished_utc": "2026-12-08T03:24:57.675586+00:00",
+      "label": "generate",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505140,
+      "process_group": 2505140,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:40.204509+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088731,
+        "mtime_ns": 1796700280204788195,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/generate.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 153,
+        "device": 2049,
+        "inode": 11088730,
+        "mtime_ns": 1796700297611527073,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/generate.stdout.original",
+        "sha256": "f797a3765ced1a86b1bfb429bb6445d2ef70b5db3a1c33b888cf1eab5d5e85ee"
+      },
+      "timed_out": false
+    },
+    "go_controls": {
+      "budget_seconds": 90,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "test",
+        "-p=2",
+        "-count=1",
+        "-json",
+        "-timeout=60s",
+        "./tools/language-docs",
+        "-run",
+        "^(TestGeneratedReferenceIncludesSeparateMacroContracts|TestP15D01PrimaryParameterContract|TestP15D01AllGeneratedSignaturesAndCategories|TestP15D01CheckGateProducesAndRejectsFaults)$"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 5.917763,
+      "finished_utc": "2026-12-08T03:25:04.128461+00:00",
+      "label": "go-controls",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505432,
+      "process_group": 2505432,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:58.210371+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088738,
+        "mtime_ns": 1796700298210689617,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/go-controls.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 18282,
+        "device": 2049,
+        "inode": 11088737,
+        "mtime_ns": 1796700304078197421,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/go-controls.stdout.original",
+        "sha256": "ac7fc408910b66d406d12a62fd4c3d09023b33505aa7f4ccf31bfd675e8c4391"
+      },
+      "timed_out": false
+    },
+    "trigger_capabilities": {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/cherri",
+        "--capabilities-json"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.072087,
+      "finished_utc": "2026-12-08T03:25:04.230546+00:00",
+      "label": "trigger-capabilities",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505689,
+      "process_group": 2505689,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:04.158078+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088741,
+        "mtime_ns": 1796700304158443426,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-capabilities.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 70598,
+        "device": 2049,
+        "inode": 11088740,
+        "mtime_ns": 1796700304196209655,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-capabilities.stdout.original",
+        "sha256": "b1078c7e6ebda81c7c7e8bc6ce5da8cd3e84904022c0209c1dff19dddfdbc533"
+      },
+      "timed_out": false
+    },
+    "trigger_check": {
+      "budget_seconds": 180,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "run",
+        "-p=2",
+        "./tools/language-docs",
+        "--triggers",
+        "--check",
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/triggers-reference.generated.md"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.520788,
+      "finished_utc": "2026-12-08T03:25:05.364405+00:00",
+      "label": "trigger-check",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505729,
+      "process_group": 2505729,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:04.843448+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088751,
+        "mtime_ns": 1796700304843620097,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-check.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 167,
+        "device": 2049,
+        "inode": 11088750,
+        "mtime_ns": 1796700305334327634,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-check.stdout.original",
+        "sha256": "cdf393bb0f2bdcfa39c5d577e1050b1e0ce22e8cee9dc76951f272f0a47f828c"
+      },
+      "timed_out": false
+    },
+    "trigger_generation": {
+      "budget_seconds": 180,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "run",
+        "-p=2",
+        "./tools/language-docs",
+        "--triggers",
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/triggers-reference.generated.md"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.266827,
+      "finished_utc": "2026-12-08T03:25:04.842576+00:00",
+      "label": "trigger-generate",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505697,
+      "process_group": 2505697,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:04.575452+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088747,
+        "mtime_ns": 1796700304575726433,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-generate.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 162,
+        "device": 2049,
+        "inode": 11088746,
+        "mtime_ns": 1796700304790271236,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-generate.stdout.original",
+        "sha256": "a120b8eb28ab1832a5f55d57111ba90c4e0ab74014a14c5c2285fc6fbe234776"
+      },
+      "timed_out": false
+    }
+  },
+  "compiler_source": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
+  "docs_source": "b1c4b057fd32597522e684772557624054e449ce",
+  "finished_utc": "2026-12-08T03:25:06.341911+00:00",
+  "formal_acceptance_granted": false,
+  "generated": {
+    "bytes": 439692,
+    "device": 2049,
+    "inode": 11088732,
+    "mtime_ns": 1796700297608526762,
+    "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/actions-reference.generated.md",
+    "sha256": "f0573281c057860589b53f847c6eba905c5c03094a0a15ac2fd2ab1dc8949b00"
+  },
+  "go_events": {
+    "mutations": [
+      "optional_primary",
+      "typed_default",
+      "callable_identity",
+      "wire_key",
+      "return_type",
+      "macro_identity",
+      "scoped_dialect",
+      "scoped_void_result",
+      "block_header",
+      "block_input_type",
+      "block_optionality",
+      "selector_cardinality",
+      "selector_dialect",
+      "missing_category",
+      "extra_section"
+    ],
+    "package": "github.com/electrikmilk/cherri/tools/language-docs",
+    "package_pass": true,
+    "parents": [
+      "TestGeneratedReferenceIncludesSeparateMacroContracts",
+      "TestP15D01PrimaryParameterContract",
+      "TestP15D01AllGeneratedSignaturesAndCategories",
+      "TestP15D01CheckGateProducesAndRejectsFaults"
+    ],
+    "passed_once": [
+      "TestGeneratedReferenceIncludesSeparateMacroContracts",
+      "TestP15D01AllGeneratedSignaturesAndCategories",
+      "TestP15D01CheckGateProducesAndRejectsFaults",
+      "TestP15D01CheckGateProducesAndRejectsFaults/block_header",
+      "TestP15D01CheckGateProducesAndRejectsFaults/block_input_type",
+      "TestP15D01CheckGateProducesAndRejectsFaults/block_optionality",
+      "TestP15D01CheckGateProducesAndRejectsFaults/callable_identity",
+      "TestP15D01CheckGateProducesAndRejectsFaults/extra_section",
+      "TestP15D01CheckGateProducesAndRejectsFaults/macro_identity",
+      "TestP15D01CheckGateProducesAndRejectsFaults/missing_category",
+      "TestP15D01CheckGateProducesAndRejectsFaults/optional_primary",
+      "TestP15D01CheckGateProducesAndRejectsFaults/return_type",
+      "TestP15D01CheckGateProducesAndRejectsFaults/scoped_dialect",
+      "TestP15D01CheckGateProducesAndRejectsFaults/scoped_void_result",
+      "TestP15D01CheckGateProducesAndRejectsFaults/selector_cardinality",
+      "TestP15D01CheckGateProducesAndRejectsFaults/selector_dialect",
+      "TestP15D01CheckGateProducesAndRejectsFaults/typed_default",
+      "TestP15D01CheckGateProducesAndRejectsFaults/wire_key",
+      "TestP15D01PrimaryParameterContract"
+    ],
+    "run_once": [
+      "TestGeneratedReferenceIncludesSeparateMacroContracts",
+      "TestP15D01AllGeneratedSignaturesAndCategories",
+      "TestP15D01CheckGateProducesAndRejectsFaults",
+      "TestP15D01CheckGateProducesAndRejectsFaults/block_header",
+      "TestP15D01CheckGateProducesAndRejectsFaults/block_input_type",
+      "TestP15D01CheckGateProducesAndRejectsFaults/block_optionality",
+      "TestP15D01CheckGateProducesAndRejectsFaults/callable_identity",
+      "TestP15D01CheckGateProducesAndRejectsFaults/extra_section",
+      "TestP15D01CheckGateProducesAndRejectsFaults/macro_identity",
+      "TestP15D01CheckGateProducesAndRejectsFaults/missing_category",
+      "TestP15D01CheckGateProducesAndRejectsFaults/optional_primary",
+      "TestP15D01CheckGateProducesAndRejectsFaults/return_type",
+      "TestP15D01CheckGateProducesAndRejectsFaults/scoped_dialect",
+      "TestP15D01CheckGateProducesAndRejectsFaults/scoped_void_result",
+      "TestP15D01CheckGateProducesAndRejectsFaults/selector_cardinality",
+      "TestP15D01CheckGateProducesAndRejectsFaults/selector_dialect",
+      "TestP15D01CheckGateProducesAndRejectsFaults/typed_default",
+      "TestP15D01CheckGateProducesAndRejectsFaults/wire_key",
+      "TestP15D01PrimaryParameterContract"
+    ],
+    "skipped": 0
+  },
+  "passed": true,
+  "processes": [
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.005856,
+      "finished_utc": "2026-12-08T03:24:38.567010+00:00",
+      "label": "before-cache-1",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505012,
+      "process_group": 2505012,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:38.560864+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088679,
+        "mtime_ns": 1796700278561114899,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-cache-1.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 41,
+        "device": 2049,
+        "inode": 11088678,
+        "mtime_ns": 1796700278564552625,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-cache-1.stdout.original",
+        "sha256": "e0a4c0bc17b73b819295a82a70d8432ca073b3db68b565c9b2a712053f4c134f"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "status",
+        "--porcelain",
+        "--untracked-files=all",
+        "--ignored=matching"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.221419,
+      "finished_utc": "2026-12-08T03:24:38.790216+00:00",
+      "label": "before-cache-2",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505013,
+      "process_group": 2505013,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:38.568521+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088682,
+        "mtime_ns": 1796700278568801811,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-cache-2.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088681,
+        "mtime_ns": 1796700278568801811,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-cache-2.stdout.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "remote",
+        "get-url",
+        "origin"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.004271,
+      "finished_utc": "2026-12-08T03:24:38.796004+00:00",
+      "label": "before-cache-3",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505034,
+      "process_group": 2505034,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:38.791206+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088685,
+        "mtime_ns": 1796700278791726620,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-cache-3.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 44,
+        "device": 2049,
+        "inode": 11088684,
+        "mtime_ns": 1796700278794685777,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-cache-3.stdout.original",
+        "sha256": "42297efb7e5b0808301458532988fd3db681e75d0c3b539058442b57d00a58c0"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "version",
+        "-m",
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/cherri"
+      ],
+      "cwd": "/",
+      "elapsed_seconds": 0.019143,
+      "finished_utc": "2026-12-08T03:24:38.817937+00:00",
+      "label": "before-cache-4",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505035,
+      "process_group": 2505035,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:38.796936+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088688,
+        "mtime_ns": 1796700278798576885,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-cache-4.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 3219,
+        "device": 2049,
+        "inode": 11088687,
+        "mtime_ns": 1796700278812578336,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-cache-4.stdout.original",
+        "sha256": "f705fe60143ac6effc4d3f022fd34c85071c654b309826b28ab3e0547e93f45e"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.028872,
+      "finished_utc": "2026-12-08T03:24:39.474385+00:00",
+      "label": "before-compiler-head",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505046,
+      "process_group": 2505046,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:39.445160+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088692,
+        "mtime_ns": 1796700279445504471,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-compiler-head.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 41,
+        "device": 2049,
+        "inode": 11088691,
+        "mtime_ns": 1796700279457645205,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-compiler-head.stdout.original",
+        "sha256": "e0a4c0bc17b73b819295a82a70d8432ca073b3db68b565c9b2a712053f4c134f"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.015023,
+      "finished_utc": "2026-12-08T03:24:39.490662+00:00",
+      "label": "before-compiler-root",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505049,
+      "process_group": 2505049,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:39.475365+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088695,
+        "mtime_ns": 1796700279475769853,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-compiler-root.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 71,
+        "device": 2049,
+        "inode": 11088694,
+        "mtime_ns": 1796700279483611783,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-compiler-root.stdout.original",
+        "sha256": "e00bb88a52837a37ecd5734a39945d58dab7905e22a8308a3bb58a35de0dd06d"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=all",
+        "--ignored=matching"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.228297,
+      "finished_utc": "2026-12-08T03:24:39.720174+00:00",
+      "label": "before-compiler-status",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505050,
+      "process_group": 2505050,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:39.491641+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088698,
+        "mtime_ns": 1796700279491852956,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-compiler-status.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088697,
+        "mtime_ns": 1796700279491852956,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-compiler-status.stdout.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "ls-files",
+        "--stage",
+        "-z"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.07313,
+      "finished_utc": "2026-12-08T03:24:39.794633+00:00",
+      "label": "before-compiler-stage",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505080,
+      "process_group": 2505080,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:39.721170+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088701,
+        "mtime_ns": 1796700279721498417,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-compiler-stage.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 1424105,
+        "device": 2049,
+        "inode": 11088700,
+        "mtime_ns": 1796700279760417906,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-compiler-stage.stdout.original",
+        "sha256": "9a7490628d6793abed791558e075d5e4720926417884f7950d4dfdd60a40aace"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "ls-files",
+        "-v",
+        "-z"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.025397,
+      "finished_utc": "2026-12-08T03:24:39.856681+00:00",
+      "label": "before-compiler-flags",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505083,
+      "process_group": 2505083,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:39.830720+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088705,
+        "mtime_ns": 1796700279830683875,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-compiler-flags.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 899993,
+        "device": 2049,
+        "inode": 11088704,
+        "mtime_ns": 1796700279853786635,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-compiler-flags.stdout.original",
+        "sha256": "cc86473c6eb733a1b499090c16574dc84d7322c0c47016d662233f651d8f2469"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.020665,
+      "finished_utc": "2026-12-08T03:24:40.022396+00:00",
+      "label": "before-docs-head",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505125,
+      "process_group": 2505125,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:39.999989+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088712,
+        "mtime_ns": 1796700280001720337,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-head.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 41,
+        "device": 2049,
+        "inode": 11088711,
+        "mtime_ns": 1796700280014969937,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-head.stdout.original",
+        "sha256": "133a158885e717042b54569734bf588a8dc8f2c7620d85357f9421a9619e8b47"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.00566,
+      "finished_utc": "2026-12-08T03:24:40.029283+00:00",
+      "label": "before-docs-root",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505128,
+      "process_group": 2505128,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:40.023392+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088715,
+        "mtime_ns": 1796700280023644411,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-root.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 66,
+        "device": 2049,
+        "inode": 11088714,
+        "mtime_ns": 1796700280026605699,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-root.stdout.original",
+        "sha256": "89e3ff255daa56b2a0310fbe8b78f09ce94203442d542bcc505f43abbe6004c6"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=all",
+        "--ignored=matching"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.078896,
+      "finished_utc": "2026-12-08T03:24:40.109994+00:00",
+      "label": "before-docs-status",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505129,
+      "process_group": 2505129,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:40.030797+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088718,
+        "mtime_ns": 1796700280031089863,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-status.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088717,
+        "mtime_ns": 1796700280031089863,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-status.stdout.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "ls-files",
+        "--stage",
+        "-z"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.012906,
+      "finished_utc": "2026-12-08T03:24:40.124563+00:00",
+      "label": "before-docs-stage",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505136,
+      "process_group": 2505136,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:40.111164+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088721,
+        "mtime_ns": 1796700280111644206,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-stage.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 39833,
+        "device": 2049,
+        "inode": 11088720,
+        "mtime_ns": 1796700280117959230,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-stage.stdout.original",
+        "sha256": "9d730acf29b90340ea077fabbc882dc65c87aeebdbd8e6e1d5691a5839f9379d"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "ls-files",
+        "-v",
+        "-z"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.014585,
+      "finished_utc": "2026-12-08T03:24:40.140876+00:00",
+      "label": "before-docs-flags",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505138,
+      "process_group": 2505138,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:40.125909+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088724,
+        "mtime_ns": 1796700280126220666,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-flags.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 23321,
+        "device": 2049,
+        "inode": 11088723,
+        "mtime_ns": 1796700280132504949,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-flags.stdout.original",
+        "sha256": "4fec805e406fc3ce6266721e3ac290f7d67da6b5abf18ed227e2e7840adf0d81"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "remote",
+        "get-url",
+        "origin"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.013768,
+      "finished_utc": "2026-12-08T03:24:40.202328+00:00",
+      "label": "before-docs-origin",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505139,
+      "process_group": 2505139,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:40.188215+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088727,
+        "mtime_ns": 1796700280188546462,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-origin.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 52,
+        "device": 2049,
+        "inode": 11088726,
+        "mtime_ns": 1796700280194721612,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/before-docs-origin.stdout.original",
+        "sha256": "2428cb589ee40cc0f266751b17f908fd3bc7e98c7853dda0361483b9e20df3c5"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 180,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "run",
+        "-p=2",
+        "./tools/language-docs",
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/actions-reference.generated.md"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 17.470747,
+      "finished_utc": "2026-12-08T03:24:57.675586+00:00",
+      "label": "generate",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505140,
+      "process_group": 2505140,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:40.204509+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088731,
+        "mtime_ns": 1796700280204788195,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/generate.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 153,
+        "device": 2049,
+        "inode": 11088730,
+        "mtime_ns": 1796700297611527073,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/generate.stdout.original",
+        "sha256": "f797a3765ced1a86b1bfb429bb6445d2ef70b5db3a1c33b888cf1eab5d5e85ee"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 180,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "run",
+        "-p=2",
+        "./tools/language-docs",
+        "--check",
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/actions-reference.generated.md"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.525396,
+      "finished_utc": "2026-12-08T03:24:58.206767+00:00",
+      "label": "check",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505400,
+      "process_group": 2505400,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:57.678949+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088735,
+        "mtime_ns": 1796700297680534227,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/check.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 189,
+        "device": 2049,
+        "inode": 11088734,
+        "mtime_ns": 1796700298146582538,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/check.stdout.original",
+        "sha256": "0f0be621afb3d092e6e3bc870bec2990d0b544e715c172548ade136ce1c1508d"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 90,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "test",
+        "-p=2",
+        "-count=1",
+        "-json",
+        "-timeout=60s",
+        "./tools/language-docs",
+        "-run",
+        "^(TestGeneratedReferenceIncludesSeparateMacroContracts|TestP15D01PrimaryParameterContract|TestP15D01AllGeneratedSignaturesAndCategories|TestP15D01CheckGateProducesAndRejectsFaults)$"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 5.917763,
+      "finished_utc": "2026-12-08T03:25:04.128461+00:00",
+      "label": "go-controls",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505432,
+      "process_group": 2505432,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:24:58.210371+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088738,
+        "mtime_ns": 1796700298210689617,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/go-controls.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 18282,
+        "device": 2049,
+        "inode": 11088737,
+        "mtime_ns": 1796700304078197421,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/go-controls.stdout.original",
+        "sha256": "ac7fc408910b66d406d12a62fd4c3d09023b33505aa7f4ccf31bfd675e8c4391"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/cherri",
+        "--capabilities-json"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.072087,
+      "finished_utc": "2026-12-08T03:25:04.230546+00:00",
+      "label": "trigger-capabilities",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505689,
+      "process_group": 2505689,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:04.158078+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088741,
+        "mtime_ns": 1796700304158443426,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-capabilities.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 70598,
+        "device": 2049,
+        "inode": 11088740,
+        "mtime_ns": 1796700304196209655,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-capabilities.stdout.original",
+        "sha256": "b1078c7e6ebda81c7c7e8bc6ce5da8cd3e84904022c0209c1dff19dddfdbc533"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/cherri",
+        "--actions-json"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.276335,
+      "finished_utc": "2026-12-08T03:25:04.522412+00:00",
+      "label": "action-catalog",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505693,
+      "process_group": 2505693,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:04.245744+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088744,
+        "mtime_ns": 1796700304246214838,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/action-catalog.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 442323,
+        "device": 2049,
+        "inode": 11088743,
+        "mtime_ns": 1796700304468237854,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/action-catalog.stdout.original",
+        "sha256": "2d5925b596ce6dc2c2e3618bbc82083ee8ec552c45068071252fd3e1a996f21c"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 180,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "run",
+        "-p=2",
+        "./tools/language-docs",
+        "--triggers",
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/triggers-reference.generated.md"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.266827,
+      "finished_utc": "2026-12-08T03:25:04.842576+00:00",
+      "label": "trigger-generate",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505697,
+      "process_group": 2505697,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:04.575452+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088747,
+        "mtime_ns": 1796700304575726433,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-generate.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 162,
+        "device": 2049,
+        "inode": 11088746,
+        "mtime_ns": 1796700304790271236,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-generate.stdout.original",
+        "sha256": "a120b8eb28ab1832a5f55d57111ba90c4e0ab74014a14c5c2285fc6fbe234776"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 180,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "run",
+        "-p=2",
+        "./tools/language-docs",
+        "--triggers",
+        "--check",
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/triggers-reference.generated.md"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.520788,
+      "finished_utc": "2026-12-08T03:25:05.364405+00:00",
+      "label": "trigger-check",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505729,
+      "process_group": 2505729,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:04.843448+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088751,
+        "mtime_ns": 1796700304843620097,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-check.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 167,
+        "device": 2049,
+        "inode": 11088750,
+        "mtime_ns": 1796700305334327634,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/trigger-check.stdout.original",
+        "sha256": "cdf393bb0f2bdcfa39c5d577e1050b1e0ce22e8cee9dc76951f272f0a47f828c"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.00655,
+      "finished_utc": "2026-12-08T03:25:05.375729+00:00",
+      "label": "after-cache-1",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505761,
+      "process_group": 2505761,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:05.368908+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088754,
+        "mtime_ns": 1796700305369171037,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-cache-1.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 41,
+        "device": 2049,
+        "inode": 11088753,
+        "mtime_ns": 1796700305372331574,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-cache-1.stdout.original",
+        "sha256": "e0a4c0bc17b73b819295a82a70d8432ca073b3db68b565c9b2a712053f4c134f"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "status",
+        "--porcelain",
+        "--untracked-files=all",
+        "--ignored=matching"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.121666,
+      "finished_utc": "2026-12-08T03:25:05.498820+00:00",
+      "label": "after-cache-2",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505762,
+      "process_group": 2505762,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:05.376917+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088757,
+        "mtime_ns": 1796700305377166644,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-cache-2.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088756,
+        "mtime_ns": 1796700305377166644,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-cache-2.stdout.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "remote",
+        "get-url",
+        "origin"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.004858,
+      "finished_utc": "2026-12-08T03:25:05.504862+00:00",
+      "label": "after-cache-3",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505783,
+      "process_group": 2505783,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:05.499756+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088760,
+        "mtime_ns": 1796700305500002385,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-cache-3.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 44,
+        "device": 2049,
+        "inode": 11088759,
+        "mtime_ns": 1796700305502345051,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-cache-3.stdout.original",
+        "sha256": "42297efb7e5b0808301458532988fd3db681e75d0c3b539058442b57d00a58c0"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "go",
+        "version",
+        "-m",
+        "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/cherri"
+      ],
+      "cwd": "/",
+      "elapsed_seconds": 0.009465,
+      "finished_utc": "2026-12-08T03:25:05.515492+00:00",
+      "label": "after-cache-4",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505784,
+      "process_group": 2505784,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:05.505760+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088763,
+        "mtime_ns": 1796700305506026991,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-cache-4.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 3219,
+        "device": 2049,
+        "inode": 11088762,
+        "mtime_ns": 1796700305510345881,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-cache-4.stdout.original",
+        "sha256": "f705fe60143ac6effc4d3f022fd34c85071c654b309826b28ab3e0547e93f45e"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.018426,
+      "finished_utc": "2026-12-08T03:25:05.870526+00:00",
+      "label": "after-compiler-head",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505789,
+      "process_group": 2505789,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:05.851444+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088767,
+        "mtime_ns": 1796700305852082513,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-compiler-head.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 41,
+        "device": 2049,
+        "inode": 11088766,
+        "mtime_ns": 1796700305862382374,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-compiler-head.stdout.original",
+        "sha256": "e0a4c0bc17b73b819295a82a70d8432ca073b3db68b565c9b2a712053f4c134f"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.012049,
+      "finished_utc": "2026-12-08T03:25:05.885395+00:00",
+      "label": "after-compiler-root",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505791,
+      "process_group": 2505791,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:05.871646+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088770,
+        "mtime_ns": 1796700305872383410,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-compiler-root.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 71,
+        "device": 2049,
+        "inode": 11088769,
+        "mtime_ns": 1796700305879668991,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-compiler-root.stdout.original",
+        "sha256": "e00bb88a52837a37ecd5734a39945d58dab7905e22a8308a3bb58a35de0dd06d"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=all",
+        "--ignored=matching"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.227073,
+      "finished_utc": "2026-12-08T03:25:06.114111+00:00",
+      "label": "after-compiler-status",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505792,
+      "process_group": 2505792,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:05.886752+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088773,
+        "mtime_ns": 1796700305887045939,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-compiler-status.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088772,
+        "mtime_ns": 1796700305887045939,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-compiler-status.stdout.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "ls-files",
+        "--stage",
+        "-z"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.035542,
+      "finished_utc": "2026-12-08T03:25:06.151050+00:00",
+      "label": "after-compiler-stage",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505813,
+      "process_group": 2505813,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:06.115189+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088776,
+        "mtime_ns": 1796700306115501904,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-compiler-stage.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 1424105,
+        "device": 2049,
+        "inode": 11088775,
+        "mtime_ns": 1796700306135311700,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-compiler-stage.stdout.original",
+        "sha256": "9a7490628d6793abed791558e075d5e4720926417884f7950d4dfdd60a40aace"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "ls-files",
+        "-v",
+        "-z"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/cache/src",
+      "elapsed_seconds": 0.018956,
+      "finished_utc": "2026-12-08T03:25:06.187877+00:00",
+      "label": "after-compiler-flags",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505814,
+      "process_group": 2505814,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:06.168529+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088779,
+        "mtime_ns": 1796700306168843505,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-compiler-flags.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 899993,
+        "device": 2049,
+        "inode": 11088778,
+        "mtime_ns": 1796700306181913414,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-compiler-flags.stdout.original",
+        "sha256": "cc86473c6eb733a1b499090c16574dc84d7322c0c47016d662233f651d8f2469"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.005656,
+      "finished_utc": "2026-12-08T03:25:06.289798+00:00",
+      "label": "after-docs-head",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505815,
+      "process_group": 2505815,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:06.283560+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088782,
+        "mtime_ns": 1796700306284118541,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-head.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 41,
+        "device": 2049,
+        "inode": 11088781,
+        "mtime_ns": 1796700306286426331,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-head.stdout.original",
+        "sha256": "133a158885e717042b54569734bf588a8dc8f2c7620d85357f9421a9619e8b47"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.005307,
+      "finished_utc": "2026-12-08T03:25:06.295990+00:00",
+      "label": "after-docs-root",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505816,
+      "process_group": 2505816,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:06.290524+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088785,
+        "mtime_ns": 1796700306290692841,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-root.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 66,
+        "device": 2049,
+        "inode": 11088784,
+        "mtime_ns": 1796700306292426953,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-root.stdout.original",
+        "sha256": "89e3ff255daa56b2a0310fbe8b78f09ce94203442d542bcc505f43abbe6004c6"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=all",
+        "--ignored=matching"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.017636,
+      "finished_utc": "2026-12-08T03:25:06.314962+00:00",
+      "label": "after-docs-status",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505817,
+      "process_group": 2505817,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:06.297092+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088788,
+        "mtime_ns": 1796700306297323686,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-status.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088787,
+        "mtime_ns": 1796700306297323686,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-status.stdout.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "ls-files",
+        "--stage",
+        "-z"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.004791,
+      "finished_utc": "2026-12-08T03:25:06.321101+00:00",
+      "label": "after-docs-stage",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505818,
+      "process_group": 2505818,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:06.316015+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088791,
+        "mtime_ns": 1796700306316306081,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-stage.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 39833,
+        "device": 2049,
+        "inode": 11088790,
+        "mtime_ns": 1796700306320028956,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-stage.stdout.original",
+        "sha256": "9d730acf29b90340ea077fabbc882dc65c87aeebdbd8e6e1d5691a5839f9379d"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "--no-replace-objects",
+        "ls-files",
+        "-v",
+        "-z"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.004717,
+      "finished_utc": "2026-12-08T03:25:06.327302+00:00",
+      "label": "after-docs-flags",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505819,
+      "process_group": 2505819,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:06.322274+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088794,
+        "mtime_ns": 1796700306322590572,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-flags.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 23321,
+        "device": 2049,
+        "inode": 11088793,
+        "mtime_ns": 1796700306326018561,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-flags.stdout.original",
+        "sha256": "4fec805e406fc3ce6266721e3ac290f7d67da6b5abf18ed227e2e7840adf0d81"
+      },
+      "timed_out": false
+    },
+    {
+      "budget_seconds": 15,
+      "cleanup_complete": true,
+      "command": [
+        "git",
+        "remote",
+        "get-url",
+        "origin"
+      ],
+      "cwd": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/docs",
+      "elapsed_seconds": 0.0045,
+      "finished_utc": "2026-12-08T03:25:06.340403+00:00",
+      "label": "after-docs-origin",
+      "orphaned_group": false,
+      "passed": true,
+      "pid": 2505820,
+      "process_group": 2505820,
+      "returncode": 0,
+      "signals": [],
+      "started_utc": "2026-12-08T03:25:06.335673+00:00",
+      "state": "TERMINAL",
+      "stderr": {
+        "bytes": 0,
+        "device": 2049,
+        "inode": 11088797,
+        "mtime_ns": 1796700306335897850,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-origin.stderr.original",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 52,
+        "device": 2049,
+        "inode": 11088796,
+        "mtime_ns": 1796700306337431618,
+        "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/after-docs-origin.stdout.original",
+        "sha256": "2428cb589ee40cc0f266751b17f908fd3bc7e98c7853dda0361483b9e20df3c5"
+      },
+      "timed_out": false
+    }
+  ],
+  "reference": {
+    "catalog_cli_match": true,
+    "compiler_macros": 17,
+    "complete_byte_equality": true,
+    "frontmatter_bytes": 119,
+    "headings": 736,
+    "native_actions": 719,
+    "native_identity_match": true,
+    "reference_sha256": "f0573281c057860589b53f847c6eba905c5c03094a0a15ac2fd2ab1dc8949b00",
+    "schema_fingerprint": "d66674e5fa940b1b49a5a1f4a791c58ea04ff5b712bb219f1c99314ef37f9e79"
+  },
+  "schema": "cherri.docs-generated-reference-ci/v1",
+  "scope": "Actual pinned CLI generation, unchanged --check and fixed Go controls; no publication or full179 claim.",
+  "sources_unchanged": true,
+  "started_utc": "2026-12-08T03:24:38.559708+00:00",
+  "trigger_generated": {
+    "bytes": 12752,
+    "device": 2049,
+    "inode": 11088748,
+    "mtime_ns": 1796700304790271236,
+    "path": "/mnt/development/projects/cherri-release-first-docs-56e4fbd8/evidence/generation719/triggers-reference.generated.md",
+    "sha256": "437171c719513195c11124614ca5eaa8429c81cb79a891d2ff8a4668258cec53"
+  },
+  "trigger_reference": {
+    "capabilities_match": true,
+    "complete_byte_equality": true,
+    "families": [
+      "airplaneMode",
+      "alarm",
+      "app",
+      "arrive",
+      "battery",
+      "bluetooth",
+      "carPlay",
+      "charging",
+      "diskMount",
+      "display",
+      "email",
+      "file",
+      "focus",
+      "folder",
+      "keyboard",
+      "leave",
+      "lowPowerMode",
+      "message",
+      "nfc",
+      "notification",
+      "screenshot",
+      "sleep",
+      "soundRecognition",
+      "stageManager",
+      "timeOfDay",
+      "wallet",
+      "wifi",
+      "workout"
+    ],
+    "fingerprint": "c99846df7e907e8a3d005642d65a7367ea86de751a9c4559fc427465021b952a",
+    "frontmatter_bytes": 120,
+    "reference_sha256": "437171c719513195c11124614ca5eaa8429c81cb79a891d2ff8a4668258cec53",
+    "trigger_families": 28
+  }
+}

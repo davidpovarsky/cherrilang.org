@@ -1,12 +1,12 @@
 {
   "actionCount": 11,
-  "compilerBinarySHA256": "b8ed6b5d312d8ecf839a8778ecd660bd640e46f636e1e96476ed3a7d4773ed6a",
-  "compilerCommit": "35e3669c0e984eca2cd7b5a0f299c9e6a9b02d39",
+  "compilerBinarySHA256": "2a92a9c997f71bf9c6954c46be24564717ef356811235cabd5470d5b17025a54",
+  "compilerCommit": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
   "dialect": "v2",
   "name": "Hello in two languages",
   "nativeRuntimeInvocations": 0,
   "schema": "cherri-site-preview-sample/1",
-  "shortcutSHA256": "40fdc9be4ce34d2617ea45e6e350cc0455afa760347f8e2275aeee30a4f513ac",
+  "shortcutSHA256": "1a1f8cfcfb4aadd107b63e3d7f61dba1b03a3a4ea18b1619c06bbf164ebaf550",
   "signed": false,
   "sourceSHA256": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf"
 }

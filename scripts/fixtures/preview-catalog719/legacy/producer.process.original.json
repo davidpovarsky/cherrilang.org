@@ -1,0 +1,62 @@
+{
+  "argv": [
+    "/mnt/development/cherri-continuous-apple-journal-11243ca6/bin/cherri-journal719-qualification01",
+    "/mnt/development/cherri-final-apple-notes-af233cf2/source/tests/apple-journal-workflows-20261207/workflow-legacy.cherri",
+    "--mode=legacy",
+    "--output=/mnt/development/cherri-continuous-apple-journal-11243ca6/evidence/final-cli01/legacy.shortcut",
+    "--skip-sign"
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 20,
+  "effectiveCommandSeconds": 20.00001854391303,
+  "elapsedSeconds": 0.0531857080059126,
+  "error": null,
+  "exitCode": 0,
+  "finishedAt": "2026-12-07T18:33:05.279732+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "compile-legacy",
+  "ownerElapsedSeconds": 0.30703058396466076,
+  "pgid": 2192853,
+  "pid": 2192853,
+  "sid": 2192853,
+  "startedAt": "2026-12-07T18:33:05.227141+00:00",
+  "status": "PASS",
+  "stderr": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 240
+}

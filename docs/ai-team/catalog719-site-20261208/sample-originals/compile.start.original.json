@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "taskset",
+    "-c",
+    "0,1",
+    "/mnt/development/projects/agent-evidence/cherri-release-first-56e4fbd8/compiler-core/cherri-linux",
+    "compile",
+    "/mnt/development/projects/cherri-release-first-site719-56e4fbd8/evidence/sample01/sample.cherri",
+    "--mode=v2",
+    "--skip-sign",
+    "--no-ansi",
+    "--output",
+    "/mnt/development/projects/cherri-release-first-site719-56e4fbd8/evidence/sample01/sample.shortcut"
+  ],
+  "cancelled": false,
+  "commandSeconds": 15,
+  "effectiveCommandSeconds": 15.000004598987289,
+  "error": null,
+  "exitCode": null,
+  "name": "compile",
+  "ownershipVerified": true,
+  "pgid": 2526136,
+  "pid": 2526136,
+  "sid": 2526136,
+  "startedAt": "2026-12-08T03:56:13.219806+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 45
+}

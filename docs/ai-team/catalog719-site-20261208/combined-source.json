@@ -1,0 +1,14 @@
+{
+  "base": "b1c4b057fd32597522e684772557624054e449ce",
+  "titleSource": "f87f30ad3c88e31ca54dd25754e1d9d2241535ad",
+  "combinedCommit": "484cb4cd10d6216f64d0f733f551d5069d05f44c",
+  "branch": "release/site719-title-56e4fbd8",
+  "source": "/mnt/development/projects/cherri-release-first-site719-56e4fbd8/source",
+  "clean": true,
+  "compiler": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
+  "generatedDocsActions": 719,
+  "previewCatalogActions": 717,
+  "catalog719Adoption": "NEXT_SOURCE_PREPARATION",
+  "newTests": 0,
+  "publication": false
+}

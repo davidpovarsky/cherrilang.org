@@ -1,0 +1,62 @@
+{
+  "argv": [
+    "/mnt/development/cherri-continuous-apple-journal-11243ca6/bin/cherri-journal719-qualification01",
+    "/mnt/development/cherri-final-apple-notes-af233cf2/source/tests/apple-journal-workflows-20261207/workflow-v2.cherri",
+    "--mode=v2",
+    "--output=/mnt/development/cherri-continuous-apple-journal-11243ca6/evidence/final-cli01/v2.shortcut",
+    "--skip-sign"
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 20,
+  "effectiveCommandSeconds": 20.00000892195385,
+  "elapsedSeconds": 0.1528062759898603,
+  "error": null,
+  "exitCode": 0,
+  "finishedAt": "2026-12-07T18:33:21.084157+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "compile-v2",
+  "ownerElapsedSeconds": 16.111287391977385,
+  "pgid": 2192924,
+  "pid": 2192924,
+  "sid": 2192924,
+  "startedAt": "2026-12-07T18:33:20.931764+00:00",
+  "status": "PASS",
+  "stderr": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 240
+}
