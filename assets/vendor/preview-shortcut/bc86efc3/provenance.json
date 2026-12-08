@@ -1,0 +1,32 @@
+{
+  "schema": "cherri-preview-vendored-package/1",
+  "repository": "https://github.com/davidpovarsky/preview-shortcut",
+  "sourceCommit": "bc86efc384bc0dd589efe2bd674583c1aa4dfc85",
+  "deliveryCommit": "bc86efc384bc0dd589efe2bd674583c1aa4dfc85",
+  "packageSHA256": "2372d731f81293586b8f1a3d288a75173f34f65c92fdf3bf89bbd67b5f70e05e",
+  "files": {
+    "main.mjs": "e28fcb776fa0de84f87e9e7b177f31916cfedcb5bc06ebd0c3a11a39def4d204",
+    "main.css": "4956d69c4841ca160fd0842986e01024026b0b722749e3c64f6c7492ee0f24ec",
+    "LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
+  },
+  "catalog": {
+    "compilerCommit": "b8a21b96c51008e8250afec42c5723945285fa78",
+    "version": "2",
+    "count": 722,
+    "sha256": "1d7488e4ae9ec9ad83ad72adde3372e6387579bb079697583575ca6718d295d9",
+    "assetPath": "assets/vendor/preview-shortcut/compiler-c4886252/catalog.original.json",
+    "originalAssetCompilerCommit": "c48862524e65682d56b70dbe52d0a8431751ddf3",
+    "freshCLIBytesIdentical": true
+  },
+  "runtimeBase": {
+    "deliveryCommit": "6bf4919db61cdd0c6001483c159e5554bf24328b",
+    "packageSHA256": "83092970543251251e1d425b380bc48747934792b29b125e74124cd91e787be9",
+    "stylesheetAndLicenseByteIdentical": true,
+    "sourceDifference": "Only the original explicit-zero and literal Between corrections in src/actions/if-otherwise.ts. All 36 other product files equal 6bf."
+  },
+  "componentQualificationSHA256": "c549a4bd3ca7e8f9c3714485bc8e1175e27c2e8ab2b3e2764525f5c6e486fabf",
+  "independentReviewStatus": "PASS_COMPONENT_SOURCE_AND_ACTUAL_PACKAGE_SCOPE",
+  "independentReviewSHA256": "1da0878c5735c4a5e14ecb52fd630baa1991a42d0d38e033dd6d71d972361254",
+  "compiledExportQualificationSHA256": "4d54e4dbdb877c20f4ad575dda8c0e094bd79010b00a7b6381c94b745d67d927",
+  "qualification": "The source and actual zero/Between package qualification were independently accepted. Twelve additional original lifecycle, bytes and parameter compiled-export cases passed and are retained separately. This website adoption awaits its own source-bound qualification and required CI; no native, publication or full-project acceptance is implied."
+}

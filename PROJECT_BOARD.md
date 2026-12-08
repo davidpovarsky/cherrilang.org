@@ -175,3 +175,18 @@ canonical compiler/catalog before publication and installed-consumer intake.
 ## 2026-12-08 — Coherent canonical 722 documentation and Preview candidate
 
 Bind both original Docs producers to compiler c4886252, adopt its canonical generated 722-action reference and exact catalog, and retain the 719 previous catalog objects unchanged. The original sample producer compiled the existing nested example once with this compiler. Add seven source-frozen Books consumer cases using six original qualified unsigned fixtures, retaining all previous drivers and explicit device gates. Source preparation and D03 contract qualification are separate from required hosted CI, publication, installed-consumer acceptance and the ongoing native release.
+
+
+## 2026-12-08 — Quantity documentation and qualified Preview package
+
+Bind both original documentation producers to compiler b8a21b96 and copy its
+complete generated Quantity reference. Keep the canonical 722-action catalog,
+all original fixtures, the previous compiled example and every earlier vendor
+asset byte-identical with their original provenance.
+
+Adopt the exact bc86efc3 package in a new immutable vendor directory. Its only
+new production source change carries the original explicit-zero and literal
+Between corrections; the existing stylesheet and license remain exact. The
+original twelve affected package cases and twelve compiled-export consumer
+cases are separate recorded results. Website integration, required hosted CI,
+publication and formal D03 acceptance remain separate gates.
