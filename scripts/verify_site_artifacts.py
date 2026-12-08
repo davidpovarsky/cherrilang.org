@@ -18,6 +18,7 @@ class PageText(HTMLParser):
         self.parts = []
         self.links = []
         self.resources = []
+        self.frames = []
         self.start_links = []
         self.navigation_links = []
         self.in_navigation = 0
@@ -48,6 +49,8 @@ class PageText(HTMLParser):
             self.resources.append(attrs["src"])
         if tag == "link" and attrs.get("href"):
             self.resources.append(attrs["href"])
+        if tag == "iframe":
+            self.frames.append(attrs)
 
     def handle_endtag(self, tag):
         if self.heading is not None and tag == self.heading["level"]:
@@ -263,6 +266,53 @@ def verify_action_identities(parsed, names, action_rows, page_title):
             "actionAnchorBindingsVerified": True}
 
 
+def verify_preview_page(site, root, search, baseurl, current_routes):
+    reference = root / "fork-language/preview.md"
+    if not reference.exists():
+        return {}
+    if not reference.is_file() or reference.is_symlink():
+        raise RuntimeError("Preview source must be a regular current documentation page")
+    source = reference.read_text(encoding="utf-8")
+    frontmatter = re.match(r"\A---\r?\n(.*?)\r?\n---(?:\r?\n|$)", source, re.DOTALL)
+    titles = re.findall(r"^title:\s*(\S[^\r\n]*?)\s*$", frontmatter[1], re.MULTILINE) if frontmatter else []
+    routes = re.findall(r"^permalink:\s*(/\S+)\s*$", frontmatter[1], re.MULTILINE) if frontmatter else []
+    if len(titles) != 1 or routes != ["/fork-language/preview"]:
+        raise RuntimeError("Preview source has no unique canonical title and route")
+    source_parser = PageText()
+    source_parser.feed(source)
+    if (len(source_parser.frames) != 1 or
+            not re.fullmatch(r"\{\{\s*(['\"])/assets/shortcut-preview/index\.html\1\s*\|\s*relative_url\s*\}\}",
+                             source_parser.frames[0].get("src", "")) or
+            not source_parser.frames[0].get("title")):
+        raise RuntimeError("Preview source does not bind its original interactive entry")
+    page = built_page(site, routes[0])
+    parsed = inspect_page(page)
+    entry = baseurl + "/assets/shortcut-preview/index.html"
+    if (len(parsed.frames) != 1 or parsed.frames[0].get("src") != entry or
+            parsed.frames[0].get("title") != source_parser.frames[0]["title"]):
+        raise RuntimeError("rendered preview page has an unbound interactive frame")
+    if parsed.links.count(entry) != 1:
+        raise RuntimeError("rendered preview page has an unbound standalone entry")
+    if sum(name == titles[0] for _, name in parsed.section_headings) != 1:
+        raise RuntimeError("rendered preview page lost its canonical heading identity")
+    built_page(site, "/assets/shortcut-preview/index.html")
+    for current in current_routes:
+        current_page = inspect_page(built_page(site, current[len(baseurl):] or "/"))
+        if current_page.navigation_links.count(baseurl + routes[0]) != 1:
+            raise RuntimeError("rendered preview page is absent from current navigation: " + current)
+    rows = [row for row in search.values()
+            if urlsplit(str(row.get("relUrl", ""))).path.rstrip("/") == routes[0]]
+    if (len(rows) != 1 or rows[0].get("relUrl") != routes[0] or
+            rows[0].get("url") != baseurl + routes[0] or
+            rows[0].get("doc") != titles[0] or rows[0].get("title") != titles[0] or
+            not isinstance(rows[0].get("content"), str) or not rows[0]["content"].strip()):
+        raise RuntimeError("preview search index lost its canonical page identity")
+    return {"sourcePreviewPageSha256": sha256(reference),
+            "renderedPreviewPage": page.relative_to(site).as_posix(),
+            "renderedPreviewPageSha256": sha256(page), "previewSearchEntries": len(rows),
+            "previewEntryPointBindingsVerified": True}
+
+
 def verify(site, root, baseurl="/cherrilang.org"):
     baseurl = baseurl.rstrip("/")
     if not baseurl.startswith("/") or "?" in baseurl or "#" in baseurl or ".." in baseurl:
@@ -311,6 +361,7 @@ def verify(site, root, baseurl="/cherrilang.org"):
             )
 
     action_identities = verify_action_identities(parser, names, action_rows, page_titles[0])
+    preview = verify_preview_page(site, root, search, baseurl, entry_points["currentSearchRoutes"])
 
     module = ast.parse((root / "scripts/smoke_test_snippets.py").read_text(encoding="utf-8"))
     compiler_commit = None
@@ -335,6 +386,7 @@ def verify(site, root, baseurl="/cherrilang.org"):
         **entry_points,
         **triggers,
         **action_identities,
+        **preview,
         "docsCommit": docs_commit,
         "compilerCommit": compiler_commit,
         "sourceTreeClean": True,

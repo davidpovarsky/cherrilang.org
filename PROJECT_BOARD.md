@@ -160,3 +160,14 @@ Older completed/superseded items that still have historical value.
 
 - Combine the exact current compiler documentation and accepted title wrapping, then adopt the unchanged original current719 catalog bytes. All 717 prior records remain exact; only the two qualified Journal records are added. Preserve the historical catalogs, fixtures and browser drivers.
 - The original sample producer compiled the existing nested Hebrew example once with compiler257acc and retained all 11 identifiers. Prepare separate Journal Legacy/V2/fallback consumer cases without replaying accepted component or site suites. [Source and actual sample provenance](docs/ai-team/catalog719-site-20261208/README.md) retain the original boundaries; required hosted CI and public deployment remain pending.
+
+## 2026-12-08 — Source-bound Preview publication evidence (proposal)
+
+The additive site verifier binds the current Preview source title/permalink,
+search overview, interactive iframe, standalone entry and current navigation.
+Its five new receipt fields accompany six real-artifact corruption controls;
+all nineteen previous controls and exact restoration checks are byte-preserved.
+This is a source-only proposal: no new site build, behavioral controls, Pages
+publication or D03 acceptance has run. The first beta and current 719 runtime
+assets remain unchanged; a future 722 tuple must select and generate its own
+canonical compiler/catalog before publication and installed-consumer intake.

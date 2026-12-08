@@ -194,6 +194,53 @@ def main():
 
     rejected("action-search-name-prefix-is-not-identity", search,
              action_name_prefix_only, "action search index lost action identity in its canonical section")
+    if "sourcePreviewPageSha256" in baseline:
+        def preview_keys(data):
+            return [key for key, row in data.items()
+                    if verifier.urlsplit(str(row.get("relUrl", ""))).path.rstrip("/") == "/fork-language/preview"]
+
+        def missing_preview_route(raw):
+            data = json.loads(raw)
+            for key in preview_keys(data):
+                del data[key]
+            return json.dumps(data).encode()
+
+        def duplicate_preview_overview(raw):
+            data = json.loads(raw)
+            keys = preview_keys(data)
+            if len(keys) != 1 or "synthetic-duplicate-preview-overview" in data:
+                raise RuntimeError("Expected the single actual Preview page overview")
+            data["synthetic-duplicate-preview-overview"] = dict(data[keys[0]])
+            return json.dumps(data).encode()
+
+        def unbound_preview_title(raw):
+            data = json.loads(raw)
+            keys = preview_keys(data)
+            if len(keys) != 1:
+                raise RuntimeError("Expected the single actual Preview page overview")
+            data[keys[0]]["title"] = "Synthetic unbound Preview overview"
+            return json.dumps(data).encode()
+
+        rejected("missing-preview-search-route", search, missing_preview_route,
+                 "Default search omits a current documentation route")
+        rejected("duplicate-preview-search-overview", search, duplicate_preview_overview,
+                 "preview search index lost its canonical page identity")
+        rejected("unbound-preview-search-title", search, unbound_preview_title,
+                 "preview search index lost its canonical page identity")
+        preview = site / baseline["renderedPreviewPage"]
+        entry = (args.baseurl + "/assets/shortcut-preview/index.html").encode()
+        rejected("broken-preview-frame-target-with-text-retained", preview,
+                 lambda raw: raw.replace(b'<iframe src="' + entry + b'"',
+                                         b'<iframe src="#broken-preview-frame"', 1),
+                 "rendered preview page has an unbound interactive frame")
+        rejected("missing-preview-fallback-with-text-retained", preview,
+                 lambda raw: raw.replace(b'<a href="' + entry + b'">',
+                                         b'<a href="#removed-standalone-preview-entry">', 1),
+                 "rendered preview page has an unbound standalone entry")
+        rejected("missing-preview-navigation-entry", site / "index.html",
+                 lambda raw: raw.replace(('href="' + args.baseurl + '/fork-language/preview"').encode(),
+                                         b'href="#removed-preview-navigation"', 1),
+                 "rendered preview page is absent from current navigation")
     if inventory(site) != before:
         raise RuntimeError("Negative controls did not restore the exact built artifacts")
     restored = verifier.verify(site, root, args.baseurl)
