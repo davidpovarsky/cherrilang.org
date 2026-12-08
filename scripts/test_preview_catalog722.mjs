@@ -148,7 +148,7 @@ async function open(page) {
 async function upload(page, family) {
   const {spec, bytes} = fixtures[family];
   await page.locator('#shortcut-file').setInputFiles({name: spec.filename, mimeType: 'application/octet-stream', buffer: bytes});
-  await page.waitForFunction(({name, count}) => document.querySelector('#preview-status').textContent === name + ' — ' + count + ' actions loaded.',
+  await page.waitForFunction(({name, count}) => document.querySelector('#preview-status').textContent === name + ' — ' + count + (count === 1 ? ' action loaded.' : ' actions loaded.'),
     {name: spec.filename, count: spec.actionCount});
   assert.equal(await cards(page).count(), spec.actionCount);
   assert.equal(await page.locator('#preview-error').isVisible(), false);
