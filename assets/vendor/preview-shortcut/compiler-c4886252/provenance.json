@@ -1,0 +1,17 @@
+{
+  "schema": "cherri-site-canonical-catalog/1",
+  "compilerCommit": "c48862524e65682d56b70dbe52d0a8431751ddf3",
+  "compilerBinarySHA256": "62824f11ba440ba5b8b26a2a26781a2d61f42663a09e5bf72b0e6706a16ea624",
+  "catalogSHA256": "1d7488e4ae9ec9ad83ad72adde3372e6387579bb079697583575ca6718d295d9",
+  "count": 722,
+  "origin": "Original canonical --actions-json bytes in ROOT postbeta-generator02/receipt.json",
+  "sourceReceiptSHA256": "c4ef6c54126a678bacfb5f52826d34e37e0b168b8a5580cafa950ff31f1eb490",
+  "previousCatalogSHA256": "2d5925b596ce6dc2c2e3618bbc82083ee8ec552c45068071252fd3e1a996f21c",
+  "unchangedPreviousRows": 719,
+  "addedActions": [
+    "changeBookTextSize",
+    "openBookTableOfContents",
+    "setAudiobookSleepTimer"
+  ],
+  "nativeRuntimeInvocations": 0
+}

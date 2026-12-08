@@ -1,0 +1,2 @@
+#define name ExecTest
+changeBookTextSize(ShortcutInput, ShortcutInput)

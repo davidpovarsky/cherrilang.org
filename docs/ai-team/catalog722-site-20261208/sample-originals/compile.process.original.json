@@ -1,0 +1,68 @@
+{
+  "argv": [
+    "taskset",
+    "-c",
+    "0,1",
+    "/mnt/development/projects/agent-evidence/cherri-release-first-56e4fbd8/postbeta-generator02/cherri-bootstrap",
+    "compile",
+    "/mnt/development/projects/cherri-release-consumers722-56e4fbd8/evidence/sample01/sample.cherri",
+    "--mode=v2",
+    "--skip-sign",
+    "--no-ansi",
+    "--output",
+    "/mnt/development/projects/cherri-release-consumers722-56e4fbd8/evidence/sample01/sample.shortcut"
+  ],
+  "cancelSignal": null,
+  "cancelled": false,
+  "cleanup": {
+    "after": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "before": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "errors": [],
+    "groupSignalAuthorized": true,
+    "noLiveGroupMembers": true,
+    "parentReaped": true,
+    "signals": []
+  },
+  "commandSeconds": 15,
+  "effectiveCommandSeconds": 15.000004566041753,
+  "elapsedSeconds": 0.07970033201854676,
+  "error": null,
+  "exitCode": 0,
+  "finishedAt": "2026-12-08T06:42:49.937439+00:00",
+  "groupAtParentExit": {
+    "kernelGroupExists": false,
+    "live": false,
+    "members": [],
+    "state": "ABSENT"
+  },
+  "name": "compile",
+  "ownerElapsedSeconds": 0.07983139902353287,
+  "pgid": 2663753,
+  "pid": 2663753,
+  "sid": 2663753,
+  "startedAt": "2026-12-08T06:42:49.857959+00:00",
+  "status": "PASS",
+  "stderr": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 0,
+    "complete": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timedOut": false,
+  "wholeDeadlineExceeded": false,
+  "wholeOwnerSeconds": 45
+}

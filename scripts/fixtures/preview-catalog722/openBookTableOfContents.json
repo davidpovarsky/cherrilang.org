@@ -1,0 +1,101 @@
+{
+  "name": "openBookTableOfContents",
+  "shortcutIdentifier": "com.apple.iBooksX.OpenTableOfContentsIntent",
+  "compilerConstruct": false,
+  "legacySupported": true,
+  "legacySource": "#define name ExecTest\nopenBookTableOfContents(ShortcutInput)",
+  "legacyEmittedIdent": "com.apple.iBooksX.OpenTableOfContentsIntent",
+  "v2Supported": true,
+  "v2Source": "openBookTableOfContents(ShortcutInput)",
+  "v2EmittedIdent": "com.apple.iBooksX.OpenTableOfContentsIntent",
+  "plistIdentifierVerified": true,
+  "parameterContractVerified": true,
+  "decompileSupported": true,
+  "decompileMode": "native_cherri_call",
+  "decompiledSource": "#define from watch, search\n\nopenBookTableOfContents(ShortcutInput)",
+  "roundTripVerified": true,
+  "structuralRoundTripPass": true,
+  "comparisonModeUsed": "FULL_WORKFLOW_SEMANTIC_COMPARISON",
+  "nativeSpecimenParityStatus": "NEEDS_EVIDENCE",
+  "appleRuntimeExecutedStatus": "BLOCKED_DEVICE",
+  "verificationStatuses": [
+    "CATALOG_DISCOVERED",
+    "SCHEMA_REGISTERED",
+    "LEGACY_COMPILE_PASS",
+    "V2_COMPILE_PASS",
+    "PLIST_IDENTIFIER_PASS",
+    "PARAMETER_CONTRACT_PASS",
+    "DECOMPILE_PASS",
+    "STRUCTURAL_ROUNDTRIP_PASS",
+    "NEEDS_EVIDENCE",
+    "BLOCKED_DEVICE"
+  ],
+  "emittedKeysSample": [
+    "AppIntentDescriptor",
+    "UUID",
+    "target"
+  ],
+  "parameterContractDetails": {
+    "actionName": "openBookTableOfContents",
+    "shortcutIdentifier": "com.apple.iBooksX.OpenTableOfContentsIntent",
+    "compilerConstruct": false,
+    "requiredParams": {
+      "status": "PASS",
+      "subKind": "REQUIRED_PARAMS_EMITTED",
+      "testName": "RequiredParams_openBookTableOfContents",
+      "testInput": "#define name ExecTest\nopenBookTableOfContents(ShortcutInput)",
+      "expectedBehavior": "valid required arguments compile and emit expected wire keys",
+      "actualBehavior": "compiled 1 required arg(s) with verified wire keys",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#RequiredParams"
+    },
+    "missingRequiredRejected": {
+      "status": "PASS",
+      "subKind": "POSITIONAL_REQUIRED_REJECTED",
+      "testName": "MissingRequiredRejected_openBookTableOfContents",
+      "testInput": "#define name ParamContractTest\nopenBookTableOfContents()",
+      "expectedBehavior": "compiler rejects missing required argument",
+      "actualBehavior": "rejected with error: Missing required 1st argument 'book'.\n\n### Open Table of Contents\n\nOpens the table of contents for a supplied Books book reference.\n\n```\nopenBookTableOfContents(variable book)\n```",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#MissingRequiredRejected"
+    },
+    "optionalParams": {
+      "status": "NOT_APPLICABLE",
+      "subKind": "NO_OPTIONAL_PARAMS",
+      "testName": "OptionalParams_openBookTableOfContents",
+      "expectedBehavior": "action has 0 optional parameters",
+      "actualBehavior": "0 optional parameters declared in schema",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#OptionalParams"
+    },
+    "enumValidation": {
+      "status": "NOT_APPLICABLE",
+      "subKind": "NO_ENUM_PARAMS",
+      "testName": "EnumValidation_openBookTableOfContents",
+      "expectedBehavior": "action has no enum-constrained parameters",
+      "actualBehavior": "0 enum parameters declared in schema",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#EnumValidation"
+    },
+    "dynamicReference": {
+      "status": "PASS",
+      "subKind": "DYNAMIC_VARIABLE_ACCEPTED",
+      "testName": "DynamicReference_openBookTableOfContents",
+      "testInput": "#define name ParamContractTest\n@dynVar = \"sample\"\nopenBookTableOfContents(@dynVar)",
+      "expectedBehavior": "parameter book accepts @dynVar and serializes dynamic reference token",
+      "actualBehavior": "verified dynamic variable token in emitted plist",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#DynamicReference"
+    },
+    "platformGate": {
+      "status": "NOT_APPLICABLE",
+      "subKind": "UNIVERSAL_NO_GATE",
+      "testName": "PlatformGate_openBookTableOfContents",
+      "expectedBehavior": "action is universal with no macOnly/nonMacOnly/minVersion/maxVersion restriction",
+      "actualBehavior": "unrestricted platform availability",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#PlatformGate"
+    },
+    "requiredParamsVerified": true,
+    "optionalParamsVerified": false,
+    "missingRequiredRejectedBool": true,
+    "enumValidationVerified": false,
+    "dynamicReferenceVerified": true,
+    "platformGateVerified": false,
+    "contractPassed": true
+  }
+}

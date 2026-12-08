@@ -1,0 +1,13 @@
+{
+  "originalProducer": "/mnt/development/projects/cherri-release-consumers722-56e4fbd8/docs/docs/ai-team/catalog719-site-20261208/sample-originals/producer.original.py",
+  "originalSHA256": "e36e48886d247dbc44bea30ad88fe57ae16fb8c347c115d2bad269ad9c8a6a85",
+  "adaptedProducer": "/mnt/development/projects/cherri-release-consumers722-56e4fbd8/evidence/sample722-producer.py",
+  "adaptedSHA256": "d01d08750ed03c00ac887e9547628a9f6ddab3fe46b2b5e302daa45a2a5ec254",
+  "onlyDifference": [
+    "owned ROOT path relocation",
+    "source subdirectory source to docs"
+  ],
+  "exactReverseByteEquality": true,
+  "assertionsAndLimitsUnchanged": true,
+  "planSHA256": "272f901bc784854ba0b6186262c78a8210a6750b2458c693821716d3de7c9518"
+}

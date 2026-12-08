@@ -1,0 +1,103 @@
+{
+  "name": "setAudiobookSleepTimer",
+  "shortcutIdentifier": "com.apple.iBooksX.AudiobookSleepTimerIntent",
+  "compilerConstruct": false,
+  "legacySupported": true,
+  "legacySource": "#define name ExecTest\nsetAudiobookSleepTimer(ShortcutInput)",
+  "legacyEmittedIdent": "com.apple.iBooksX.AudiobookSleepTimerIntent",
+  "v2Supported": true,
+  "v2Source": "setAudiobookSleepTimer(ShortcutInput)",
+  "v2EmittedIdent": "com.apple.iBooksX.AudiobookSleepTimerIntent",
+  "plistIdentifierVerified": true,
+  "parameterContractVerified": true,
+  "decompileSupported": true,
+  "decompileMode": "native_cherri_call",
+  "decompiledSource": "#define from watch, search\n\nsetAudiobookSleepTimer(ShortcutInput)",
+  "roundTripVerified": true,
+  "structuralRoundTripPass": true,
+  "comparisonModeUsed": "FULL_WORKFLOW_SEMANTIC_COMPARISON",
+  "nativeSpecimenParityStatus": "NEEDS_EVIDENCE",
+  "appleRuntimeExecutedStatus": "BLOCKED_DEVICE",
+  "verificationStatuses": [
+    "CATALOG_DISCOVERED",
+    "SCHEMA_REGISTERED",
+    "LEGACY_COMPILE_PASS",
+    "V2_COMPILE_PASS",
+    "PLIST_IDENTIFIER_PASS",
+    "PARAMETER_CONTRACT_PASS",
+    "DECOMPILE_PASS",
+    "STRUCTURAL_ROUNDTRIP_PASS",
+    "NEEDS_EVIDENCE",
+    "BLOCKED_DEVICE"
+  ],
+  "emittedKeysSample": [
+    "AppIntentDescriptor",
+    "UUID",
+    "option"
+  ],
+  "parameterContractDetails": {
+    "actionName": "setAudiobookSleepTimer",
+    "shortcutIdentifier": "com.apple.iBooksX.AudiobookSleepTimerIntent",
+    "compilerConstruct": false,
+    "requiredParams": {
+      "status": "PASS",
+      "subKind": "REQUIRED_PARAMS_EMITTED",
+      "testName": "RequiredParams_setAudiobookSleepTimer",
+      "testInput": "#define name ExecTest\nsetAudiobookSleepTimer(ShortcutInput)",
+      "expectedBehavior": "valid required arguments compile and emit expected wire keys",
+      "actualBehavior": "compiled 1 required arg(s) with verified wire keys",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#RequiredParams"
+    },
+    "missingRequiredRejected": {
+      "status": "PASS",
+      "subKind": "POSITIONAL_REQUIRED_REJECTED",
+      "testName": "MissingRequiredRejected_setAudiobookSleepTimer",
+      "testInput": "#define name ParamContractTest\nsetAudiobookSleepTimer()",
+      "expectedBehavior": "compiler rejects missing required argument",
+      "actualBehavior": "rejected with error: Missing required 1st argument 'option'.\n\n### Set Audiobook Sleep Timer\n\nSets the audiobook sleep timer in Books. A custom duration uses a finite, nonnegative literal quantity in minutes, such as qty(15, \"min\"). Omitting duration leaves the original field unset.\n\n```\nenum appleBooksSleepTimerOption {\n    'timerOff',\n    'timerWhenCurrentChapterEnds',\n    'timerCustom',\n}\n\nsetAudiobookSleepTimer(appleBooksSleepTimerOption option, ..., ...)\n```",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#MissingRequiredRejected"
+    },
+    "optionalParams": {
+      "status": "PASS",
+      "subKind": "OPTIONAL_OMITTED_AND_EXPLICIT_VERIFIED",
+      "testName": "OptionalParams_setAudiobookSleepTimer",
+      "testInput": "#define name ParamContractTest\nsetAudiobookSleepTimer(ShortcutInput, qty(5, \"min\"), true)",
+      "expectedBehavior": "compiles both without and with explicit optional arguments and emits expected wire keys",
+      "actualBehavior": "verified omitted (3 keys) vs explicit (5 keys) plist serialization",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#OptionalParams"
+    },
+    "enumValidation": {
+      "status": "PASS",
+      "subKind": "VALID_ACCEPTED_INVALID_REJECTED",
+      "testName": "EnumValidation_setAudiobookSleepTimer",
+      "testInput": "#define name ParamContractTest\nsetAudiobookSleepTimer(\"__INVALID_ENUM_VALUE_P10R5__\")",
+      "expectedBehavior": "valid enum \"timerOff\" compiles and invalid enum is rejected",
+      "actualBehavior": "rejected invalid enum with error: Invalid value '__INVALID_ENUM_VALUE_P10R5__' for argument 'option'.\n\n\n### Set Audiobook Sleep Timer\n\nSets the audiobook sleep timer in Books. A custom duration uses a finite, nonnegative literal quantity in minutes, such as qty(15, \"min\"). Omitting duration leaves the original field unset.\n\n```\nenum appleBooksSleepTimerOption {\n    'timerOff',\n    'timerWhenCurrentChapterEnds',\n    'timerCustom',\n}\n\nsetAudiobookSleepTimer(appleBooksSleepTimerOption option, ..., ...)\n```",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#EnumValidation"
+    },
+    "dynamicReference": {
+      "status": "PASS",
+      "subKind": "DYNAMIC_VARIABLE_ACCEPTED",
+      "testName": "DynamicReference_setAudiobookSleepTimer",
+      "testInput": "#define name ParamContractTest\n@dynVar = true\nsetAudiobookSleepTimer(ShortcutInput, qty(5, \"min\"), @dynVar)",
+      "expectedBehavior": "parameter show accepts @dynVar and serializes dynamic reference token",
+      "actualBehavior": "verified dynamic variable token in emitted plist",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#DynamicReference"
+    },
+    "platformGate": {
+      "status": "NOT_APPLICABLE",
+      "subKind": "UNIVERSAL_NO_GATE",
+      "testName": "PlatformGate_setAudiobookSleepTimer",
+      "expectedBehavior": "action is universal with no macOnly/nonMacOnly/minVersion/maxVersion restriction",
+      "actualBehavior": "unrestricted platform availability",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#PlatformGate"
+    },
+    "requiredParamsVerified": true,
+    "optionalParamsVerified": true,
+    "missingRequiredRejectedBool": true,
+    "enumValidationVerified": true,
+    "dynamicReferenceVerified": true,
+    "platformGateVerified": false,
+    "contractPassed": true
+  }
+}

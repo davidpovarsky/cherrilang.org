@@ -1,0 +1,184 @@
+{
+  "schema": "cherri-site-native-catalog722-fixtures/1",
+  "status": "FROZEN_SOURCE_BOUND_EXPECTATIONS",
+  "compilerCommit": "c48862524e65682d56b70dbe52d0a8431751ddf3",
+  "catalogPath": "assets/vendor/preview-shortcut/compiler-c4886252/catalog.original.json",
+  "catalogSHA256": "1d7488e4ae9ec9ad83ad72adde3372e6387579bb079697583575ca6718d295d9",
+  "fixtureBoundary": "Six previously qualified original Books compiler outputs; original source base plus packet retained. No current-c488 fixture recompilation, signing or Apple runtime claimed.",
+  "qualificationPath": "qualification.original.json",
+  "qualificationSHA256": "6a7a12e25242402438eb7a058b070d4773622c2063e68ee5e8d6b6747b1e4530",
+  "originalSourceBaseCommit": "257acc2365e636fbac9f3671f0fec3828fdaf48f",
+  "originalSourcePacketSHA256": "ea2bcf950d50b92d8fb40fb1a1698ee4e1e33ad2389edfe4f994f81d99e51c28",
+  "fixtures": {
+    "setAudiobookSleepTimer-legacy": {
+      "dialect": "legacy",
+      "path": "setAudiobookSleepTimer-legacy/original.shortcut",
+      "sha256": "9bba64b43ff606c7e00a8b5892b88a6cc042a66ed199102c05209ee04112d0e5",
+      "sourcePath": "setAudiobookSleepTimer-legacy/original.cherri",
+      "sourceSHA256": "57a8c55e414bae115ba8d3285b3f4d9a20ab4e0d5393ea87bd4e2c49f26c400c",
+      "filename": "Books-setAudiobookSleepTimer-legacy.shortcut",
+      "actionCount": 1,
+      "expectedCards": [
+        {
+          "index": 0,
+          "identifier": "com.apple.iBooksX.AudiobookSleepTimerIntent",
+          "title": "Set Audiobook Sleep Timer",
+          "labels": [
+            "option"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "AudiobookSleepTimerIntent",
+            "BundleIdentifier": "com.apple.iBooksX",
+            "Name": "Books",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      ],
+      "nativeRuntimeInvocations": 0,
+      "nativeSpecimenParityStatus": "NEEDS_EVIDENCE",
+      "appleRuntimeExecutedStatus": "BLOCKED_DEVICE"
+    },
+    "setAudiobookSleepTimer-v2": {
+      "dialect": "v2",
+      "path": "setAudiobookSleepTimer-v2/original.shortcut",
+      "sha256": "2935664a7f169aee1d8e3ecf4aac46707fb316522847c7582e3700398193befa",
+      "sourcePath": "setAudiobookSleepTimer-v2/original.cherri",
+      "sourceSHA256": "a643da304dcefce812d5c5ef586b557c34e96984cc30d4d0e29064625c6024bf",
+      "filename": "Books-setAudiobookSleepTimer-v2.shortcut",
+      "actionCount": 2,
+      "expectedCards": [
+        {
+          "index": 0,
+          "identifier": "com.apple.iBooksX.AudiobookSleepTimerIntent",
+          "title": "Set Audiobook Sleep Timer",
+          "labels": [
+            "option"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "AudiobookSleepTimerIntent",
+            "BundleIdentifier": "com.apple.iBooksX",
+            "Name": "Books",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      ],
+      "nativeRuntimeInvocations": 0,
+      "nativeSpecimenParityStatus": "NEEDS_EVIDENCE",
+      "appleRuntimeExecutedStatus": "BLOCKED_DEVICE"
+    },
+    "changeBookTextSize-legacy": {
+      "dialect": "legacy",
+      "path": "changeBookTextSize-legacy/original.shortcut",
+      "sha256": "239f42aa8042e2d10611460a516da6a45b2468ff5e23dbb6ad3cb972767c73c8",
+      "sourcePath": "changeBookTextSize-legacy/original.cherri",
+      "sourceSHA256": "eeb237af00883a030034ff95f05a639fc1d799080695ca52c7a2da681a589454",
+      "filename": "Books-changeBookTextSize-legacy.shortcut",
+      "actionCount": 1,
+      "expectedCards": [
+        {
+          "index": 0,
+          "identifier": "com.apple.iBooksX.ChangeFontSizeIntent",
+          "title": "Change Text Size",
+          "labels": [
+            "changeOperation",
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "ChangeFontSizeIntent",
+            "BundleIdentifier": "com.apple.iBooksX",
+            "Name": "Books",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      ],
+      "nativeRuntimeInvocations": 0,
+      "nativeSpecimenParityStatus": "NEEDS_EVIDENCE",
+      "appleRuntimeExecutedStatus": "BLOCKED_DEVICE"
+    },
+    "changeBookTextSize-v2": {
+      "dialect": "v2",
+      "path": "changeBookTextSize-v2/original.shortcut",
+      "sha256": "643a1e062795e404eef364e1bb8c01c569535e77c27efd41255b746650cf3357",
+      "sourcePath": "changeBookTextSize-v2/original.cherri",
+      "sourceSHA256": "538b807a5d31dcad7f28787efe56b1fee93ba9d8895423d4a485110f406c0a44",
+      "filename": "Books-changeBookTextSize-v2.shortcut",
+      "actionCount": 2,
+      "expectedCards": [
+        {
+          "index": 0,
+          "identifier": "com.apple.iBooksX.ChangeFontSizeIntent",
+          "title": "Change Text Size",
+          "labels": [
+            "changeOperation",
+            "target"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "ChangeFontSizeIntent",
+            "BundleIdentifier": "com.apple.iBooksX",
+            "Name": "Books",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      ],
+      "nativeRuntimeInvocations": 0,
+      "nativeSpecimenParityStatus": "NEEDS_EVIDENCE",
+      "appleRuntimeExecutedStatus": "BLOCKED_DEVICE"
+    },
+    "openBookTableOfContents-legacy": {
+      "dialect": "legacy",
+      "path": "openBookTableOfContents-legacy/original.shortcut",
+      "sha256": "511dfc7cb8a953cf0e1bc60eb524c571af1f285ea6abfe1ba98a1720dce3e364",
+      "sourcePath": "openBookTableOfContents-legacy/original.cherri",
+      "sourceSHA256": "539176b9f0b26ae19a818f126df17f3077587e41e83bbce0260b1c65e5078abd",
+      "filename": "Books-openBookTableOfContents-legacy.shortcut",
+      "actionCount": 1,
+      "expectedCards": [
+        {
+          "index": 0,
+          "identifier": "com.apple.iBooksX.OpenTableOfContentsIntent",
+          "title": "Open Table of Contents",
+          "labels": [
+            "book"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "OpenTableOfContentsIntent",
+            "BundleIdentifier": "com.apple.iBooksX",
+            "Name": "Books",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      ],
+      "nativeRuntimeInvocations": 0,
+      "nativeSpecimenParityStatus": "NEEDS_EVIDENCE",
+      "appleRuntimeExecutedStatus": "BLOCKED_DEVICE"
+    },
+    "openBookTableOfContents-v2": {
+      "dialect": "v2",
+      "path": "openBookTableOfContents-v2/original.shortcut",
+      "sha256": "3c22db6bf145a47ba46f8846a9927043f627e7f6d7ff345ed388cfde4b35f467",
+      "sourcePath": "openBookTableOfContents-v2/original.cherri",
+      "sourceSHA256": "898d65e7e72b766c31be34d4055b7790c7a2109a282b6834ba23eecf4381d13b",
+      "filename": "Books-openBookTableOfContents-v2.shortcut",
+      "actionCount": 2,
+      "expectedCards": [
+        {
+          "index": 0,
+          "identifier": "com.apple.iBooksX.OpenTableOfContentsIntent",
+          "title": "Open Table of Contents",
+          "labels": [
+            "book"
+          ],
+          "descriptor": {
+            "AppIntentIdentifier": "OpenTableOfContentsIntent",
+            "BundleIdentifier": "com.apple.iBooksX",
+            "Name": "Books",
+            "TeamIdentifier": "0000000000"
+          }
+        }
+      ],
+      "nativeRuntimeInvocations": 0,
+      "nativeSpecimenParityStatus": "NEEDS_EVIDENCE",
+      "appleRuntimeExecutedStatus": "BLOCKED_DEVICE"
+    }
+  }
+}

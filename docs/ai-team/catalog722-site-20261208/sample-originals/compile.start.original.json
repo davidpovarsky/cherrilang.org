@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "taskset",
+    "-c",
+    "0,1",
+    "/mnt/development/projects/agent-evidence/cherri-release-first-56e4fbd8/postbeta-generator02/cherri-bootstrap",
+    "compile",
+    "/mnt/development/projects/cherri-release-consumers722-56e4fbd8/evidence/sample01/sample.cherri",
+    "--mode=v2",
+    "--skip-sign",
+    "--no-ansi",
+    "--output",
+    "/mnt/development/projects/cherri-release-consumers722-56e4fbd8/evidence/sample01/sample.shortcut"
+  ],
+  "cancelled": false,
+  "commandSeconds": 15,
+  "effectiveCommandSeconds": 15.000004566041753,
+  "error": null,
+  "exitCode": null,
+  "name": "compile",
+  "ownershipVerified": true,
+  "pgid": 2663753,
+  "pid": 2663753,
+  "sid": 2663753,
+  "startedAt": "2026-12-08T06:42:49.857959+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 45
+}

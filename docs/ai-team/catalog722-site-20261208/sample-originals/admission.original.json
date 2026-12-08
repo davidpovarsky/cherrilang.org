@@ -1,0 +1,17 @@
+{
+  "assignedCPUs": [
+    0,
+    1
+  ],
+  "atUTC": "2026-12-08T06:42:49.741025+00:00",
+  "childSeconds": 15,
+  "cleanupSeconds": 5,
+  "diskEvidenceLimitBytes": 67108864,
+  "diskFreeBytes": 44702228480,
+  "finalReserveSeconds": 10,
+  "memoryAvailableBytes": 9810317312,
+  "remainingDiskFloorBytes": 1073741824,
+  "rssLimitBytes": 1073741824,
+  "scope": "One actual original compiler invocation for unchanged nested Hebrew V2 sample; no build/signing/Apple action.",
+  "wholeSeconds": 45
+}

@@ -1,0 +1,104 @@
+{
+  "name": "changeBookTextSize",
+  "shortcutIdentifier": "com.apple.iBooksX.ChangeFontSizeIntent",
+  "compilerConstruct": false,
+  "legacySupported": true,
+  "legacySource": "#define name ExecTest\nchangeBookTextSize(ShortcutInput, ShortcutInput)",
+  "legacyEmittedIdent": "com.apple.iBooksX.ChangeFontSizeIntent",
+  "v2Supported": true,
+  "v2Source": "changeBookTextSize(ShortcutInput, target: ShortcutInput)",
+  "v2EmittedIdent": "com.apple.iBooksX.ChangeFontSizeIntent",
+  "plistIdentifierVerified": true,
+  "parameterContractVerified": true,
+  "decompileSupported": true,
+  "decompileMode": "native_cherri_call",
+  "decompiledSource": "#define from watch, search\n\nchangeBookTextSize(ShortcutInput, ShortcutInput)",
+  "roundTripVerified": true,
+  "structuralRoundTripPass": true,
+  "comparisonModeUsed": "FULL_WORKFLOW_SEMANTIC_COMPARISON",
+  "nativeSpecimenParityStatus": "NEEDS_EVIDENCE",
+  "appleRuntimeExecutedStatus": "BLOCKED_DEVICE",
+  "verificationStatuses": [
+    "CATALOG_DISCOVERED",
+    "SCHEMA_REGISTERED",
+    "LEGACY_COMPILE_PASS",
+    "V2_COMPILE_PASS",
+    "PLIST_IDENTIFIER_PASS",
+    "PARAMETER_CONTRACT_PASS",
+    "DECOMPILE_PASS",
+    "STRUCTURAL_ROUNDTRIP_PASS",
+    "NEEDS_EVIDENCE",
+    "BLOCKED_DEVICE"
+  ],
+  "emittedKeysSample": [
+    "AppIntentDescriptor",
+    "UUID",
+    "changeOperation",
+    "target"
+  ],
+  "parameterContractDetails": {
+    "actionName": "changeBookTextSize",
+    "shortcutIdentifier": "com.apple.iBooksX.ChangeFontSizeIntent",
+    "compilerConstruct": false,
+    "requiredParams": {
+      "status": "PASS",
+      "subKind": "REQUIRED_PARAMS_EMITTED",
+      "testName": "RequiredParams_changeBookTextSize",
+      "testInput": "#define name ExecTest\nchangeBookTextSize(ShortcutInput, ShortcutInput)",
+      "expectedBehavior": "valid required arguments compile and emit expected wire keys",
+      "actualBehavior": "compiled 2 required arg(s) with verified wire keys",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#RequiredParams"
+    },
+    "missingRequiredRejected": {
+      "status": "PASS",
+      "subKind": "POSITIONAL_REQUIRED_REJECTED",
+      "testName": "MissingRequiredRejected_changeBookTextSize",
+      "testInput": "#define name ParamContractTest\nchangeBookTextSize(ShortcutInput)",
+      "expectedBehavior": "compiler rejects missing required argument",
+      "actualBehavior": "rejected with error: Missing required 2nd argument 'target'.\n\n### Change Text Size\n\nChanges text size using a supplied Books settings reference and an optional book reference. The settings target remains required; no default book or settings entity is synthesized.\n\n```\nchangeBookTextSize(..., variable target, ...)\n```",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#MissingRequiredRejected"
+    },
+    "optionalParams": {
+      "status": "PASS",
+      "subKind": "OPTIONAL_OMITTED_AND_EXPLICIT_VERIFIED",
+      "testName": "OptionalParams_changeBookTextSize",
+      "testInput": "#define name ParamContractTest\nchangeBookTextSize(ShortcutInput, ShortcutInput, ShortcutInput)",
+      "expectedBehavior": "compiles both without and with explicit optional arguments and emits expected wire keys",
+      "actualBehavior": "verified omitted (4 keys) vs explicit (5 keys) plist serialization",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#OptionalParams"
+    },
+    "enumValidation": {
+      "status": "PASS",
+      "subKind": "VALID_ACCEPTED_INVALID_REJECTED",
+      "testName": "EnumValidation_changeBookTextSize",
+      "testInput": "#define name ParamContractTest\nchangeBookTextSize(\"__INVALID_ENUM_VALUE_P10R5__\", ShortcutInput)",
+      "expectedBehavior": "valid enum \"increase\" compiles and invalid enum is rejected",
+      "actualBehavior": "rejected invalid enum with error: Invalid value '__INVALID_ENUM_VALUE_P10R5__' for argument 'changeOperation'.\n\n\n### Change Text Size\n\nChanges text size using a supplied Books settings reference and an optional book reference. The settings target remains required; no default book or settings entity is synthesized.\n\n```\nenum appleBooksTextSizeChange {\n    'increase',\n    'decrease',\n}\n\nchangeBookTextSize(appleBooksTextSizeChange changeOperation, ..., ...)\n```",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#EnumValidation"
+    },
+    "dynamicReference": {
+      "status": "PASS",
+      "subKind": "DYNAMIC_VARIABLE_ACCEPTED",
+      "testName": "DynamicReference_changeBookTextSize",
+      "testInput": "#define name ParamContractTest\n@dynVar = \"sample\"\nchangeBookTextSize(ShortcutInput, @dynVar)",
+      "expectedBehavior": "parameter target accepts @dynVar and serializes dynamic reference token",
+      "actualBehavior": "verified dynamic variable token in emitted plist",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#DynamicReference"
+    },
+    "platformGate": {
+      "status": "NOT_APPLICABLE",
+      "subKind": "UNIVERSAL_NO_GATE",
+      "testName": "PlatformGate_changeBookTextSize",
+      "expectedBehavior": "action is universal with no macOnly/nonMacOnly/minVersion/maxVersion restriction",
+      "actualBehavior": "unrestricted platform availability",
+      "evidenceRef": "p10_structural_roundtrip_test.go::verifyCatalogActionParameterContract#PlatformGate"
+    },
+    "requiredParamsVerified": true,
+    "optionalParamsVerified": true,
+    "missingRequiredRejectedBool": true,
+    "enumValidationVerified": true,
+    "dynamicReferenceVerified": true,
+    "platformGateVerified": false,
+    "contractPassed": true
+  }
+}
