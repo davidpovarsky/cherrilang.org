@@ -5,7 +5,9 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import shutil
 import sys
+import tempfile
 sys.dont_write_bytecode = True
 import verify_site_artifacts as verifier
 
@@ -46,6 +48,22 @@ def main():
         finally:
             path.write_bytes(original)
     search = site / "assets/js/search-data.json"
+
+    # Use a copy so an interrupted control cannot leave evidence in the Pages upload.
+    with tempfile.TemporaryDirectory() as temporary:
+        copy = shutil.copytree(site, Path(temporary) / "site")
+        evidence = copy / "docs/ai-team/nested"
+        evidence.mkdir(parents=True)
+        shutil.copyfile(search, evidence / "receipt.json")
+        try:
+            verifier.verify(copy, root, args.baseurl)
+        except RuntimeError as error:
+            if str(error) != "Built site includes repository-only development evidence":
+                raise
+            records.append({"name": "repository-evidence-in-pages", "rejected": True, "diagnostic": str(error)})
+        else:
+            raise RuntimeError("Built site with development evidence was accepted")
+
     def legacy(raw):
         data = json.loads(raw)
         data["synthetic-historical-control"] = {

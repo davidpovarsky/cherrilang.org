@@ -317,6 +317,9 @@ def verify(site, root, baseurl="/cherrilang.org"):
     baseurl = baseurl.rstrip("/")
     if not baseurl.startswith("/") or "?" in baseurl or "#" in baseurl or ".." in baseurl:
         raise RuntimeError("Expected a project-site base URL")
+    evidence = site / "docs/ai-team"
+    if evidence.exists() or evidence.is_symlink():
+        raise RuntimeError("Built site includes repository-only development evidence")
     reference = root / "fork-language/actions.md"
     source = reference.read_text(encoding="utf-8")
     permalink = re.search(r"^permalink:\s*(/\S+)\s*$", source, re.MULTILINE)
