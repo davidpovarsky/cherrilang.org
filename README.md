@@ -9,6 +9,7 @@ Start in a clean checkout with Ruby 3.3, Bundler, Python 3.12 and Git. Use a tem
 ```sh
 set -eu
 out="$(mktemp -d)"
+export JEKYLL_ENV=production
 export BUNDLE_PATH="$out/gems" BUNDLE_FROZEN=true PYTHONDONTWRITEBYTECODE=1
 bundle install
 bundle exec jekyll build --disable-disk-cache --baseurl /cherrilang.org --destination "$out/site"

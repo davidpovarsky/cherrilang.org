@@ -3,6 +3,9 @@ description: Active V2 authoring guide for the davidpovarsky Cherri fork
 url: "https://davidpovarsky.github.io"
 baseurl: "/cherrilang.org"
 theme: just-the-docs
+# Theme maps contain paths into the local Ruby installation.
+sass:
+  sourcemap: development
 logo: "/assets/cherri_logo.png"
 favicon_ico: "/assets/cherri_icon.png"
 color_scheme: cherri
