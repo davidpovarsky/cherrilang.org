@@ -1,0 +1,51 @@
+{
+  "schema": "cherri-preview-vendored-package/1",
+  "repository": "https://github.com/davidpovarsky/preview-shortcut",
+  "sourceCommit": "692c5938261b72a18617f02165b6d878407a8cba",
+  "deliveryCommit": "692c5938261b72a18617f02165b6d878407a8cba",
+  "packageSHA256": "18d0ffc0298e5430c899d34ab81a434d75018b8aa6d6a97542e9ef781bf4654d",
+  "files": {
+    "main.css": "5ada746ffa6af91e50a620e892c8ea743efca58de7bb84db90fc6ddadb1dc6da",
+    "main.mjs": "69b7763ab8ff44eb105cea56ca72b5290cc0efbe75742d31a1d46e2b20449326",
+    "LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
+  },
+  "catalog": {
+    "compilerCommit": "b8a21b96c51008e8250afec42c5723945285fa78",
+    "version": "2",
+    "count": 722,
+    "sha256": "1d7488e4ae9ec9ad83ad72adde3372e6387579bb079697583575ca6718d295d9",
+    "assetPath": "assets/vendor/preview-shortcut/compiler-c4886252/catalog.original.json",
+    "originalAssetCompilerCommit": "c48862524e65682d56b70dbe52d0a8431751ddf3"
+  },
+  "runtimeBase": {
+    "deliveryCommit": "917c2ed2b9b119d006d0d5f304f95438b5f0b0b2",
+    "packageSHA256": "6420eab93d6a2dad8ff212a7780ab5706ab16be8f08ed228dad6bb84cd300ec0",
+    "priorProvenancePath": "assets/vendor/preview-shortcut/917c2ed2/provenance.json"
+  },
+  "build": {
+    "command": [
+      "npm",
+      "pack",
+      "--ignore-scripts",
+      "--json",
+      "--pack-destination",
+      ".."
+    ],
+    "buildCommand": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "dependencyCommand": [
+      "npx",
+      "--yes",
+      "yarn@1.22.22",
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "yarnLockSHA256": "e61041ffa5152a2c42ed8e94da6f324c3fc750c2a1e7389cc0eb68562ee8c39f",
+    "packageInventorySHA256": "d75cece25068228ac5b5ed5ef69e3bb8b5c16eac9ac965b92968e8eb80a0242f"
+  },
+  "qualification": "Isolated SQC integration candidate. New JS and CSS from the same prebuilt tarball. Existing 722-action catalog and original license retained. Publication pending owner review."
+}

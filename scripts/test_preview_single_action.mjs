@@ -26,7 +26,8 @@ const modulePath = relative(root, resolve(root, 'assets/shortcut-preview', modul
 const vendor = dirname(modulePath);
 const catalogPath = 'assets/vendor/preview-shortcut/compiler-c4886252/catalog.original.json';
 assert.equal(sha(readFileSync(resolve(root, catalogPath))), '1d7488e4ae9ec9ad83ad72adde3372e6387579bb079697583575ca6718d295d9');
-assert.equal(sha(readFileSync(resolve(root, vendor, 'main.css'))), '4956d69c4841ca160fd0842986e01024026b0b722749e3c64f6c7492ee0f24ec');
+assert.equal(sha(readFileSync(resolve(root, vendor, 'main.css'))), '5ada746ffa6af91e50a620e892c8ea743efca58de7bb84db90fc6ddadb1dc6da');
+assert.equal(sha(readFileSync(resolve(root, modulePath))), '69b7763ab8ff44eb105cea56ca72b5290cc0efbe75742d31a1d46e2b20449326');
 const paths = ['assets/shortcut-preview/index.html', 'assets/shortcut-preview/preview.js',
   'assets/shortcut-preview/preview.css', 'assets/shortcut-preview/sample.cherri',
   'assets/shortcut-preview/sample.shortcut', 'assets/shortcut-preview/sample-provenance.json',
