@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "917c2ed2b9b119d006d0d5f304f95438b5f0b0b2",
+  "baselineCommit": "bc86efc384bc0dd589efe2bd674583c1aa4dfc85",
+  "oldSpan": "r(\"div\", {\n\t\t\t\t\tclassName: \"sp-header-action-count\",\n\t\t\t\t\tinnerText: (this.data?.WFWorkflowActions?.length ?? 0) + \" actions\"\n\t\t\t\t});\n\t\t\t\tt.appendChild(a",
+  "newSpan": "this.data?.WFWorkflowActions?.length ?? 0, s = r(\"div\", {\n\t\t\t\t\tclassName: \"sp-header-action-count\",\n\t\t\t\t\tinnerText: a + (a === 1 ? \" action\" : \" actions\")\n\t\t\t\t});\n\t\t\t\tt.appendChild(s",
+  "prefixBytes": 1059291,
+  "suffixBytes": 682,
+  "newSHA256": "7dad65372d60f2ddd61edef41a4307d4d3155f5444741b0b831b3f43651ed31b",
+  "newGitBlob": "4116417e4b99e2f6851b75d73b0b44a445fd535c",
+  "newBytes": 1060155
+}
