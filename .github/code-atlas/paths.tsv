@@ -1,0 +1,513 @@
+path	category	comparison	object	mode	bytes
+.github/workflows/docs-smoke-test.yml	בדיקות	ללא התאמה במקור	972e9dcc4c2a5bcedb0531b1a59a62b2276f9692	100644	4386
+.github/workflows/live-activity-bridge.yml	בנייה וכלים	ללא התאמה במקור	2450fcff42869d1921e01306d27d6eedbb9e8f5f	100644	1234
+.github/workflows/pages.yml	בנייה וכלים	נתיב משותף שהשתנה	3eee634292b3071119f6406b79d7687cbeec6c25	100644	5429
+.gitignore	אחר	נתיב משותף שהשתנה	d827413df7d44a903761135dec507fe082f0a96b	100644	17
+AGENTS.md	תיעוד וראיות	ללא התאמה במקור	5bd7037949596a7714fcd332ef40015aa8e6a16f	100644	1368
+CONTRIBUTING.md	תיעוד וראיות	זהה למקור	5917381c01082713011640fdf2ac4f2bd6494e8a	100644	1326
+Gemfile	אחר	נתיב משותף שהשתנה	03708f7ea31b45b27d916bf91e047fa0bd57784c	100644	555
+Gemfile.lock	בנייה וכלים	נתיב משותף שהשתנה	d4f7843c17230ef2be0b78158a5b20c63c1b03aa	100644	3662
+PROJECT_BOARD.md	תיעוד וראיות	ללא התאמה במקור	d08804ffd55345f614449cffe03d0127ed37b236	100644	26803
+README.md	תיעוד וראיות	נתיב משותף שהשתנה	05dd6987b418fbad75725531c433013d4febbee5	100644	1749
+_config.yml	בנייה וכלים	נתיב משותף שהשתנה	34deab314334a998a60c34e4b0fabe3a8a5b84c8	100644	2199
+_includes/head_custom.html	מימוש נוסף	נתיב משותף שהשתנה	31f45e9340ba05877da146e4637dd705f60ea314	100644	399
+_includes/header_custom.html	מימוש נוסף	נתיב משותף שהשתנה	a8e919f395c32e2da22187ab9f5ceba2b943baf9	100644	554
+_includes/search_placeholder_custom.html	מימוש נוסף	נתיב משותף שהשתנה	2551d159e5dcb13649a633e9e312427c5aaa579e	100644	25
+_sass/color_schemes/cherri.scss	מימוש נוסף	נתיב משותף שהשתנה	d88be11b290ce929149444b5c366f3af8077727a	100644	3017
+assets/badge.png	משאבים ותרגום	זהה למקור	514b813fd9260c463fbb6dbbf0193cfcf0a2da85	100644	62948
+assets/badge_1x.png	משאבים ותרגום	זהה למקור	b9b2a4038526bef8f54a21852f7300bf0f56f27f	100644	43265
+assets/badge_dark.png	משאבים ותרגום	זהה למקור	4d8843a5d509a1a75c1110204328b4b28185849f	100644	58284
+assets/badge_dark_1x.png	משאבים ותרגום	זהה למקור	3000141c78eb59b3ed07c0ac6425a3e0bcc41fed	100644	40837
+assets/cherri-brand-kit.zip	משאבים ותרגום	נתיב משותף שהשתנה	2feea8e520b184c643cce1c34c1d4f1e8beff71d	100644	6359342
+assets/cherri_icon.png	משאבים ותרגום	זהה למקור	3710f7a68a295294cc4494c04784b6446b4580d0	100644	23609
+assets/cherri_logo.png	משאבים ותרגום	זהה למקור	ae64e29ba1976704186a241a33193f40c7ce66b7	100644	21623
+assets/preview.js	משאבים ותרגום	נתיב משותף שהשתנה	41f185fe3b8afbb362ef53c3a71aa2c111f66e02	100644	1528
+assets/shortcut-preview/index.html	משאבים ותרגום	ללא התאמה במקור	fd86fa04557a17025dca762f7b11938608ccfa54	100644	2585
+assets/shortcut-preview/preview.css	משאבים ותרגום	ללא התאמה במקור	09d2a96aea24d78959b784a3c43ebedce0825227	100644	2589
+assets/shortcut-preview/preview.js	משאבים ותרגום	ללא התאמה במקור	7eaf6402a1bd56f1bdd6ace2eb9b27e3a9d95b0e	100644	6425
+assets/shortcut-preview/sample-provenance.json	משאבים ותרגום	ללא התאמה במקור	248c8d83bcce635e436b23ffebb47412aa8d1de9	100644	507
+assets/shortcut-preview/sample.cherri	משאבים ותרגום	ללא התאמה במקור	f309749c302ed56ba52d6e42d1a8c89332a4b4e3	100644	160
+assets/shortcut-preview/sample.shortcut	משאבים ותרגום	ללא התאמה במקור	921217bab1b7107fffe3d3bcd9a4f43dfeffeba9	100644	7438
+assets/vendor/preview-shortcut/6e346d0e/LICENSE	תלויות ופלט	ללא התאמה במקור	6b254b885f4b12f0d7485bc2ff3e0e8d5670b10f	100644	1070
+assets/vendor/preview-shortcut/6e346d0e/catalog.original.json	תלויות ופלט	ללא התאמה במקור	d6d13c61f9b978fa827555a5e5643fc9634a37eb	100644	396365
+assets/vendor/preview-shortcut/6e346d0e/main.css	תלויות ופלט	ללא התאמה במקור	e79366e472c4cca59f56cabbf96d6defd775999d	100644	2785214
+assets/vendor/preview-shortcut/6e346d0e/main.mjs	תלויות ופלט	ללא התאמה במקור	299c0da182e5f5efe4f8f4964f49fc5c40be5ac3	100644	1062010
+assets/vendor/preview-shortcut/6e346d0e/provenance.json	תלויות ופלט	ללא התאמה במקור	f23783d64d50b29e26c42c1cd94d2ee7cf7abafd	100644	1151
+assets/vendor/preview-shortcut/9ba2ef13/LICENSE	תלויות ופלט	ללא התאמה במקור	6b254b885f4b12f0d7485bc2ff3e0e8d5670b10f	100644	1070
+assets/vendor/preview-shortcut/9ba2ef13/main.css	תלויות ופלט	ללא התאמה במקור	e68325fadd513da6d6a81c36dcd91643dc36cad2	100644	2785467
+assets/vendor/preview-shortcut/9ba2ef13/main.mjs	תלויות ופלט	ללא התאמה במקור	623b4c109b8b5cae8c9790cbe61d1a7ff4bcdfd6	100644	1064428
+assets/vendor/preview-shortcut/9ba2ef13/provenance.json	תלויות ופלט	ללא התאמה במקור	4647c267d6881a629840ddf16674b8e250154146	100644	1370
+assets/vendor/preview-shortcut/a5c9adf8/LICENSE	תלויות ופלט	ללא התאמה במקור	6b254b885f4b12f0d7485bc2ff3e0e8d5670b10f	100644	1070
+assets/vendor/preview-shortcut/a5c9adf8/main.css	תלויות ופלט	ללא התאמה במקור	cc0c1209d0ef72817d243ac85a9b540722099c6f	100644	2785560
+assets/vendor/preview-shortcut/a5c9adf8/main.mjs	תלויות ופלט	ללא התאמה במקור	623b4c109b8b5cae8c9790cbe61d1a7ff4bcdfd6	100644	1064428
+assets/vendor/preview-shortcut/a5c9adf8/provenance.json	תלויות ופלט	ללא התאמה במקור	c653cad8695b2263fa2d434bfd2c4ff3623fc827	100644	1862
+assets/vendor/preview-shortcut/ac789b82/LICENSE	תלויות ופלט	ללא התאמה במקור	6b254b885f4b12f0d7485bc2ff3e0e8d5670b10f	100644	1070
+assets/vendor/preview-shortcut/ac789b82/main.css	תלויות ופלט	ללא התאמה במקור	997b0e3136a32d288bc691c8a87a04d5048cfdbb	100644	2785270
+assets/vendor/preview-shortcut/ac789b82/main.mjs	תלויות ופלט	ללא התאמה במקור	623b4c109b8b5cae8c9790cbe61d1a7ff4bcdfd6	100644	1064428
+assets/vendor/preview-shortcut/ac789b82/provenance.json	תלויות ופלט	ללא התאמה במקור	0902485e441dd72013dd2b5a95a29ff665aed56b	100644	1342
+assets/vendor/preview-shortcut/b88415de/LICENSE	תלויות ופלט	ללא התאמה במקור	6b254b885f4b12f0d7485bc2ff3e0e8d5670b10f	100644	1070
+assets/vendor/preview-shortcut/b88415de/main.css	תלויות ופלט	ללא התאמה במקור	e79366e472c4cca59f56cabbf96d6defd775999d	100644	2785214
+assets/vendor/preview-shortcut/b88415de/main.mjs	תלויות ופלט	ללא התאמה במקור	bebc410338675e33341344f060998fa753723658	100644	1054147
+assets/vendor/preview-shortcut/b88415de/provenance.json	תלויות ופלט	ללא התאמה במקור	a6e67075cf4cf4b6c52930b424e9b3f76077e88d	100644	1198
+assets/vendor/preview-shortcut/bc86efc3/LICENSE	תלויות ופלט	ללא התאמה במקור	6b254b885f4b12f0d7485bc2ff3e0e8d5670b10f	100644	1070
+assets/vendor/preview-shortcut/bc86efc3/main.css	תלויות ופלט	ללא התאמה במקור	cc0c1209d0ef72817d243ac85a9b540722099c6f	100644	2785560
+assets/vendor/preview-shortcut/bc86efc3/main.mjs	תלויות ופלט	ללא התאמה במקור	a3ba4a9bd45349c75d088c5eb764b681d4afa869	100644	1060126
+assets/vendor/preview-shortcut/bc86efc3/provenance.json	תלויות ופלט	ללא התאמה במקור	d1275acbc476b433ad36526abd79a7438189f62c	100644	2151
+assets/vendor/preview-shortcut/compiler-257acc23/catalog.original.json	תלויות ופלט	ללא התאמה במקור	10daa8dc1b6b7f970dcd13ee7ff16a390f3f1d0b	100644	442323
+assets/vendor/preview-shortcut/compiler-257acc23/provenance.json	תלויות ופלט	ללא התאמה במקור	1710ee0ddd024ae07846553e9daa833ccfae8391	100644	729
+assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json	תלויות ופלט	ללא התאמה במקור	0e382b1d62a0f4c16937ba6e4ec98da355d68588	100644	440279
+assets/vendor/preview-shortcut/compiler-35e3669c/provenance.json	תלויות ופלט	ללא התאמה במקור	01ab90277aea315370dd3455140e0b49518f08b3	100644	1083
+assets/vendor/preview-shortcut/compiler-c4886252/catalog.original.json	תלויות ופלט	ללא התאמה במקור	016ce72655c4b0181530f33f58e98e051b6eb282	100644	444811
+assets/vendor/preview-shortcut/compiler-c4886252/provenance.json	תלויות ופלט	ללא התאמה במקור	8a28fe79040749b43d4974d203020be63f75d4eb	100644	772
+assets/vendor/preview-shortcut/e75798ab/LICENSE	תלויות ופלט	ללא התאמה במקור	6b254b885f4b12f0d7485bc2ff3e0e8d5670b10f	100644	1070
+assets/vendor/preview-shortcut/e75798ab/main.css	תלויות ופלט	ללא התאמה במקור	e79366e472c4cca59f56cabbf96d6defd775999d	100644	2785214
+assets/vendor/preview-shortcut/e75798ab/main.mjs	תלויות ופלט	ללא התאמה במקור	662c5b7765535511c4688348ddda0e6afeb339fe	100644	1058879
+assets/vendor/preview-shortcut/e75798ab/provenance.json	תלויות ופלט	ללא התאמה במקור	443faa74fdd2a5a7a2a55566d826997a8cf2dd12	100644	966
+assets/workflows.png	משאבים ותרגום	זהה למקור	0319d13babcf1cc0aa8ed2228867cca05de3f3a3	100644	38724
+assets/workflows_menubar.png	משאבים ותרגום	זהה למקור	b27f1acd52b4d2e933c2c4d03eba883e1e48b825	100644	27251
+brand.md	תיעוד וראיות	נתיב משותף שהשתנה	1ae4c3184d4fc5e73b5fd5631c3955a1a05d6736	100644	1694
+compiler/actions.md	תיעוד וראיות	נתיב משותף שהשתנה	b9cc2784c8372f029407dd5c3380b0029549fb2b	100644	10542
+compiler/file-format.md	תיעוד וראיות	נתיב משותף שהשתנה	ccd85e21219e22032b8df08debd592f6a0703d97	100644	10517
+compiler/index.md	תיעוד וראיות	נתיב משותף שהשתנה	7d4b13e8f0511085028dd8e6d6cad410573935d7	100644	795
+compiler/metadata.md	תיעוד וראיות	זהה למקור	ac5f447cd23ee1550dec13ba28b29d1d546a1f86	100644	594
+compiler/parsing.md	תיעוד וראיות	זהה למקור	ff883ef7dd6585ca9c59d3f958863d76763c0177	100644	3535
+compiler/plistgen.md	תיעוד וראיות	נתיב משותף שהשתנה	ddf246e57ff40012f6bda2b924df8c631d54ba0a	100644	790
+compiler/signing.md	תיעוד וראיות	נתיב משותף שהשתנה	289ee591f8fd8071ad34b1978c0fe9661e810ea0	100644	1481
+decompilation.md	תיעוד וראיות	נתיב משותף שהשתנה	ec54d5bcd035ab63d02f0f36f2a9bac5d245c0b7	100644	1867
+distribution.md	תיעוד וראיות	נתיב משותף שהשתנה	79d039afa4f8ca7f4586b2352e5f109997f920e0	100644	821
+docs/ai-team/catalog717-adoption-20261207/README.md	תיעוד וראיות	ללא התאמה במקור	82e0d86e1ad4f05b22e922ac9c9e7da0d4801f83	100644	5511
+docs/ai-team/catalog717-adoption-20261207/controllers/owned_source_process.original.py	תיעוד וראיות	ללא התאמה במקור	1b9eb163cbf01bedf7087a896ebaf37a6568249c	100644	13465
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/admission.original.json	תיעוד וראיות	ללא התאמה במקור	29eccd15d94c0dc2400b83c902550dd650124dbd	100644	495
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/browser.process.original.json	תיעוד וראיות	ללא התאמה במקור	8d06eb005102fc6b92792f5387e638ae54f377c1	100644	1491
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/browser.start.original.json	תיעוד וראיות	ללא התאמה במקור	0f479897950994717515424ba0799b96b7f0edba	100644	529
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/browser.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/browser.stdout.original	תיעוד וראיות	ללא התאמה במקור	eae0e83fcfe111b680e9a8e63bdc10cc2786e670	100644	1260
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/plan.original.json	תיעוד וראיות	ללא התאמה במקור	909e46eca71731a73abad7fab33e875c2ff912d9	100644	1801
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/producer.original.py	תיעוד וראיות	ללא התאמה במקור	6298682404186f66c18d0d8e6abee2f13cbb5219	100644	10354
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	bf7475bee33d61975609d1a0f6173852cc37e730	100644	4279
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	bc2d9f4a95095f738fa5c1a9e0106547d46ad031	100644	32048
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	bc2d9f4a95095f738fa5c1a9e0106547d46ad031	100644	32048
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/changed-catalog-voice-site.png	תיעוד וראיות	ללא התאמה במקור	f31fe5f1c42f0be2dc423f3a725ac826df2a7fb8	100644	189435
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/failed-1.png	תיעוד וראיות	ללא התאמה במקור	5dd792029341854f1de67f6cf87d9aa9823be775	100644	1000137
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/failed-2.png	תיעוד וראיות	ללא התאמה במקור	b2419557c02f168796283ff67e553cf9967c55d8	100644	171190
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/notes-site.png	תיעוד וראיות	ללא התאמה במקור	5dd792029341854f1de67f6cf87d9aa9823be775	100644	1000137
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/result.original.json	תיעוד וראיות	ללא התאמה במקור	16d0ca276cdf6aa4ef16e5a0f27efe09668b6bce	100644	36107
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/voice-site.png	תיעוד וראיות	ללא התאמה במקור	b2419557c02f168796283ff67e553cf9967c55d8	100644	171190
+docs/ai-team/catalog717-adoption-20261207/originals/browser-fixture-intake.original.json	תיעוד וראיות	ללא התאמה במקור	00a454dedb0550feda72df41067bb1a3ee84a450	100644	9181
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/admission.original.json	תיעוד וראיות	ללא התאמה במקור	8e99430c5638ee9b03e23a123a5bc8c214746b93	100644	496
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/browser.process.original.json	תיעוד וראיות	ללא התאמה במקור	85bcc4a1383f694761e9dd97451c33b4273b6cc4	100644	1489
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/browser.start.original.json	תיעוד וראיות	ללא התאמה במקור	506e9b41875a644880b133e92f01f8eacf654103	100644	535
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/browser.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/browser.stdout.original	תיעוד וראיות	ללא התאמה במקור	4bad663bb8d2031a28359d1fc81f0082436c1ae3	100644	401
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/plan.original.json	תיעוד וראיות	ללא התאמה במקור	ab0a48d5743c6961daed93a29c2d65eb35380d6a	100644	2836
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/producer.original.py	תיעוד וראיות	ללא התאמה במקור	6298682404186f66c18d0d8e6abee2f13cbb5219	100644	10354
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	ad97e745857b02fec0687c806fc284a2f31e4528	100644	4456
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	40431cabc671dc5b731e31a8b65905dd3d6b709c	100644	33557
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	40431cabc671dc5b731e31a8b65905dd3d6b709c	100644	33557
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01/changed-catalog-voice-site.png	תיעוד וראיות	ללא התאמה במקור	f31fe5f1c42f0be2dc423f3a725ac826df2a7fb8	100644	189435
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01/notes-site.png	תיעוד וראיות	ללא התאמה במקור	e42fc57e56959033875038ffa31a74d11de8cb9b	100644	509201
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01/result.original.json	תיעוד וראיות	ללא התאמה במקור	a4ae92f1e2917e850d5bdec58c3e7931dc246b42	100644	32000
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01/voice-site.png	תיעוד וראיות	ללא התאמה במקור	701d4a4c42d2996232ee997d407d4b59c8b50fa5	100644	123762
+docs/ai-team/catalog717-adoption-20261207/originals/canonical-reference-mismatch01/actions-reference.original.md	תיעוד וראיות	ללא התאמה במקור	2bd755344b31df583e9aba5dbb7a90a00698991f	100644	437895
+docs/ai-team/catalog717-adoption-20261207/originals/canonical-reference-mismatch01/capabilities.original.json	תיעוד וראיות	ללא התאמה במקור	fceca8f8eec3771faada31a401008c6be35368d4	100644	70598
+docs/ai-team/catalog717-adoption-20261207/originals/canonical-reference-mismatch01/receipt.json	תיעוד וראיות	ללא התאמה במקור	f3dd4feebaa8363e500cbdcebfc89ecfc99efdba	100644	1299
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/admission.original.json	תיעוד וראיות	ללא התאמה במקור	b0ce6c013ee30f7a8fa7eec556c81e8b434cde35	100644	356
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/capabilities.original.json	תיעוד וראיות	ללא התאמה במקור	fceca8f8eec3771faada31a401008c6be35368d4	100644	70598
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.process.original.json	תיעוד וראיות	ללא התאמה במקור	a35e276b749ae32ea98c80d2e2b316a408d013b4	100644	1584
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.start.original.json	תיעוד וראיות	ללא התאמה במקור	f7f2d79cd082d8b64e509d6bd6745d0f625b52f2	100644	628
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.stdout.original	תיעוד וראיות	ללא התאמה במקור	95e38445a9e62dc25725751685d4325c5e5b79d8	100644	3304
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/build-compiler.process.original.json	תיעוד וראיות	ללא התאמה במקור	44565113efcd1a2c4d82e791ec481cad4c245d92	100644	1639
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/build-compiler.start.original.json	תיעוד וראיות	ללא התאמה במקור	adc69357196ff25937fa804c404e428f1eac67f9	100644	688
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/build-compiler.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/build-compiler.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/capabilities.process.original.json	תיעוד וראיות	ללא התאמה במקור	37232eef2a89453804dcfbbc6c76d89107ab2cf9	100644	1481
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/capabilities.start.original.json	תיעוד וראיות	ללא התאמה במקור	709d072c0785aca803d2c1b78c7dfc8ff918c244	100644	525
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/capabilities.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/catalog.process.original.json	תיעוד וראיות	ללא התאמה במקור	f02623d23ff3a50a8263a8b1fa7b52906e0cc0f9	100644	1474
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/catalog.start.original.json	תיעוד וראיות	ללא התאמה במקור	04e78c92c7ff0c39ddece690ccb101c4962e45e6	100644	515
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/catalog.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/checkout-successor.process.original.json	תיעוד וראיות	ללא התאמה במקור	08809097fc80bb44b426dcf81204ae0ba6d55813	100644	1535
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/checkout-successor.start.original.json	תיעוד וראיות	ללא התאמה במקור	67deac0ab796cc3dea1fe7dd8348174b48341b07	100644	578
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/checkout-successor.stderr.original	תיעוד וראיות	ללא התאמה במקור	266588525a66a5d853b2fc91207fea510de22f62	100644	182
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/checkout-successor.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/source-object.process.original.json	תיעוד וראיות	ללא התאמה במקור	a998729b69e66f83ed74bb53183d5c1b919f6d8b	100644	1545
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/source-object.start.original.json	תיעוד וראיות	ללא התאמה במקור	9020d0c21fcba9dee40eeaf1e5f52b19e88b228c	100644	589
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/source-object.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/source-object.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/transition-paths.process.original.json	תיעוד וראיות	ללא התאמה במקור	bc4519727f7f48d4287e9089f7a3dd4e91b37ede	100644	1578
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/transition-paths.start.original.json	תיעוד וראיות	ללא התאמה במקור	81d2392a015eb0a7d18b7832bc8f9545c5b7b27a	100644	623
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/transition-paths.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/transition-paths.stdout.original	תיעוד וראיות	ללא התאמה במקור	6b09b381fd8284f1f9be20b647a0083b80e0c19b	100644	38
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/compiler-identity.original.json	תיעוד וראיות	ללא התאמה במקור	c3bdbe2887a0a67e6481e223497cea49d3863e9c	100644	261
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/controller.original.py	תיעוד וראיות	ללא התאמה במקור	27e507e59fa2370353f2683cc0ca307430d7d720	100644	13783
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/process-owner.original.py	תיעוד וראיות	ללא התאמה במקור	1b9eb163cbf01bedf7087a896ebaf37a6568249c	100644	13465
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/receipt.json	תיעוד וראיות	ללא התאמה במקור	b98dca89fb65bb101fa4802c726bfe42ea228091	100644	2405
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-source/actions-reference.md	תיעוד וראיות	ללא התאמה במקור	22de30443ed214252e101b46d380fa4fc996ea4d	100644	437895
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-source/triggers-reference.md	תיעוד וראיות	ללא התאמה במקור	c5d65b47e069ca7f5d7406991a396174dba04a82	100644	12752
+docs/ai-team/catalog717-adoption-20261207/originals/docs-remote-before717.original.json	תיעוד וראיות	ללא התאמה במקור	a0f09e77b3d4487ef89717d9be161d56496f020a	100644	581
+docs/ai-team/catalog717-adoption-20261207/originals/prepared/catalog717-browser-preparation.json	תיעוד וראיות	ללא התאמה במקור	dd37be2ac5401da178dccec2e2f42fdc79116392	100644	1090
+docs/ai-team/catalog717-adoption-20261207/originals/prepared/catalog717-browser-syntax.stderr.original.log	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/prepared/catalog717-browser-syntax.stdout.original.log	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/prepared/preview-catalog717-expectations.frozen.json	תיעוד וראיות	ללא התאמה במקור	1c1a5620054bd8344c8a2dd55c06967eb78835a8	100644	19120
+docs/ai-team/catalog717-adoption-20261207/originals/prepared/preview-catalog717-expectations.prepared.json	תיעוד וראיות	ללא התאמה במקור	767d3c9bc1f41500325174021f2c30746d074e7b	100644	18951
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/admission.original.json	תיעוד וראיות	ללא התאמה במקור	437e9593735e5dc1702469fc958b8224e0718188	100644	488
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/compile.process.original.json	תיעוד וראיות	ללא התאמה במקור	72dc6bffcb78cdf547de9c9f25d8090d9d3c386d	100644	1768
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/compile.start.original.json	תיעוד וראיות	ללא התאמה במקור	7b144333dc2a630d6929d431c1bc21df99bf1caa	100644	814
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/compile.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/compile.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/plan.original.json	תיעוד וראיות	ללא התאמה במקור	2f6227f4620472dc95bf74493c2a0e3289513412	100644	1443
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/previous-sample-provenance.json	תיעוד וראיות	ללא התאמה במקור	d788e41f2ff2da6abad1c81e4899449bd7f88d36	100644	507
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/previous-sample.shortcut	תיעוד וראיות	ללא התאמה במקור	7befafddf216bcd6b171a65ada16269e48d7a91d	100644	7438
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/producer.original.py	תיעוד וראיות	ללא התאמה במקור	f7c35f4e14aed0eb271e1874e67f878f31134b6a	100644	8895
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	f9aa1fa661585246e8620fd6fcd0304542511a5e	100644	3641
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/sample-provenance.json	תיעוד וראיות	ללא התאמה במקור	d4f78e3f5c9d87a37f11bf72d93747cddcd6bf20	100644	507
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/sample.cherri	תיעוד וראיות	ללא התאמה במקור	f309749c302ed56ba52d6e42d1a8c89332a4b4e3	100644	160
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/sample.shortcut	תיעוד וראיות	ללא התאמה במקור	029473681c6dfd77dc0d829e3f6b82f4f7f7aae7	100644	7438
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	1bb1ae0f472551639edf69ec7f904e33074d1b4f	100644	1657
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	1bb1ae0f472551639edf69ec7f904e33074d1b4f	100644	1657
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/plan.original.json	תיעוד וראיות	ללא התאמה במקור	017253c07e2c719f2153d4edb8361b6260253aad	100644	1641
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/producer.original.py	תיעוד וראיות	ללא התאמה במקור	398a21246383e02cc6d3cdd2f57bb6aa57c9f0d9	100644	8826
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	27b0516b190904d0f04264632a060e9abcd05936	100644	4333
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	1727c7517f42e28d87edf9e74b14ad1436448d23	100644	26841
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	b0d0bbcf6975e39e514e18caebc73583d6363e79	100644	26841
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/tracked.diff.original	תיעוד וראיות	ללא התאמה במקור	d0ca3a0f4549b0eafc3c13dd3cef20c7088d5e50	100644	70344
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-01.original.json	תיעוד וראיות	ללא התאמה במקור	327d2a901269b8130f96c4d2399645ecca6cb49e	100644	227
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-02.original.json	תיעוד וראיות	ללא התאמה במקור	e1bf6d56ddbaa0958d3e0662bee63488b65e848a	100644	235
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-03.original.json	תיעוד וראיות	ללא התאמה במקור	24218846fdba67cbcee6d20bab0870d5c9083e4e	100644	261
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-04.original.json	תיעוד וראיות	ללא התאמה במקור	8ad4f4fc94302d90db97f9b7039ba843470ec22e	100644	421
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-05.original.json	תיעוד וראיות	ללא התאמה במקור	5c74cdf887d2b2e0b3d3f35d886f0e0821afb0b2	100644	265
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-06.original.json	תיעוד וראיות	ללא התאמה במקור	e1bf6d56ddbaa0958d3e0662bee63488b65e848a	100644	235
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-07.original.json	תיעוד וראיות	ללא התאמה במקור	2a475daf6211090cd8e69d062c69f277defc7a3b	100644	234
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-08.original.json	תיעוד וראיות	ללא התאמה במקור	584851adf6388f6b05f0cb3866a0c05f2e395ed8	100644	254
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-09.original.json	תיעוד וראיות	ללא התאמה במקור	68e868204dd0ac67d097233d419fec010afc6e55	100644	229
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-10.original.json	תיעוד וראיות	ללא התאמה במקור	fcf696bd6694ae88d0defb8c971a9af6c857f612	100644	11767
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-11.original.json	תיעוד וראיות	ללא התאמה במקור	4e9e957308e75f04072c23d9224c700ddec8839f	100644	11321
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-12.original.json	תיעוד וראיות	ללא התאמה במקור	68673f91bfd54373d1f5b365d9c29563624f95b7	100644	259
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/first-local-clone-failure.original.json	תיעוד וראיות	ללא התאמה במקור	01fa4cdac2379fe5541891bd48ccf0909545816d	100644	2887
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/receipt.json	תיעוד וראיות	ללא התאמה במקור	a938c001f0b19f102e61e4a1ac944e08ebe59a79	100644	1053
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/remote-heads-before.original.txt	תיעוד וראיות	ללא התאמה במקור	68b23ad8526a72743d509a051318cda3768768c1	100644	6137
+docs/ai-team/catalog717-adoption-20261207/previous/sample-provenance.json	תיעוד וראיות	ללא התאמה במקור	d788e41f2ff2da6abad1c81e4899449bd7f88d36	100644	507
+docs/ai-team/catalog717-adoption-20261207/previous/sample.shortcut	תיעוד וראיות	ללא התאמה במקור	7befafddf216bcd6b171a65ada16269e48d7a91d	100644	7438
+docs/ai-team/catalog717-adoption-20261207/verification.json	תיעוד וראיות	ללא התאמה במקור	da52474b57a17d259009e857ac5b4fa60592c60c	100644	89555
+docs/ai-team/catalog717-adoption-20261207/visual-review.json	תיעוד וראיות	ללא התאמה במקור	06ba3bc121e76935a6cc35f49379ef760e0bb23c	100644	1967
+docs/ai-team/catalog719-site-20261208/README.md	תיעוד וראיות	ללא התאמה במקור	3cd22e42fbac2eec7348012a4eb3355ac5d476cd	100644	3318
+docs/ai-team/catalog719-site-20261208/catalog719-source-preparation.json	תיעוד וראיות	ללא התאמה במקור	bc507b05b2c708896a495b79722e5b2bd458153d	100644	1449
+docs/ai-team/catalog719-site-20261208/combined-source.json	תיעוד וראיות	ללא התאמה במקור	2541a8a0264734eec0e29a9e4fdde4a686d22b21	100644	544
+docs/ai-team/catalog719-site-20261208/docs-evidence-applicability.json	תיעוד וראיות	ללא התאמה במקור	ebe422da79465f50c08e1aca569a235454497dee	100644	1104
+docs/ai-team/catalog719-site-20261208/docs-generation-report.original.json	תיעוד וראיות	ללא התאמה במקור	db907cef24977e6c898773c7a7b4aa560ef8750c	100644	89119
+docs/ai-team/catalog719-site-20261208/new-driver-syntax.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog719-site-20261208/new-driver-syntax.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog719-site-20261208/sample-originals/admission.original.json	תיעוד וראיות	ללא התאמה במקור	28ff0bb854d8ade2be2d4f635db64d41233c0278	100644	488
+docs/ai-team/catalog719-site-20261208/sample-originals/compile.process.original.json	תיעוד וראיות	ללא התאמה במקור	f61d8b9443b01034a296cedb7fa275cbe177f7f4	100644	1765
+docs/ai-team/catalog719-site-20261208/sample-originals/compile.start.original.json	תיעוד וראיות	ללא התאמה במקור	897748160defd8d6b62783f64983c63994c6b955	100644	810
+docs/ai-team/catalog719-site-20261208/sample-originals/compile.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog719-site-20261208/sample-originals/compile.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog719-site-20261208/sample-originals/plan.original.json	תיעוד וראיות	ללא התאמה במקור	b612e833a6233476e351a0375671553ac5682729	100644	1150
+docs/ai-team/catalog719-site-20261208/sample-originals/previous-sample-provenance.json	תיעוד וראיות	ללא התאמה במקור	d4f78e3f5c9d87a37f11bf72d93747cddcd6bf20	100644	507
+docs/ai-team/catalog719-site-20261208/sample-originals/previous-sample.shortcut	תיעוד וראיות	ללא התאמה במקור	029473681c6dfd77dc0d829e3f6b82f4f7f7aae7	100644	7438
+docs/ai-team/catalog719-site-20261208/sample-originals/producer.original.py	תיעוד וראיות	ללא התאמה במקור	83a308308f7e3efd6341b05422957b97596cd9da	100644	8898
+docs/ai-team/catalog719-site-20261208/sample-originals/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	cf5ce289c2dc3a6050d7b4c80dde48a330c6e904	100644	3638
+docs/ai-team/catalog719-site-20261208/sample-originals/sample-provenance.json	תיעוד וראיות	ללא התאמה במקור	def09ce89583158127a55c67c1aebd9a77b94e73	100644	507
+docs/ai-team/catalog719-site-20261208/sample-originals/sample.cherri	תיעוד וראיות	ללא התאמה במקור	f309749c302ed56ba52d6e42d1a8c89332a4b4e3	100644	160
+docs/ai-team/catalog719-site-20261208/sample-originals/sample.shortcut	תיעוד וראיות	ללא התאמה במקור	9fc32fdef11a641b4dd4b8c0cb377e885f1f3337	100644	7438
+docs/ai-team/catalog719-site-20261208/sample-originals/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	d82197a1f0f897f746291aab214de813c9df839f	100644	1613
+docs/ai-team/catalog719-site-20261208/sample-originals/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	d82197a1f0f897f746291aab214de813c9df839f	100644	1613
+docs/ai-team/catalog719-site-20261208/sample-producer-adaptation.json	תיעוד וראיות	ללא התאמה במקור	257c6332aacc0bfdcd9a3b3dd448c2d839aa8e3e	100644	655
+docs/ai-team/catalog722-site-20261208/README.md	תיעוד וראיות	ללא התאמה במקור	f63ee1dbed4f13cdbb36f94d8cd2509c79a107cc	100644	1440
+docs/ai-team/catalog722-site-20261208/sample-originals/admission.original.json	תיעוד וראיות	ללא התאמה במקור	c62ec04d0dbb2c4f599c85c302db30a5d56ed7c3	100644	488
+docs/ai-team/catalog722-site-20261208/sample-originals/compile.process.original.json	תיעוד וראיות	ללא התאמה במקור	1086fe306f8b710450acdc906478623d223201f0	100644	1774
+docs/ai-team/catalog722-site-20261208/sample-originals/compile.start.original.json	תיעוד וראיות	ללא התאמה במקור	dd6a0df91dc42c4aabcba3d9e2fec77ea2f4e1e6	100644	819
+docs/ai-team/catalog722-site-20261208/sample-originals/compile.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog722-site-20261208/sample-originals/compile.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/catalog722-site-20261208/sample-originals/plan.original.json	תיעוד וראיות	ללא התאמה במקור	e6a4c03ac7434c3fe7d7a0d0ca7f86ad0f0afcc4	100644	1212
+docs/ai-team/catalog722-site-20261208/sample-originals/previous-sample-provenance.json	תיעוד וראיות	ללא התאמה במקור	def09ce89583158127a55c67c1aebd9a77b94e73	100644	507
+docs/ai-team/catalog722-site-20261208/sample-originals/previous-sample.shortcut	תיעוד וראיות	ללא התאמה במקור	9fc32fdef11a641b4dd4b8c0cb377e885f1f3337	100644	7438
+docs/ai-team/catalog722-site-20261208/sample-originals/producer.original.py	תיעוד וראיות	ללא התאמה במקור	285cdb09b60d4f4d6b285c1d108f45557780d24e	100644	8895
+docs/ai-team/catalog722-site-20261208/sample-originals/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	f7773a9c22ca8dc49dc3211d11c0e0aa2d0cf6d0	100644	3647
+docs/ai-team/catalog722-site-20261208/sample-originals/sample-provenance.json	תיעוד וראיות	ללא התאמה במקור	248c8d83bcce635e436b23ffebb47412aa8d1de9	100644	507
+docs/ai-team/catalog722-site-20261208/sample-originals/sample.cherri	תיעוד וראיות	ללא התאמה במקור	f309749c302ed56ba52d6e42d1a8c89332a4b4e3	100644	160
+docs/ai-team/catalog722-site-20261208/sample-originals/sample.shortcut	תיעוד וראיות	ללא התאמה במקור	921217bab1b7107fffe3d3bcd9a4f43dfeffeba9	100644	7438
+docs/ai-team/catalog722-site-20261208/sample-originals/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	2b9d48f593053f5f2b73de10049203a0b00c54c3	100644	1667
+docs/ai-team/catalog722-site-20261208/sample-originals/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	2b9d48f593053f5f2b73de10049203a0b00c54c3	100644	1667
+docs/ai-team/catalog722-site-20261208/sample-producer-adaptation.json	תיעוד וראיות	ללא התאמה במקור	bdb01c5591bd4d777a9347eb1975e0724d25e03f	100644	727
+docs/ai-team/consumer-alignment-20261126.md	תיעוד וראיות	ללא התאמה במקור	cd1e71c992bfcd6e58ed0da60bed3104a9c7c598	100644	2312
+docs/ai-team/d10-generation-ci-20261122.md	תיעוד וראיות	ללא התאמה במקור	ecefb0b57bb9ab3ae057f7fe683824dea9bb871b	100644	9767
+docs/ai-team/d9-candidate-20261121.md	תיעוד וראיות	ללא התאמה במקור	f7db9b6347efe6aacc9712ef0f98966cda4e0e8e	100644	3967
+docs/ai-team/evidence/20261121-d9-candidate/bindings.json	תיעוד וראיות	ללא התאמה במקור	0647ebd8817c50e9d5c98b273165e15be38d19bf	100644	26471
+docs/ai-team/evidence/20261121-d9-candidate/originals.zip	תיעוד וראיות	ללא התאמה במקור	9dd7ddbaf9b7b4dfc50c91ee6dba71f8b2e8c3bc	100644	153714
+docs/ai-team/evidence/20261122-d10-s4-generation/d10-s4-generation-originals-20261122.zip	תיעוד וראיות	ללא התאמה במקור	9c55bd671c7cac6da848e450b1f2047c50856e95	100644	8820169
+docs/ai-team/evidence/20261122-d10-s4-generation/independent-intake.json	תיעוד וראיות	ללא התאמה במקור	1bc4f3444084cdc5e3366ec45c31a013c5000196	100644	10854
+docs/ai-team/evidence/20261122-d10-s4-generation/packet.json	תיעוד וראיות	ללא התאמה במקור	5a9b16d4d31dbd11745c005f9298effbea89691d	100644	798
+docs/ai-team/evidence/20261122-d10-s4-generation/root-independent-intake.json	תיעוד וראיות	ללא התאמה במקור	8062cac6eff4280e953d1c8f6dfcaa62365efd98	100644	10854
+docs/ai-team/evidence/20261122-d10-s4-generation/root-readback-evidence.json	תיעוד וראיות	ללא התאמה במקור	0ab117fe854da838308c916d663a63a1c06af91d	100644	1167
+docs/ai-team/evidence/reference-contract-20261126/manifest.json	תיעוד וראיות	ללא התאמה במקור	7708f1f087613ca581d9d13a4de2e52cf03f7e00	100644	10990
+docs/ai-team/evidence/reference-contract-20261126/originals.zip	תיעוד וראיות	ללא התאמה במקור	8993ec69589fde939a83a715c3c8beef3e49ec27	100644	94006
+docs/ai-team/preview-catalog-consumer-20261207/README.md	תיעוד וראיות	ללא התאמה במקור	98360b776be49f15a7be453bc19f17bbffa526ec	100644	974
+docs/ai-team/preview-catalog-consumer-20261207/qualification.json	תיעוד וראיות	ללא התאמה במקור	f3af2a0288784a50640dfc885af1682410ffcb73	100644	3438
+docs/ai-team/preview-consumer-20261206/README.md	תיעוד וראיות	ללא התאמה במקור	fc47432a5348d29047a671c3280b98f76e2a25ff	100644	3061
+docs/ai-team/preview-consumer-20261206/qualification.json	תיעוד וראיות	ללא התאמה במקור	b22642eac9a4fb76f964c03f67e1e133c35103c6	100644	6301
+docs/ai-team/preview-descriptor-site-20261207/README.md	תיעוד וראיות	ללא התאמה במקור	a80107d9f8b5b27e71354cf8ab97c5150d271155	100644	4021
+docs/ai-team/preview-descriptor-site-20261207/baseline-process.original.json	תיעוד וראיות	ללא התאמה במקור	9d98b9e5dd4777a6501593bdc7baa11d1652deec	100644	487
+docs/ai-team/preview-descriptor-site-20261207/browser-baseline.original.json	תיעוד וראיות	ללא התאמה במקור	d17acaefabcaa875cc532446c477fccc5c2b2766	100644	7080
+docs/ai-team/preview-descriptor-site-20261207/browser-candidate.original.json	תיעוד וראיות	ללא התאמה במקור	6855ea11599b57bc66403b840ac92b37a8d33497	100644	11867
+docs/ai-team/preview-descriptor-site-20261207/candidate-process.original.json	תיעוד וראיות	ללא התאמה במקור	d03f953c9f0bc79559793afd70d4cb98dfbcea5b	100644	487
+docs/ai-team/preview-descriptor-site-20261207/capacity-admission-refusal.original.json	תיעוד וראיות	ללא התאמה במקור	0b7ef38359a9e6c3c0e668158dbcbf45ebdbc31c	100644	297
+docs/ai-team/preview-descriptor-site-20261207/site-descriptors-mobile-rtl.png	תיעוד וראיות	ללא התאמה במקור	d37a9a6aac42665f72a2bc722558a29bcdecf0ea	100644	145473
+docs/ai-team/preview-descriptor-site-20261207/site-unknown-descriptors-mobile-rtl.png	תיעוד וראיות	ללא התאמה במקור	94bf93b079d14d4d2759bf4e2f6d992eba73ce5f	100644	99528
+docs/ai-team/preview-descriptor-site-20261207/verification.json	תיעוד וראיות	ללא התאמה במקור	8841d3188375b1d28e2672a47e0f2f02daed96fd	100644	8835
+docs/ai-team/preview-header-site-20261207/README.md	תיעוד וראיות	ללא התאמה במקור	7fc7eda2304364c8a3c6d7a8114d42f5bb5a6eb4	100644	5327
+docs/ai-team/preview-header-site-20261207/controllers/browser-controller.py	תיעוד וראיות	ללא התאמה במקור	9a5833b4033dfde39a0aa5a9d58293706bc1655d	100644	4815
+docs/ai-team/preview-header-site-20261207/controllers/browser-controller02.py	תיעוד וראיות	ללא התאמה במקור	fa35137300c87884f8a29a0eeffa5d68955b0f99	100644	5364
+docs/ai-team/preview-header-site-20261207/controllers/browser-restore-controller.py	תיעוד וראיות	ללא התאמה במקור	30bc2e387ef3b9cd13b1e0226cade4d87d4e43b3	100644	5304
+docs/ai-team/preview-header-site-20261207/controllers/owned_source_process.original.py	תיעוד וראיות	ללא התאמה במקור	1b9eb163cbf01bedf7087a896ebaf37a6568249c	100644	13465
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/admission.original.json	תיעוד וראיות	ללא התאמה במקור	36d86a6e0ef4f1fe165466e0388b8a6abd61c189	100644	335
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/browser.process.original.json	תיעוד וראיות	ללא התאמה במקור	aaf1a699f6aca3e24d0e0f16c75aedda9bba4cb8	100644	1475
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/browser.start.original.json	תיעוד וראיות	ללא התאמה במקור	b085d79bbf906aadb8e14962e531afa76cfde490	100644	512
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/browser.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/browser.stdout.original	תיעוד וראיות	ללא התאמה במקור	86f2253dec20220cbca892444b8f17187216cac5	100644	167
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	b028cc24dc1fae52027f37c8f1320803891a775e	100644	2723
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	24467c94aa60033833db32122a5cde2d5d235c44	100644	17764
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	24467c94aa60033833db32122a5cde2d5d235c44	100644	17764
+docs/ai-team/preview-header-site-20261207/originals/baseline01/result.original.json	תיעוד וראיות	ללא התאמה במקור	83c74f3d25f50532864b0743372a44b6f0045705	100644	5091
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/admission.original.json	תיעוד וראיות	ללא התאמה במקור	eb57fc13a19e1daa6f5310b000f706576e038763	100644	335
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/browser.process.original.json	תיעוד וראיות	ללא התאמה במקור	dd7b9ece86190f070db41d9627099fc7b4540ec0	100644	1473
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/browser.start.original.json	תיעוד וראיות	ללא התאמה במקור	b142ebb2633c9c088b3cfab57e6a3745d5191be0	100644	511
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/browser.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/browser.stdout.original	תיעוד וראיות	ללא התאמה במקור	73bca654dc0627684abc50a6d8dc495cbb141a8c	100644	368
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	d9964f375fd1c0e93a3a40328b1abc36046dc48d	100644	6643
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	24467c94aa60033833db32122a5cde2d5d235c44	100644	17764
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	24467c94aa60033833db32122a5cde2d5d235c44	100644	17764
+docs/ai-team/preview-header-site-20261207/originals/baseline02/result.original.json	תיעוד וראיות	ללא התאמה במקור	c8fd6840bc43b29cc6fbdd28f3f5c3e909d436eb	100644	29421
+docs/ai-team/preview-header-site-20261207/originals/baseline02/site-header-320-ltr.png	תיעוד וראיות	ללא התאמה במקור	bb34fa0d8865f0320aa9d77844b85d3e982c3cab	100644	139764
+docs/ai-team/preview-header-site-20261207/originals/baseline02/site-header-320-rtl-opaque.png	תיעוד וראיות	ללא התאמה במקור	3cf8a522b43da10a06c067d4f3b270ec3028a5bc	100644	143813
+docs/ai-team/preview-header-site-20261207/originals/baseline02/site-header-390-rtl.png	תיעוד וראיות	ללא התאמה במקור	8a168a7a1fb5b6f384393e6293942b11923df357	100644	140780
+docs/ai-team/preview-header-site-20261207/originals/browser-restore-plan.original.json	תיעוד וראיות	ללא התאמה במקור	f4854650a00bdc62934d0b2e9b84b72fb799e4ca	100644	1321
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/admission.original.json	תיעוד וראיות	ללא התאמה במקור	5ce9b0d05cda6311be2bed4191f8aa1a479be94c	100644	286
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/cache-manifest.original.json	תיעוד וראיות	ללא התאמה במקור	2d21d7e6eaedce46f104123aca13297e52162002	100644	59870
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/dependency-pins.after.original.json	תיעוד וראיות	ללא התאמה במקור	55e1de8890fba7b6cee495ab914974da1185962f	100644	748
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/dependency-pins.before.original.json	תיעוד וראיות	ללא התאמה במקור	55e1de8890fba7b6cee495ab914974da1185962f	100644	748
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/official-install.process.original.json	תיעוד וראיות	ללא התאמה במקור	5bd87be1f78dd299ff8446c286dd4fad4b3cf680	100644	1548
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/official-install.start.original.json	תיעוד וראיות	ללא התאמה במקור	8b0fadde94c10aa96b2c16cfa72ada3f88d02911	100644	595
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/official-install.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/official-install.stdout.original	תיעוד וראיות	ללא התאמה במקור	16b9e07f99602df0e973bca5c4e3deb653a11519	100644	683
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	a98080868ab79ad5884e93514b7766099b069aa3	100644	2913
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/admission.original.json	תיעוד וראיות	ללא התאמה במקור	57e99ad653601051835be548a11b8e099b05fb8d	100644	335
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/browser.process.original.json	תיעוד וראיות	ללא התאמה במקור	c0a50c0c3245eb6caed276176aa44d4877e46291	100644	1465
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/browser.start.original.json	תיעוד וראיות	ללא התאמה במקור	84200a209e71e94d83f1a15e680ecdf30b37be3a	100644	513
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/browser.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/browser.stdout.original	תיעוד וראיות	ללא התאמה במקור	6667e4302d02078f84dd9b4944168bde933c60e2	100644	368
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	98c5530200f538785022c3c9f2cfcd05630e1877	100644	3290
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	f4c0eb1fa55d146531e0a52fd819e0fc7a0e5f3b	100644	17764
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	f4c0eb1fa55d146531e0a52fd819e0fc7a0e5f3b	100644	17764
+docs/ai-team/preview-header-site-20261207/originals/candidate01/result.original.json	תיעוד וראיות	ללא התאמה במקור	bdc3ce126a4e4ba29af0e9c8fc51017df9a96d21	100644	29361
+docs/ai-team/preview-header-site-20261207/originals/candidate01/site-header-320-ltr.png	תיעוד וראיות	ללא התאמה במקור	8c4ed30faf7c6fae7cbc94485718e6d7528acba0	100644	157811
+docs/ai-team/preview-header-site-20261207/originals/candidate01/site-header-320-rtl-opaque.png	תיעוד וראיות	ללא התאמה במקור	67cfc853ac721e9a02c269f316acbdaf37b87059	100644	154676
+docs/ai-team/preview-header-site-20261207/originals/candidate01/site-header-390-rtl.png	תיעוד וראיות	ללא התאמה במקור	2c6f6d0728d48fc5bbbfd08a3f47ad845979a864	100644	156988
+docs/ai-team/preview-header-site-20261207/originals/implementation-commit-message.txt	תיעוד וראיות	ללא התאמה במקור	bdffa649ce76377bdb4a4990bd81335524ee7c23	100644	652
+docs/ai-team/preview-header-site-20261207/originals/implementation-source.original.json	תיעוד וראיות	ללא התאמה במקור	e932159f8a9ab894d238f06e57be5fe8f2a90b19	100644	2952
+docs/ai-team/preview-header-site-20261207/originals/source-fetch.original.json	תיעוד וראיות	ללא התאמה במקור	072a2a29e6743c88d422585ca31604380824abcc	100644	571
+docs/ai-team/preview-header-site-20261207/originals/source-preparation.original.json	תיעוד וראיות	ללא התאמה במקור	309d2e0d1d826cacbe6212bb1620cfb2c228cc16	100644	889
+docs/ai-team/preview-header-site-20261207/originals/visual-review.original.json	תיעוד וראיות	ללא התאמה במקור	e30e6d118e1f58e02ead8a03df3904e2f03a949b	100644	1636
+docs/ai-team/preview-header-site-20261207/originals/worktree.original.json	תיעוד וראיות	ללא התאמה במקור	aa135ba3bf867534be341e3a7ef512187f140230	100644	1544
+docs/ai-team/preview-header-site-20261207/verification.json	תיעוד וראיות	ללא התאמה במקור	98cd7b722281703721e14d32c4e25025541bb4fa	100644	34047
+docs/ai-team/reference-contract-20261126.md	תיעוד וראיות	ללא התאמה במקור	fc422317d5c9411b5b1ba0d1b66c353c2234a06c	100644	3631
+docs/ai-team/s708-go-inventory-20261126.md	תיעוד וראיות	ללא התאמה במקור	bab944f185432eff0648337aa499401e6afdd4ba	100644	3207
+docs/ai-team/title-label-adoption-20261207/README.md	תיעוד וראיות	ללא התאמה במקור	fdb59d5ef79bc92b748859f8f51811e9b262005c	100644	5394
+docs/ai-team/title-label-adoption-20261207/controllers/owned_source_process.original.py	תיעוד וראיות	ללא התאמה במקור	1b9eb163cbf01bedf7087a896ebaf37a6568249c	100644	13465
+docs/ai-team/title-label-adoption-20261207/intake-20261208.json	תיעוד וראיות	ללא התאמה במקור	bd2bf5cabecf8caabb4ec9d3f06ff26d0a32b54f	100644	1227
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/admission.original.json	תיעוד וראיות	ללא התאמה במקור	162c4ecd8ab0769e79b94a7ce4a33186eaa54f61	100644	508
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/browser.process.original.json	תיעוד וראיות	ללא התאמה במקור	5797e2796f163cc51aed4b929b64f969d1188cd6	100644	1509
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/browser.start.original.json	תיעוד וראיות	ללא התאמה במקור	2faae179de0dbd2b6eeb098ba18c3ecda2887bfb	100644	548
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/browser.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/browser.stdout.original	תיעוד וראיות	ללא התאמה במקור	dc6a35e4b3e2ec003157f0e034bcea52f190c261	100644	398
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/external-after.original.json	תיעוד וראיות	ללא התאמה במקור	adbaa25d2a56662d042e5d16e91ed3d3854ac068	100644	1781
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/external-before.original.json	תיעוד וראיות	ללא התאמה במקור	adbaa25d2a56662d042e5d16e91ed3d3854ac068	100644	1781
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/independent-cause-readback.json	תיעוד וראיות	ללא התאמה במקור	e9b2484b732d72f4c601edccf4926aa1dd1e6c5e	100644	620
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/plan.original.json	תיעוד וראיות	ללא התאמה במקור	9ac241f18a14d8fcf3cf10dce45985a0480400da	100644	103854
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/producer.original.py	תיעוד וראיות	ללא התאמה במקור	950dea7ce2f1c58e69a95d585f092c2f7fdbce92	100644	10284
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	7b800d8e2e4b09f60d60c922e5cf118724ce500f	100644	5005
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	2be855544ff5c569f0d4bc52f25443a5d97dd8d7	100644	99705
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	2be855544ff5c569f0d4bc52f25443a5d97dd8d7	100644	99705
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01/result.original.json	תיעוד וראיות	ללא התאמה במקור	08ba128d964ae2fe1d0abee95ba3ede2ad4d1457	100644	153709
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01/site-title-label-shortcuts-320-ltr.png	תיעוד וראיות	ללא התאמה במקור	e4db5af2b13b2c9e16b8f22a5916dac012e4faf2	100644	157864
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01/site-title-label-shortcuts-320-rtl.png	תיעוד וראיות	ללא התאמה במקור	adb9c08ee782b94edb213befe255f1a038dbfbdd	100644	157901
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01/site-title-label-voice-390-rtl.png	תיעוד וראיות	ללא התאמה במקור	701d4a4c42d2996232ee997d407d4b59c8b50fa5	100644	123762
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/admission.original.json	תיעוד וראיות	ללא התאמה במקור	943c7ce092273f270e5c5cafd989fcfccd068ac9	100644	509
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/browser.process.original.json	תיעוד וראיות	ללא התאמה במקור	f39b0ec0cbeb2fcb3c6ab797e292fb03f465f71b	100644	1501
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/browser.start.original.json	תיעוד וראיות	ללא התאמה במקור	2f137d9046e1d8b3cec7daaec3116746ebbca187	100644	548
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/browser.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/browser.stdout.original	תיעוד וראיות	ללא התאמה במקור	c39fe4890800e5823c6f19c09a3f109ebc0d5a54	100644	398
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/external-after.original.json	תיעוד וראיות	ללא התאמה במקור	adbaa25d2a56662d042e5d16e91ed3d3854ac068	100644	1781
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/external-before.original.json	תיעוד וראיות	ללא התאמה במקור	adbaa25d2a56662d042e5d16e91ed3d3854ac068	100644	1781
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/plan.original.json	תיעוד וראיות	ללא התאמה במקור	733305c18fc599b76a2b31b800acaf92b0c642ab	100644	103866
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/producer.original.py	תיעוד וראיות	ללא התאמה במקור	950dea7ce2f1c58e69a95d585f092c2f7fdbce92	100644	10284
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	a4bbcb8f77c7fa0372163831a00cf4b91529a7dd	100644	4166
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	2be855544ff5c569f0d4bc52f25443a5d97dd8d7	100644	99705
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	2be855544ff5c569f0d4bc52f25443a5d97dd8d7	100644	99705
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01/result.original.json	תיעוד וראיות	ללא התאמה במקור	872bf2a21716db6dff0a460e1c72080aa166128e	100644	150581
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01/site-title-label-shortcuts-320-ltr.png	תיעוד וראיות	ללא התאמה במקור	16d3fec65be946c5910df42da80fd50981bca4ab	100644	159404
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01/site-title-label-shortcuts-320-rtl.png	תיעוד וראיות	ללא התאמה במקור	346a6549fe4fd485fcd617a4bf6fa39852725b72	100644	159211
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01/site-title-label-voice-390-rtl.png	תיעוד וראיות	ללא התאמה במקור	ad9da8832f2bb4582576ecd69d9934955096194f	100644	123974
+docs/ai-team/title-label-adoption-20261207/originals/evidence/dispatch-admission01/receipt.json	תיעוד וראיות	ללא התאמה במקור	af2b65565d8b31c3ce146ee181da82ea196e4244	100644	675
+docs/ai-team/title-label-adoption-20261207/originals/evidence/dispatch-admission01/root-source-review.original.json	תיעוד וראיות	ללא התאמה במקור	1db31ea406acd13f83fa080aadb3b8e2a98f9909	100644	2087
+docs/ai-team/title-label-adoption-20261207/originals/evidence/proof-seal-command01/review-cause.json	תיעוד וראיות	ללא התאמה במקור	959239a28a12474f4e1d89d6fbacb0e857556492	100644	590
+docs/ai-team/title-label-adoption-20261207/originals/evidence/proof-seal-command01/stderr.original	תיעוד וראיות	ללא התאמה במקור	f180389fcc7751c8a76fae33ad188a42eafa16a2	100644	387
+docs/ai-team/title-label-adoption-20261207/originals/evidence/proof-seal-command01/stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/baseline-dispatch.structured-original.json	תיעוד וראיות	ללא התאמה במקור	8f33efb02f499dc3c5a9af5e8bd987d47a38032b	100644	775
+docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/baseline-terminal.structured-original.json	תיעוד וראיות	ללא התאמה במקור	8890785671488531c2df46cc3b2c37f1f246109e	100644	2813
+docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/candidate-dispatch.structured-original.json	תיעוד וראיות	ללא התאמה במקור	bfa3864ebd2fd8ebdbbb6a9fae0ddebbebbf44ce	100644	775
+docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/candidate-terminal.structured-original.json	תיעוד וראיות	ללא התאמה במקור	ed4989a3f0ea038025fb8e3e682f6450b50a97dd	100644	1420
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/initial-object-lookup.original.json	תיעוד וראיות	ללא התאמה במקור	d82475c3bd569f1e7f3e76284c01c097393def3d	100644	101
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/local-fetch.stderr.original	תיעוד וראיות	ללא התאמה במקור	5dfdd25944c1a389c54aeba0799a55e8b4fe33a9	100644	149
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/local-fetch.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/receipt.json	תיעוד וראיות	ללא התאמה במקור	d595d98d14c6c8935759491df76398b940459b60	100644	1426
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/refs-before.original.txt	תיעוד וראיות	ללא התאמה במקור	22aee558f7f23145120877d72c25e0471a97d250	100644	915
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/remote-heads-before.original.txt	תיעוד וראיות	ללא התאמה במקור	463ab9de8da2f28f67c6576b7aeda9dca8dd9dbf	100644	6217
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	42a802b2c9925a12e6e21d3f3bb7e4bb9664583d	100644	65307
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/worktree-add.stderr.original	תיעוד וראיות	ללא התאמה במקור	5b26b47fa4dacd53b41e92c81741bbb54feb1f3b	100644	73
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/worktree-add.stdout.original	תיעוד וראיות	ללא התאמה במקור	663a47244a14bfd71ac62db289b5fdd90322802e	100644	76
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/worktrees-before.original.txt	תיעוד וראיות	ללא התאמה במקור	ab25b2836a78e4a3b9e9de6fb9dc5c746d66088d	100644	530
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-proposal01/driver-parse.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-proposal01/driver-parse.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-proposal01/proposal.json	תיעוד וראיות	ללא התאמה במקור	9e7711b72eaf55644a916530192e444d8951290f	100644	3907
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-proposal01/runtime-imports.patch	תיעוד וראיות	ללא התאמה במקור	30b73fc080734e519a2c7cdb3dc58611ba00778c	100644	1370
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/component-root-acceptance.original.json	תיעוד וראיות	ללא התאמה במקור	b64fc9df6a3ccca2e4f215eb4cd27ace787e18af	100644	1779
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/driver-before.original.mjs	תיעוד וראיות	ללא התאמה במקור	0317390783c274e870ab7bb525f3cafe35609c44	100644	15903
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/driver-summary-only.diff	תיעוד וראיות	ללא התאמה במקור	eba14f2dbaf8b619ee6eaa78d4eb6720ed6ae7b5	100644	4242
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/provenance-before.original.json	תיעוד וראיות	ללא התאמה במקור	f9fe5ca2617ab3fdc6e3a92c6371da6aaa4e9d4c	100644	1720
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/provenance.diff	תיעוד וראיות	ללא התאמה במקור	77348ae0d9f38c2ad9e66246b8d00858cf11e3ce	100644	1646
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/receipt.json	תיעוד וראיות	ללא התאמה במקור	5a71d88631067137758b312f26e6ff86855cd149	100644	2390
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	3148470051fd34ecd165b10c0aee795c9f3e7800	100644	48353
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	1e73d3936fe4b93a42a6c4461ab59cce3298d207	100644	48353
+docs/ai-team/title-label-adoption-20261207/originals/evidence/summary-pixel-readback01/analysis.original.py	תיעוד וראיות	ללא התאמה במקור	99a4d958bfce6d6543d8496e7ab66eb25c71caea	100644	8235
+docs/ai-team/title-label-adoption-20261207/originals/evidence/summary-pixel-readback01/pixels.original.json	תיעוד וראיות	ללא התאמה במקור	71202e4cdead124d3f9a8b2c7b6363aaf4a7a208	100644	48309
+docs/ai-team/title-label-adoption-20261207/originals/evidence/summary-pixel-readback01/stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/title-label-adoption-20261207/originals/evidence/summary-pixel-readback01/stdout.original	תיעוד וראיות	ללא התאמה במקור	78b2d717f7e3f7df71007e0e02417bb9d05d2458	100644	1552
+docs/ai-team/title-label-adoption-20261207/originals/evidence/visual-readback01/receipt.json	תיעוד וראיות	ללא התאמה במקור	05cc92c762a5f1439f29f11d81a8bce38a9bf464	100644	2931
+docs/ai-team/title-label-adoption-20261207/originals/evidence/visual-readback01/truncated-review-parse.original.json	תיעוד וראיות	ללא התאמה במקור	2aee460f88bfb75c0b9852c6d8eec78090f54e9e	100644	385
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/baseline01-plan.json	תיעוד וראיות	ללא התאמה במקור	9ac241f18a14d8fcf3cf10dce45985a0480400da	100644	103854
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/browser-controller.py	תיעוד וראיות	ללא התאמה במקור	950dea7ce2f1c58e69a95d585f092c2f7fdbce92	100644	10284
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/candidate01-plan.json	תיעוד וראיות	ללא התאמה במקור	733305c18fc599b76a2b31b800acaf92b0c642ab	100644	103866
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/driver.full.mjs	תיעוד וראיות	ללא התאמה במקור	89a5aa8ebaa761d5afa2f2cef0c5715684e5f6ff	100644	19355
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/imports-only.diff	תיעוד וראיות	ללא התאמה במקור	30b73fc080734e519a2c7cdb3dc58611ba00778c	100644	1370
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/provenance.current.json	תיעוד וראיות	ללא התאמה במקור	c653cad8695b2263fa2d434bfd2c4ff3623fc827	100644	1862
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/review-packet.json	תיעוד וראיות	ללא התאמה במקור	d6702d2af7aec54443cf25b7d9492bdd943dd3fc	100644	3352
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/summary-only.diff	תיעוד וראיות	ללא התאמה במקור	eba14f2dbaf8b619ee6eaa78d4eb6720ed6ae7b5	100644	4242
+docs/ai-team/title-label-adoption-20261207/originals/prepared/seal-site-proof01.py	תיעוד וראיות	ללא התאמה במקור	7c6c37e0de1695aeeaf0132808173fba77fe14b3	100644	13918
+docs/ai-team/title-label-adoption-20261207/originals/prepared/seal-site-proof02.py	תיעוד וראיות	ללא התאמה במקור	523db87ca1b81407bb80d378424c53dad2bfe1bd	100644	13971
+docs/ai-team/title-label-adoption-20261207/originals/prepared/summary-visibility-source01/proposal.json	תיעוד וראיות	ללא התאמה במקור	e7371c2c509bdb7eb946690c072f4548f47e90e9	100644	2743
+docs/ai-team/title-label-adoption-20261207/originals/prepared/summary-visibility-source01/summary-only.diff	תיעוד וראיות	ללא התאמה במקור	80018e1f59408c85e381228d990ea92e1cc6569c	100644	4237
+docs/ai-team/title-label-adoption-20261207/originals/prepared/summary-visibility-source01/syntax.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/title-label-adoption-20261207/originals/prepared/summary-visibility-source01/syntax.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/ai-team/title-label-adoption-20261207/originals/prepared/summary-visibility-source01/test_preview_title_labels_with_summaries.mjs	תיעוד וראיות	ללא התאמה במקור	89a5aa8ebaa761d5afa2f2cef0c5715684e5f6ff	100644	19355
+docs/ai-team/title-label-adoption-20261207/verification.json	תיעוד וראיות	ללא התאמה במקור	48b5655bca71f86f8658a926adb5aebb75ff40c0	100644	62022
+donate.md	תיעוד וראיות	נתיב משותף שהשתנה	d281cc5d6f3f0d8bda5e81016a61260e51a8d78d	100644	2046
+faq.md	תיעוד וראיות	נתיב משותף שהשתנה	dfe86f885979bb49f0a46573a51b3198c02ac092	100644	7196
+fork-language/actions.md	תיעוד וראיות	ללא התאמה במקור	67c9975b3011a2d2d280e6162cad9ac3a364cb79	100644	441950
+fork-language/guide.md	תיעוד וראיות	ללא התאמה במקור	57c8c762938ffeba243dc646ea28bc3f44ae14a3	100644	24742
+fork-language/index.md	תיעוד וראיות	ללא התאמה במקור	5f6e66bcb1e9157f66a6bf717ce7753d006b60d2	100644	2353
+fork-language/migration.md	תיעוד וראיות	ללא התאמה במקור	2217d3490a085e52903695a50dbeb433e31520d3	100644	3314
+fork-language/preview.md	תיעוד וראיות	ללא התאמה במקור	3253e5ed67b09c4c99266406164f259a9c1eee7c	100644	1590
+fork-language/triggers.md	תיעוד וראיות	ללא התאמה במקור	fe7f1a7f00ad48fb1e8a017ee2291a9c5be716b3	100644	12872
+getting-started.md	תיעוד וראיות	נתיב משותף שהשתנה	dc6d470b21127ccae62cf1ace41a6a35c4607f2c	100644	6285
+index.md	תיעוד וראיות	נתיב משותף שהשתנה	35ebe7635b31798d89aa93571b584b81a45ec238	100644	2078
+install.md	תיעוד וראיות	נתיב משותף שהשתנה	9532ec2110537250514ac14f56a2d7e3053b0a17	100644	2983
+language/action-definitions.md	תיעוד וראיות	נתיב משותף שהשתנה	deaabf53ed9cc55fec41adbff109b4f41bba4963	100644	2968
+language/actions.md	תיעוד וראיות	נתיב משותף שהשתנה	82df12580001f598a0e6a43b9fbad06a92cfeda5	100644	899
+language/best-practices.md	תיעוד וראיות	נתיב משותף שהשתנה	8c0315cf22d06da9ecb8c23ab86ce733e4fb7363	100644	4482
+language/comments.md	תיעוד וראיות	נתיב משותף שהשתנה	346dec08f38a7ad9da9e8d9a896b980804fe7e13	100644	1168
+language/control-flow.md	תיעוד וראיות	נתיב משותף שהשתנה	1a10e6dc6953d1f3dc64fe993217f5f643175d69	100644	4469
+language/copy-paste.md	תיעוד וראיות	נתיב משותף שהשתנה	69ca0a873ef4207f7656dfe83d0fc376f4f3f40e	100644	1701
+language/definitions.md	תיעוד וראיות	נתיב משותף שהשתנה	2d74b72aecbc426b208881369fbc7dd8170d3be7	100644	4377
+language/enums.md	תיעוד וראיות	נתיב משותף שהשתנה	17e430e073e7c5c60efb3aed8e5915ff9a8e8527	100644	1540
+language/functions.md	תיעוד וראיות	נתיב משותף שהשתנה	90fa8b71deee3e09d8f0053c5ebd0fc59c2a9f8d	100644	7357
+language/import-actions.md	תיעוד וראיות	נתיב משותף שהשתנה	1826b1e07cab16067d9278016d154c496b4f0c80	100644	1383
+language/import-questions.md	תיעוד וראיות	נתיב משותף שהשתנה	45275a0c16c4b7fa5dd509199b864721d751e030	100644	1140
+language/includes.md	תיעוד וראיות	נתיב משותף שהשתנה	47f974aefd67c7f58d8d7acb6e620264f881aa25	100644	933
+language/index.md	תיעוד וראיות	נתיב משותף שהשתנה	5fdbb19d9b27fcc1c5acb7c9cf3bfd1d07c72d1d	100644	1450
+language/menus.md	תיעוד וראיות	נתיב משותף שהשתנה	264114817e793d59613ba613af122ea0cdbe7570	100644	1004
+language/operators.md	תיעוד וראיות	נתיב משותף שהשתנה	419b46482d26c4d91a181c1ca3f9bf7e7b4c044f	100644	1429
+language/package-manager.md	תיעוד וראיות	זהה למקור	8be7be0dd5944685fbec0ec0dd9afe8c6f7396b3	100644	5050
+language/raw-actions.md	תיעוד וראיות	נתיב משותף שהשתנה	24573153580ac428ebb17fc368ecf30f5601153f	100644	1939
+language/references.md	תיעוד וראיות	נתיב משותף שהשתנה	39a4e4c1e4c7ddd81ba218a7e74f9ce2ffbcdf93	100644	3325
+language/standard/a11y.md	תיעוד וראיות	נתיב משותף שהשתנה	5a6c998b76735aef8cb91bfd7a47a026539a8240	100644	4408
+language/standard/basic.md	תיעוד וראיות	נתיב משותף שהשתנה	381b18164828ba547951171dd4c2f898a4f733b1	100644	5352
+language/standard/builtin.md	תיעוד וראיות	נתיב משותף שהשתנה	bffee20c2413ca2534771c24508aa96a22245793	100644	1786
+language/standard/calendar.md	תיעוד וראיות	נתיב משותף שהשתנה	42231ec6b88653852f93b92e2e21938663ce2bc6	100644	6595
+language/standard/contacts.md	תיעוד וראיות	נתיב משותף שהשתנה	5c872ffff3af66376c6eea2f22f39bd8ab3f5c13	100644	3831
+language/standard/crypto.md	תיעוד וראיות	נתיב משותף שהשתנה	499f595d728445f02df6a6824389063ac5606103	100644	738
+language/standard/device.md	תיעוד וראיות	נתיב משותף שהשתנה	3bbac8fa7c8e0c215b86bd5d004c545be0f3c307	100644	4934
+language/standard/documents.md	תיעוד וראיות	נתיב משותף שהשתנה	1254d1eac4d245476135649da2d2e17525276cd2	100644	5308
+language/standard/images.md	תיעוד וראיות	זהה למקור	7ae423ec62aec602b6860738358107c982f9ee9d	100644	4193
+language/standard/intelligence.md	תיעוד וראיות	נתיב משותף שהשתנה	7fb5dc14e42f72bc57e504a68f2b423dec6aab31	100644	4521
+language/standard/location.md	תיעוד וראיות	נתיב משותף שהשתנה	f1ccbcbd5d0c266eecc018cc363572f05f64b554	100644	3018
+language/standard/macos-only.md	תיעוד וראיות	נתיב משותף שהשתנה	e46b3e0e0f5bf4967aacdfe63fb0020871a21197	100644	2963
+language/standard/math.md	תיעוד וראיות	נתיב משותף שהשתנה	0f292def6df16579f17bd623515271a7b863817e	100644	3608
+language/standard/media.md	תיעוד וראיות	זהה למקור	3ed44b4075c61024f7391e99e70d4f3705ba2dcf	100644	3503
+language/standard/music.md	תיעוד וראיות	נתיב משותף שהשתנה	ebef751fce061326f04f7744c5a1bdea7909494e	100644	2587
+language/standard/network.md	תיעוד וראיות	זהה למקור	f2700064ab55ea7103f04c2fafda0672d10a5d5b	100644	1984
+language/standard/pdf.md	תיעוד וראיות	זהה למקור	68db06fc55e0d8394a30ea31ec84b06f6179a772	100644	1104
+language/standard/photos.md	תיעוד וראיות	זהה למקור	0342697951b0bab529e0443ae3b06c0b53776204	100644	1329
+language/standard/settings.md	תיעוד וראיות	נתיב משותף שהשתנה	15c2b39a4803d03f45310f1509b3a2bd3ffe304a	100644	3488
+language/standard/sharing.md	תיעוד וראיות	נתיב משותף שהשתנה	984ea52ae93e1afc94d42a1f2b91bde969f652de	100644	1507
+language/standard/shortcuts.md	תיעוד וראיות	נתיב משותף שהשתנה	6c135dc39be402731835776a39e2fbd433627390	100644	1445
+language/standard/stdlib.md	תיעוד וראיות	ללא התאמה במקור	3b42e1bbbcc53faa69eb68ce27eddd764260b6a4	100644	1860
+language/standard/text.md	תיעוד וראיות	נתיב משותף שהשתנה	6fb7f0d107edae3045943e3f3842e4bcc203a431	100644	4134
+language/standard/translation.md	תיעוד וראיות	נתיב משותף שהשתנה	26e4aeb8e957b8d18eadbe38413f5dae55201e8c	100644	1406
+language/standard/web.md	תיעוד וראיות	נתיב משותף שהשתנה	1a4fb106067f35e3b869e539c5d79ef91ea43983	100644	4023
+language/types.md	תיעוד וראיות	נתיב משותף שהשתנה	092305d503db73a8a3c18fd67a50797207b61d10	100644	10110
+language/variables-constants-globals.md	תיעוד וראיות	נתיב משותף שהשתנה	2f613d109571a09d31d7530d514ea78182ba8289	100644	4429
+language/vcards.md	תיעוד וראיות	נתיב משותף שהשתנה	01b77ad7408759328d52ec5da038eed598db82bb	100644	1935
+migration.md	תיעוד וראיות	נתיב משותף שהשתנה	b8000074374dc2248c3fc7240364f0dc6f3b4ba3	100644	5857
+scripts/fixtures/generated-reference-s708-go-controls.jsonl	בדיקות	ללא התאמה במקור	4cebe1c3f8dafc7aabf8edcc18d1ee49655ebcb7	100644	13483
+scripts/fixtures/generated-reference-s708-go-process.json	בדיקות	ללא התאמה במקור	6a55a778cb917634096af49da66dd6e99e06b4fe	100644	1354
+scripts/fixtures/preview-catalog-shortcuts.shortcut	בדיקות	ללא התאמה במקור	c527f91e65b18b893d97df962821771b6319edb1	100644	8075
+scripts/fixtures/preview-catalog717/expectations.json	בדיקות	ללא התאמה במקור	1c1a5620054bd8344c8a2dd55c06967eb78835a8	100644	19120
+scripts/fixtures/preview-catalog717/notes/legacy.cherri	בדיקות	ללא התאמה במקור	0092f6b38ae8c2c2f1703577d77ff039bec4825e	100644	1747
+scripts/fixtures/preview-catalog717/notes/legacy.shortcut	בדיקות	ללא התאמה במקור	002d53b6f762cfdb817930b76cd2fa2f451c1a95	100644	30559
+scripts/fixtures/preview-catalog717/notes/receipt.original.json	בדיקות	ללא התאמה במקור	ce7a014d8b4375eb94077284262bded01b8863e1	100644	86098
+scripts/fixtures/preview-catalog717/voice/legacy.cherri	בדיקות	ללא התאמה במקור	fc9095e4ec666976f9a42d94315197117cff4c5e	100644	273
+scripts/fixtures/preview-catalog717/voice/legacy.shortcut	בדיקות	ללא התאמה במקור	7e9188bfe01d294ca733b9e1a946f4c2c7d7d19e	100644	4827
+scripts/fixtures/preview-catalog717/voice/receipt.original.json	בדיקות	ללא התאמה במקור	d9a0b6af8f729f1ea5df70390f6492b87cdddbff	100644	78662
+scripts/fixtures/preview-catalog719/expectations.json	בדיקות	ללא התאמה במקור	38d92a67ae2d0b4d934fb7292afe09f3c8420a92	100644	3904
+scripts/fixtures/preview-catalog719/legacy/original.cherri	בדיקות	ללא התאמה במקור	afd8eb70407286b277c618fa52777c1cd6686750	100644	305
+scripts/fixtures/preview-catalog719/legacy/original.shortcut	בדיקות	ללא התאמה במקור	5b23c7a82006190e1da7f534cabcdb309ff526fd	100644	3445
+scripts/fixtures/preview-catalog719/legacy/producer.process.original.json	בדיקות	ללא התאמה במקור	01dce19680de04253a641653a201277862969e0c	100644	1719
+scripts/fixtures/preview-catalog719/v2/original.cherri	בדיקות	ללא התאמה במקור	3a587cf560fefbfa40d42176210e02851064c6a8	100644	392
+scripts/fixtures/preview-catalog719/v2/original.shortcut	בדיקות	ללא התאמה במקור	bc0af14de79bb05b24d66b2ab5dc980b0ff17873	100644	4208
+scripts/fixtures/preview-catalog719/v2/producer.process.original.json	בדיקות	ללא התאמה במקור	382a855e367382a5868c6cb4011d3eabece237d5	100644	1702
+scripts/fixtures/preview-catalog722/changeBookTextSize-legacy/original.cherri	בדיקות	ללא התאמה במקור	8e615b39979fa6b7e800bf9eb02b94e12a795c79	100644	71
+scripts/fixtures/preview-catalog722/changeBookTextSize-legacy/original.shortcut	בדיקות	ללא התאמה במקור	7c69be8522d5ec439c7ca9d35f86ecebe5a0c75b	100644	3046
+scripts/fixtures/preview-catalog722/changeBookTextSize-v2/original.cherri	בדיקות	ללא התאמה במקור	e8358dcdc127706adfbff4c822ff911b60b4d92b	100644	57
+scripts/fixtures/preview-catalog722/changeBookTextSize-v2/original.shortcut	בדיקות	ללא התאמה במקור	98a30d55e5eb6cbd817e300af3190a24f0855e85	100644	3158
+scripts/fixtures/preview-catalog722/changeBookTextSize.json	בדיקות	ללא התאמה במקור	5e1a057bbe10248527b63f7114cb969d6ffaba1a	100644	5700
+scripts/fixtures/preview-catalog722/expectations.json	בדיקות	ללא התאמה במקור	82c90a2fe4539fdb62c95089a0740ac0fa594437	100644	7376
+scripts/fixtures/preview-catalog722/openBookTableOfContents-legacy/original.cherri	בדיקות	ללא התאמה במקור	405a75af3e5ff6c23baf1c2c03fd87fcbf07375b	100644	61
+scripts/fixtures/preview-catalog722/openBookTableOfContents-legacy/original.shortcut	בדיקות	ללא התאמה במקור	1976e5147cef558b4968f42f43c66227700bf1c7	100644	2805
+scripts/fixtures/preview-catalog722/openBookTableOfContents-v2/original.cherri	בדיקות	ללא התאמה במקור	5477d3ed91a4fa0185da44820fbc9801dfcb6849	100644	39
+scripts/fixtures/preview-catalog722/openBookTableOfContents-v2/original.shortcut	בדיקות	ללא התאמה במקור	904b44dea5e2eb2930bc6a98db7054f57d0fe1e7	100644	2917
+scripts/fixtures/preview-catalog722/openBookTableOfContents.json	בדיקות	ללא התאמה במקור	cf895b9b55b0aeb76ed4a13d558ab8df93709d35	100644	4754
+scripts/fixtures/preview-catalog722/qualification.original.json	בדיקות	ללא התאמה במקור	fdaa226784c8d2a7f5b390b5ea4077b63b3769fa	100644	89685
+scripts/fixtures/preview-catalog722/setAudiobookSleepTimer-legacy/original.cherri	בדיקות	ללא התאמה במקור	5e831e58d4ef1d03fd355945435fae21c964d5e5	100644	60
+scripts/fixtures/preview-catalog722/setAudiobookSleepTimer-legacy/original.shortcut	בדיקות	ללא התאמה במקור	8c697d71f50a650e54493f19179deb4f390610d7	100644	2805
+scripts/fixtures/preview-catalog722/setAudiobookSleepTimer-v2/original.cherri	בדיקות	ללא התאמה במקור	0ba51a776aed4222b425b11649dccaae4b3ddd68	100644	38
+scripts/fixtures/preview-catalog722/setAudiobookSleepTimer-v2/original.shortcut	בדיקות	ללא התאמה במקור	e58e21ab98f64678175472283f375de3f57f226b	100644	2917
+scripts/fixtures/preview-catalog722/setAudiobookSleepTimer.json	בדיקות	ללא התאמה במקור	5b029385e7b0b8c1eb18578b80b98aeaa1698d47	100644	5871
+scripts/fixtures/preview-descriptor-unknown.json	בדיקות	ללא התאמה במקור	0755e4847c6711e3d4c96085d380adef2c79a1e0	100644	1562
+scripts/fixtures/preview-header-unknown.json	בדיקות	ללא התאמה במקור	367003956990ffb898ee319263eabe1434be7b9b	100644	6980
+scripts/smoke_test_snippets.py	בנייה וכלים	ללא התאמה במקור	68b8897644f003398d1fff0e4892fb893a3837ff	100644	15771
+scripts/test_generated_reference_contract.py	בדיקות	ללא התאמה במקור	3e6eff2e25763a585198b76796087c60500c2540	100644	31723
+scripts/test_preview_catalog717.mjs	בדיקות	ללא התאמה במקור	303633b56597ab1683bcf6013a7065ce336c54c8	100644	18270
+scripts/test_preview_catalog719.mjs	בדיקות	ללא התאמה במקור	fd34b70a364daa82cabb9a2f3a570f9e7a1cdb25	100644	18430
+scripts/test_preview_catalog722.mjs	בדיקות	ללא התאמה במקור	86d6cc47f909cb90f8b79632355d40ef135ca746	100644	19676
+scripts/test_preview_consumer.mjs	בדיקות	ללא התאמה במקור	439a354bdffee23e2b53f570948cb84e544cb38d	100644	18911
+scripts/test_preview_descriptors.mjs	בדיקות	ללא התאמה במקור	9ec0edd902ac628700b184b9478f6aaff1379ac5	100644	12844
+scripts/test_preview_header_wrap.mjs	בדיקות	ללא התאמה במקור	e09a286f5a4bb600bb62ba762e289996ebe95a61	100644	12201
+scripts/test_preview_title_labels.mjs	בדיקות	ללא התאמה במקור	89a5aa8ebaa761d5afa2f2cef0c5715684e5f6ff	100644	19355
+scripts/test_site_artifacts.py	בדיקות	ללא התאמה במקור	95252808595aff89d8b2a3ee608e6704311ee60b	100644	14990
+scripts/test_smoke_test_snippets.py	בדיקות	ללא התאמה במקור	a0eb5c61e4d4deeb89b67c58d2ebffe4d8315314	100644	19741
+scripts/validate-project-board.sh	בנייה וכלים	ללא התאמה במקור	830231a8479d23b1b6cc86c17317d73b11289f81	100755	500
+scripts/verify_generated_reference.py	בנייה וכלים	ללא התאמה במקור	7a5589a6186e9c54ed7b9dae2056936f3657c7eb	100644	30954
+scripts/verify_site_artifacts.py	בנייה וכלים	ללא התאמה במקור	b6be797710e0cadd81e7c737c48b2994c1071e72	100644	21994
+whats-new.md	תיעוד וראיות	נתיב משותף שהשתנה	56aa61ec3e146ecd9bc8786b6b693c8dd782b5f5	100644	327

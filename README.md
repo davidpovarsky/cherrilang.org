@@ -26,3 +26,6 @@ python3 scripts/verify_site_artifacts.py --site "$out/site" --evidence-out "$out
 python3 scripts/test_site_artifacts.py --site "$out/site" --evidence-out "$out/controls.json"
 printf 'Local site and verification receipts are in %s\n' "$out"
 ```
+
+
+[מפת הקוד · Project code atlas](CODE_ATLAS.md)
