@@ -86,7 +86,7 @@ let jsonTemplate = "{\"key\": \"value\"}" // braces are literal
 ```
 
 ### Interpolated Strings (`f"..."`)
-Prefix with `f`. Expressions inside `{}` are parsed and evaluated. Literal braces are escaped as `{{` and `}}`:
+Prefix with `f`. Expressions inside `{}` are parsed and evaluated. Literal braces are escaped as {% raw %}`{{` and `}}`{% endraw %}:
 ```cherri
 let name = "David"
 let count = 5
