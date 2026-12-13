@@ -3,7 +3,7 @@ title: Text
 layout: default
 grand_parent: Documentation
 parent: Actions
-nav_order: 20
+nav_order: 21
 ---
 
 # Text Actions
@@ -127,6 +127,8 @@ Transcribes text from the provided audio.
 ```
 transcribeText(variable audio): text
 ```
+
+**Requires version 17 or later.**
 
 ## Regular Expressions
 

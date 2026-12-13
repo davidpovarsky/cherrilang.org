@@ -1,7 +1,7 @@
 ---
 title: Migration Guide
 layout: default
-nav_order: 4
+nav_order: 5
 ---
 
 # Migrating Existing Shortcuts to Cherri
@@ -57,8 +57,7 @@ The generated code will be functional but not yet idiomatic:
 
 **Before (fails):**
 
-```ruby
-// #define name My Shortcut
+```
 #define color blue
 #define glyph hand
 
@@ -71,7 +70,6 @@ const weather = getCurrentWeather(location)
 ```ruby
 #include 'actions/location'
 
-// #define name My Shortcut
 #define color blue
 #define glyph hand
 
@@ -134,7 +132,7 @@ const total2 = calculateTotal(20)
 ```ruby
 const condition = true
 @result
-if condition {
+if condition == true {
     @result = "Yes"
 } else {
     @result = "No"
@@ -146,7 +144,7 @@ show("{@result}")
 
 ```ruby
 const condition = true
-const result = if condition {
+const result = if condition == true {
     text("Yes")
 } else {
     text("No")
@@ -200,7 +198,7 @@ If your shortcut uses app actions not in Cherri's standard library, keep them as
 ```ruby
 rawAction("net.shinyfrog.bear.create-note", {
     "title": "My Note",
-    "text": "{content}"
+    "text": "Content"
 })
 ```
 
@@ -212,7 +210,7 @@ action 'net.shinyfrog.bear.create-note' createBearNote(
     text content: 'text'
 )
 
-createBearNote("My Note", "{content}")
+createBearNote("My Note", "Content")
 ```
 
 See [Action Definitions]({{ '/language/action-definitions' | relative_url }}) for more details.
@@ -221,7 +219,7 @@ See [Action Definitions]({{ '/language/action-definitions' | relative_url }}) fo
 
 If an action produces output that no subsequent action consumes, add `nothing()` to prevent Shortcuts from implicitly passing it forward as input:
 
-```ruby
+```
 heavyAction()
 nothing()
 ```

@@ -366,6 +366,24 @@ Prompt the user to select one or optionally multiple folders.
 selectFolder(bool ?selectMultiple = false)
 ```
 
+### Get Folder Contents
+
+Get contents of a folder.
+
+```
+getFolderContents(&variable folder, bool ?recursive = false)
+```
+
+---
+
+### File
+
+Insert a `#ref` to a file.
+
+```
+file(&variable file): variable
+```
+
 ## Notes
 
 ### Append Note
@@ -374,6 +392,36 @@ Append text to a note.
 
 ```
 appendNote(text note, text input)
+```
+
+---
+
+### Filter Notes
+
+Future release
+{: .label .label-purple }
+
+Get notes from the Notes library, sorted by `sortBy` in `orderBy` order, up to `limit` notes.
+
+```
+enum notesSortBy {
+    'Creation Date',
+    'Folder',
+    'Last Modified Date',
+    'Name',
+    'Random',
+}
+
+enum notesOrderings {
+    'Latest First',
+    'Oldest First',
+    'A to Z',
+    'Z to A',
+    'Ascending',
+    'Descending',
+}
+
+filterNotes(notesSortBy ?sortBy, notesOrderings ?orderBy, number ?limit): array
 ```
 
 ---
@@ -418,5 +466,5 @@ enum QRCodeErrorCorrection {
     'High',
 }
 
-makeQRCode(text input, QRCodeErrorCorrection ?errorCorrection = "Medium", color ?foregroundColor = [{float 0} {float 0} {float 0} {float 1}], color ?backgroundColor = [{float 2} {float 2} {float 2} {float 1}])
+makeQRCode(text input, QRCodeErrorCorrection ?errorCorrection = "Medium", color ?foregroundColor = color(0.0, 0.0, 0.0, 1.0), color ?backgroundColor = color(2.0, 2.0, 2.0, 1.0))
 ```

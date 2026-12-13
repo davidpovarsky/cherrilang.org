@@ -3,7 +3,7 @@ title: Web
 layout: default
 grand_parent: Documentation
 parent: Actions
-nav_order: 22
+nav_order: 23
 ---
 
 # Web Actions
@@ -77,7 +77,7 @@ searchGiphy(text query)
 Download the contents of a URL.
 
 ```
-downloadURL(text url, dictionary ?headers): variable
+downloadURL(text url, dictionary! ?headers): variable
 ```
 
 ---
@@ -94,7 +94,7 @@ enum HTTPMethod {
     'DELETE',
 }
 
-fileRequest(text url, HTTPMethod ?method, dictionary ?body, dictionary ?headers)
+fileRequest(text url, HTTPMethod ?method, variable ?body, dictionary! ?headers)
 ```
 
 ---
@@ -111,8 +111,25 @@ enum HTTPMethod {
     'DELETE',
 }
 
-formRequest(text url, HTTPMethod ?method, dictionary ?body, dictionary ?headers)
+formRequest(text url, HTTPMethod ?method, dictionary! ?body, dictionary! ?headers)
 ```
+
+#### File fields
+
+Future release
+{: .label .label-purple }
+
+A `body` value that is only a variable reference prefixed with `$` is sent as a file instead of text. This is the same `$` syntax [raw actions]({{ '/language/raw-actions#variable-values' | relative_url }}) use for variable values.
+
+```
+@file = ShortcutInput
+formRequest("https://example.com/upload", "POST", {
+    "file": "${@file}",
+    "title": "Photo"
+})
+```
+
+Use `{@file}` instead to send the variable as text. File fields are only supported at the top level of `body`, and a value that starts with `${` but is not a single variable reference is an error.
 
 ---
 
@@ -128,7 +145,7 @@ enum HTTPMethod {
     'DELETE',
 }
 
-jsonRequest(text url, HTTPMethod ?method, dictionary ?body, dictionary ?headers)
+jsonRequest(text url, HTTPMethod ?method, dictionary! ?body, dictionary! ?headers)
 ```
 
 ## RSS

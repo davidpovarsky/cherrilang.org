@@ -127,3 +127,47 @@ Send an SMS/iMessage to a contact.
 ```
 sendMessage(variable contact, text message, bool ?prompt = true)
 ```
+
+## QR Code
+
+### Make QR Code
+
+Future release
+{: .label .label-purple }
+
+```
+enum QRCodeErrorCorrection {
+    'Low',
+    'Medium',
+    'Quartile',
+    'High',
+}
+
+makeQRCode(text input, QRCodeErrorCorrection ?errorCorrection = "Medium", color ?foregroundColor = color(0.0, 0.0, 0.0, 1.0), color ?backgroundColor = color(2.0, 2.0, 2.0, 1.0))
+```
+
+---
+
+### Scan QR or Barcode
+
+Future release
+{: .label .label-purple }
+
+Scan a QR code or barcode using the camera.
+
+```
+scanCode(): variable
+```
+
+---
+
+### Scan QR or Barcode in Image
+
+Future release
+{: .label .label-purple }
+
+Scan a QR code or barcode in `image`.
+
+```
+scanCodeInImage(variable image): variable
+```

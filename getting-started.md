@@ -1,7 +1,7 @@
 ---
 title: Getting Started
 layout: default
-nav_order: 3
+nav_order: 2
 ---
 
 # Getting Started with Cherri
@@ -46,11 +46,11 @@ If you want to try Cherri without installing anything, visit [playground.cherril
 
 ### VS Code
 
-Install the [Cherri VSCode Extension](https://marketplace.visualstudio.com/items?itemName=electrikmilk.cherri-vscode-extension) for syntax highlighting, file icons, and snippets. Search "Cherri" in the Extensions panel (Cmd+Shift+X / Ctrl+Shift+X).
+Install the [Cherri VSCode Extension](https://marketplace.visualstudio.com/items?itemName=electrikmilk.cherri-vscode-extension) for syntax highlighting and file icons. Search "Cherri" in the Extensions panel (Cmd+Shift+X / Ctrl+Shift+X).
 
 ### macOS App
 
-Build the [Cherri macOS app](https://github.com/electrikmilk/cherri-macos-app) for a native GUI with a built-in editor, one-click compilation, and project management.
+Download the [Cherri macOS app](https://github.com/electrikmilk/cherri-macos-app) for a native GUI with a built-in editor, one-click compilation & export, syntax highlighting, preview, autocomplete and action search.
 
 ---
 
@@ -193,7 +193,7 @@ show("Debug: number = {@number}")
 
 If an action produces output that nothing else consumes, add `nothing()` to prevent Shortcuts from implicitly passing the result forward as input:
 
-```ruby
+```
 someAction()
 nothing()  // discard unused output
 ```
@@ -235,7 +235,7 @@ Declare types explicitly:
 - [Control Flow]({{ '/language/control-flow' | relative_url }})
 - [Functions]({{ '/language/functions' | relative_url }})
 - [Types]({{ '/language/types' | relative_url }})
-- [Standard Library]({{ '/language/standard/stdlib' | relative_url }})
+- [Standard Library]({{ '/language/standard/stdfunc' | relative_url }})
 - [Action Definitions]({{ '/language/action-definitions' | relative_url }})
 - [Best Practices]({{ '/language/best-practices' | relative_url }})
 - [Migration Guide]({{ '/migration' | relative_url }}) — convert existing Shortcuts to Cherri

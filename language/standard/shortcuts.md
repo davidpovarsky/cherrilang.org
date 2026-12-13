@@ -26,6 +26,8 @@ nav_order: 19
 
 ### Create Shortcut Link
 
+Create an iCloud link to a Shortcut.
+
 ```
 createShortcutLink(variable shortcut)
 ```
@@ -81,6 +83,8 @@ Create a shortcut.
 makeShortcut(text name, bool ?open = true)
 ```
 
+**Requires version 16.4 or later.**
+
 ---
 
 ### Open Shortcut
@@ -120,3 +124,5 @@ Search the users Shortcuts.
 ```
 searchShortcuts(text query)
 ```
+
+**Requires version 16.4 or later.**

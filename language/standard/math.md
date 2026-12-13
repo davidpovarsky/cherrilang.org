@@ -226,3 +226,68 @@ enum roundingPlace {
 
 ceil(number number, roundingPlace ?roundTo = "Integer"): number
 ```
+## Measurement
+
+### Convert Measurement
+
+```
+enum measurementUnitType {
+    'Acceleration',
+    'Angle',
+    'Area',
+    'Concentration Mass',
+    'Dispersion',
+    'Duration',
+    'Electric Charge',
+    'Electric Current',
+    'Electric Potential Difference',
+    'V Electric Resistance',
+    'Energy',
+    'Frequency',
+    'Fuel Efficiency',
+    'Illuminance',
+    'Information Storage',
+    'Length',
+    'Mass',
+    'Power',
+    'Pressure',
+    'Speed',
+    'Temperature',
+    'Volume',
+}
+
+convertMeasurement(variable measurement, measurementUnitType unitType, text unit)
+```
+
+---
+
+### Create Measurement
+
+```
+enum measurementUnitType {
+    'Acceleration',
+    'Angle',
+    'Area',
+    'Concentration Mass',
+    'Dispersion',
+    'Duration',
+    'Electric Charge',
+    'Electric Current',
+    'Electric Potential Difference',
+    'V Electric Resistance',
+    'Energy',
+    'Frequency',
+    'Fuel Efficiency',
+    'Illuminance',
+    'Information Storage',
+    'Length',
+    'Mass',
+    'Power',
+    'Pressure',
+    'Speed',
+    'Temperature',
+    'Volume',
+}
+
+measurement(text magnitude, measurementUnitType unitType, text unit)
+```

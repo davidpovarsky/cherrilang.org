@@ -3,7 +3,7 @@ title: Actions
 layout: default
 parent: Documentation
 has_children: true
-nav_order: 3
+nav_order: 1
 ---
 
 # Actions
@@ -22,6 +22,23 @@ alert("Hello, Cherri!")
 Below are categories of standard Shortcut actions currently supported. Keep in mind that actions in each category, other than the basic actions, need to be included.
 
 [Please report incomplete or non-working actions](https://github.com/electrikmilk/cherri/issues)
+
+## Reading an Action's Signature
+
+Each action page shows a call signature like this:
+
+```
+downloadURL(text url, dictionary! ?headers): variable
+```
+
+| Part | Meaning |
+|---|---|
+| `?` before the name | The argument is optional. |
+| `!` after the type | The argument requires a literal value — passing a reference here throws a compiler error. |
+| `&` before the type | A [content reference]({{ '/language/references' | relative_url }}) can be passed to this argument. |
+| `...` before the name | The argument accepts multiple values. |
+| `name = value` | The default value used when the argument is omitted. |
+| `: type` after `()` | The type of value the action outputs, if any. |
 
 ## Can I contribute actions, even non-standard actions?
 

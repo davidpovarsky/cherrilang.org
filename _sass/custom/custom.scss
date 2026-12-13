@@ -1,0 +1,211 @@
+/*!
+ * Copyright (c) Cherri
+ */
+
+// Defined by the cherri color scheme; this fallback covers the theme's
+// built-in light and dark stylesheets, which also import this file.
+$link-color-on-surface: lighten($link-color, 8%) !default;
+
+::selection {
+    background: rgba($red-100, .5);
+}
+
+html, body, input, textarea, select, button {
+    accent-color: $red-100;
+    caret-color: $red-100;
+    outline-color: $red-100;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 16px;
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+.search-input {
+    @include mq(md) {
+        background: transparent;
+    }
+}
+
+.color {
+    display: inline-block;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    margin-bottom: -3.5px;
+}
+
+.code-example {
+    padding-bottom: 0;
+}
+
+// The syntax theme's comment color and $link-color fail contrast on $code-background-color
+.highlight {
+    .c, .cm, .cp, .c1, .cs {
+        color: lighten(#63677e, 25%);
+    }
+}
+
+// $link-color fails contrast on $code-background-color and the theme's $grey-dk-250 buttons and tables
+a code, td a, th a {
+    color: $link-color-on-surface;
+}
+
+.btn, .btn:hover {
+    color: $link-color-on-surface;
+}
+
+.language-ruby, .language-javascript {
+    overflow: hidden;
+
+    iframe {
+        height: 300px;
+        width: 100%;
+        margin-bottom: -0.5rem;
+    }
+}
+
+.code-actions {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 1;
+    display: flex;
+    gap: 0 0.75rem;
+}
+
+// The theme's white text fails contrast on $red-100
+.btn-primary {
+    font-weight: bold;
+    @include btn-color($black-cherri, $btn-primary-color);
+}
+
+.btn:focus {
+    box-shadow: 0 0 0.5rem $cherri-red;
+}
+
+.header-button {
+    display: block;
+    margin: 0.75rem;
+    text-align: center;
+}
+
+.hero {
+    padding: 2rem 1.25rem;
+    text-align: center;
+    margin: -1rem -1rem 2rem -1rem;
+    border: 0.1rem solid;
+    border-color: $grey-dk-100 $grey-dk-200 $grey-dk-250;
+    animation: aurora 10s ease-in-out infinite;
+
+    @include mq(md) {
+        margin-right: 0;
+        margin-left: 0;
+        border-radius: 0.7rem;
+    }
+}
+
+.hero-button {
+    display: block;
+    text-align: center;
+
+    @include mq(md) {
+        display: inline-block;
+    }
+}
+
+@keyframes aurora {
+    0% {
+        box-shadow: 0 0 150px #f96e6566;
+    }
+    25% {
+        box-shadow: -1rem 1rem 150px #ff3b4a55;
+    }
+    50% {
+        box-shadow: 1rem -1rem 150px #f9a86555;
+    }
+    75% {
+        box-shadow: 2rem -1rem 150px #c4322666;
+    }
+    100% {
+        box-shadow: 0 0 150px #f96e6566;
+    }
+}
+
+.box {
+    background: $black-cherri-deep;
+    border-radius: 0.7rem;
+    margin: 1rem 0;
+    padding: 0.1rem 1rem;
+    border: 0.1rem solid;
+    border-color: $grey-dk-100 $grey-dk-200 $grey-dk-250;
+
+    ul {
+        margin-top: 2rem;
+    }
+}
+
+.hero ~ h2 {
+    font-size: 1.5rem;
+    margin-top: 2.5rem;
+}
+
+.main-content .box ul {
+    padding-left: 0;
+
+    > li {
+        margin-bottom: 0.5rem;
+    }
+
+    > li::before {
+        content: none;
+    }
+}
+
+.tool-grid {
+    display: grid;
+    gap: 1rem;
+    margin: 1rem 0;
+
+    .tool-card {
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+        padding: 1rem;
+
+        h3 {
+            margin-top: 0;
+        }
+
+        .btn {
+            margin-top: auto;
+            text-align: center;
+        }
+
+        @include mq(md) {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            column-gap: 1.5rem;
+            align-items: center;
+
+            p {
+                margin-bottom: 0;
+            }
+
+            .btn {
+                grid-column: 2;
+                grid-row: 1 / span 2;
+                margin-top: 0;
+            }
+        }
+    }
+}
+
+.label:not(g) {
+    font-weight: bold;
+}

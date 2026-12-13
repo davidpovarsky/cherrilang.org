@@ -9,21 +9,22 @@ sass:
 logo: "/assets/cherri_logo.png"
 favicon_ico: "/assets/cherri_icon.png"
 color_scheme: cherri
+callouts_level: loud
 callouts:
   warning:
     title: Warning
-    color: yellow
+    color: cherri-yellow
   note:
     title: Note
-    color: purple
+    color: cherri-purple
   important:
     title: Important
-    color: red
+    color: cherri-red
 
-# mermaid:
+mermaid:
   # Version of mermaid library
   # Pick an available version from https://cdn.jsdelivr.net/npm/mermaid/
-#  version: "9.1.3"
+  version: "11.4.1"
 
 aux_links:
   "Fork Source on GitHub":
@@ -35,6 +36,30 @@ nav_external_links:
     url: https://github.com/electrikmilk/cherri
     hide_icon: false
     opens_in_new_tab: true
+
+# Sidebar groups, rendered by _includes/components/site_nav.html.
+# `pages` are source paths of top-level pages; order within a group follows nav_order.
+# `links` are external links, which open in a new tab.
+nav_groups:
+  - name: Start here
+    pages: [install.md, getting-started.md, decompilation.md, whats-new.md, faq.md]
+  - name: Language
+    pages: [language/index.md, compiler/index.md]
+  - name: Guides
+    pages: [migration.md, distribution.md]
+  - name: Tools
+    links:
+      - title: VS Code Extension
+        url: https://marketplace.visualstudio.com/items?itemName=electrikmilk.cherri-vscode-extension
+      - title: macOS App
+        url: https://github.com/electrikmilk/cherri-macos-app
+      - title: Glyphs
+        url: https://glyphs.cherrilang.org/
+  - name: Community
+    pages: [brand.md, donate.md]
+    links:
+      - title: Merch
+        url: https://cherrilang.redbubble.com/
 
 # Search and navigation recommend the maintained fork guide. Archived upstream
 # routes remain directly accessible for deliberate historical reference.

@@ -2,7 +2,7 @@
 title: Types
 layout: default
 parent: Documentation
-nav_order: 5
+nav_order: 4
 ---
 
 # Types
@@ -91,6 +91,13 @@ Only two operands will compile to a **Math** action:
 @expression = 54 + 6
 ```
 
+#### Action calls
+
+Future release
+{: .label .label-purple }
+
+In a future release, expressions can contain action calls. See [Operators]({{ '/language/operators#action-calls' | relative_url }}) for expressions used inside other statements.
+
 ### Boolean
 
 Booleans translate to a number value of `1` for `true` and `0` for `false`.
@@ -164,11 +171,14 @@ The contents of an array value must be valid JSON syntax.
 You can use the [`for`](control-flow#repeat-with-each) statement to iterate over the values contained in the array variable.
 
 ```ruby
-@items = ["Item 1","Item 2"]
+@items = ["Item 1", "Item 2"]
 for item in @items {
     /* ... */
 }
 ```
+
+{: .note }
+It is recommended to use a list() action instead of an array if you do not need to modify the list or include types other than strings.
 
 You can easily append to an array using the `+=` syntax.
 
@@ -224,7 +234,9 @@ The unit string must match what the action expects. See each action's parameter 
 Quantity values support comparison operators in conditionals:
 
 ```ruby
-@elapsed: date
+#include 'actions/calendar'
+
+@elapsed = currentDate()
 if @elapsed > qty(30, "sec") {
     /* ... */
 }
@@ -232,7 +244,9 @@ if @elapsed > qty(30, "sec") {
 
 ### Enumerations
 
-Some actions have arguments with the type `enum`, accompanied by a set of allowed values. This type only accepts specific string values.
+Some parameters have an `enum` type, which only accepts a fixed set of string values. Enumerations are declared in code and used as parameter types in [action definitions]({{ '/language/action-definitions#arguments' | relative_url }}) and [functions]({{ '/language/functions#defining-arguments' | relative_url }}); see [enumerations]({{ '/language/enums' | relative_url }}). They are not value types, so they cannot be used to declare a variable.
+
+Prefix an enum type with `#` in an action definition parameter to make it a quantity field value, with the enum values as the units. This is not supported in functions.
 
 Enumerations are types with values defined in code, allowing them to have identifiers and be easily defined in code for both standard and user-defined actions.
 
@@ -314,24 +328,6 @@ Or more explicitly, set the value as `nil`
 You can use `nil` just about anywhere to cancel out an optional value.
 
 However, if, due to the value being optional, it has a default, it will be set to its default, not empty.
-
-```ruby
-#include 'actions/documents'
-
-@var = getFile(nil)
-
-if var == nil {
-
-}
-
-repeat i for nil {
-
-}
-
-for item in nil {
-
-}
-```
 
 `nil` can skip an argument that is optional to set an argument after it.
 
@@ -456,7 +452,8 @@ Any type from the [Content Item Types](#content-item-types) table can be used as
 This also composes with dictionary key access:
 
 ```ruby
-@getAs = @dictionary['Name'].contact
+@dictionary = {"Count": "5"}
+@getAs = @dictionary['Count'].number
 ```
 
 ## Content Item Types

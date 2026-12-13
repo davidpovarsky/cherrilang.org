@@ -1,7 +1,7 @@
 ---
 title: Import Shortcut
 layout: default
-nav_order: 5
+nav_order: 4
 ---
 
 # Convert Shortcut to Cherri
@@ -20,7 +20,7 @@ cherri --import={URL or PATH}
 <a 
     href="https://playground.cherrilang.org"
     target="_blank"
-    class="btn btn-red">
+    class="btn btn-primary">
     Try it now in the playground!
 </a>
 
@@ -50,6 +50,13 @@ These two features are currently not supported in Cherri and so cannot be decomp
 - Some required includes for standard actions may not be automatically added.
 
 The Shortcut will still decompile, but you may see comments in the code or warnings about these caveats.
+
+## Signed Imports
+
+Future release
+{: .label .label-purple }
+
+Signed local Shortcuts will be supported in a future release.
 
 ## Toolkit Database
 

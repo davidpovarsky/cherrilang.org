@@ -48,7 +48,7 @@ Chain multiple LLMs together to do multiple steps of private inference.
 #include 'actions/intelligence'
 
 const clipboardSummary = askCloudLLM("Summarize the following text: {Clipboard}")
-const topic = askCloudLLM("Return the topic of the described in the text: {clipboardSummary}")
+const topic = askCloudLLM("Return the topic described in the text: {clipboardSummary}")
 ```
 
 ## Image Playground
@@ -81,9 +81,9 @@ generateImage(text prompt, variable ?image, imagePlaygroundStyle ?style = "anima
 
 ## Language Models
 
-### Ask Chat GPT
+### Ask Cloud Model
 
-Ask Chat GPT using a prompt. Follow up will open a follow-up prompt to the model.
+Ask a Private Cloud AI model using a prompt. Follow up will open a follow-up prompt to the model. Allow search uses Broad World Knowledge, allowing the model to search the web for up-to-date information.
 
 ```
 enum generativeResultType {
@@ -95,22 +95,18 @@ enum generativeResultType {
     'Dictionary',
 }
 
-askChatGPT(text prompt, bool ?followUp = false, generativeResultType ?resultType = "Automatic")
+askModel(text prompt, bool ?followUp = false, bool ?allowSearch = false, generativeResultType ?resultType = "Automatic")
 ```
+
+**Requires version 27 or later.**
 
 ---
 
-### Ask LLM
+### Ask Cloud Pro Model
 
-Ask a specific LLM using a prompt. Follow up will open a follow-up prompt to the model.
+Ask a Private Cloud Pro AI model with increased reasoning using a prompt. May require subscription. Follow up will open a follow-up prompt to the model. Allow search uses Broad World Knowledge, allowing the model to search the web for up-to-date information.
 
 ```
-enum LLMModel {
-    'Private Cloud Compute',
-    'Apple Intelligence on Device',
-    'ChatGPT',
-}
-
 enum generativeResultType {
     'Text',
     'Number',
@@ -120,8 +116,10 @@ enum generativeResultType {
     'Dictionary',
 }
 
-askLLM(text prompt, LLMModel ?model = "Private Cloud Compute", bool ?followUp = false, generativeResultType ?resultType = "Automatic")
+askProModel(text prompt, bool ?followUp = false, bool ?allowSearch = false, generativeResultType ?resultType = "Automatic")
 ```
+
+**Requires version 27 or later.**
 
 ---
 
@@ -144,6 +142,75 @@ askDeviceLLM(text prompt, bool ?followUp = false, generativeResultType ?resultTy
 
 ---
 
+### Ask On-Device Model
+
+Ask an On-Device LLM using a prompt. Follow up will open a follow-up prompt to the model.
+
+```
+enum generativeResultType {
+    'Text',
+    'Number',
+    'Date',
+    'Boolean',
+    'List',
+    'Dictionary',
+}
+
+askDeviceModel(text prompt, bool ?followUp = false, generativeResultType ?resultType = "Automatic")
+```
+
+**Requires version 26 or later.**
+
+---
+
+### Ask Chat GPT
+
+Ask Chat GPT using a prompt. Follow up will open a follow-up prompt to the model.
+
+```
+enum generativeResultType {
+    'Text',
+    'Number',
+    'Date',
+    'Boolean',
+    'List',
+    'Dictionary',
+}
+
+askChatGPT(text prompt, bool ?followUp = false, generativeResultType ?resultType = "Automatic")
+```
+
+**Requires version 26 or later.**
+
+---
+
+### Ask LLM
+
+Ask a Cloud AI model using a prompt. Follow up will open a follow-up prompt to the model.
+
+```
+enum LLMModel {
+    'Private Cloud Compute',
+    'Apple Intelligence on Device',
+    'ChatGPT',
+}
+
+enum generativeResultType {
+    'Text',
+    'Number',
+    'Date',
+    'Boolean',
+    'List',
+    'Dictionary',
+}
+
+askLLM(text prompt, LLMModel ?model = "Private Cloud Compute", bool ?followUp = false, generativeResultType ?resultType = "Automatic")
+```
+
+**Deprecated as of version 26.**
+
+---
+
 ### Ask Private Cloud Compute LLM
 
 Ask a private cloud compute LLM using a prompt. Follow up will open a follow-up prompt to the model.
@@ -160,6 +227,8 @@ enum generativeResultType {
 
 askCloudLLM(text prompt, bool ?followUp = false, generativeResultType ?resultType = "Automatic")
 ```
+
+**Deprecated as of version 26.**
 
 ## Writing Tools
 

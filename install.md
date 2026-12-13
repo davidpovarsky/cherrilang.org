@@ -2,17 +2,17 @@
 title: Install
 layout: default
 has_children: false
-nav_order: 2
+nav_order: 1
 ---
 
 # Install
 
 ## macOS & Linux
 
-You can install Cherri by downloading the latest release or via the Homebrew package manager:
+You can install Cherri by downloading the latest release or via the Homebrew or Nix package manager:
 
 {: .note }
-The latest release may not include everything in the newest documentation, and you may run into actions or language features of a future release (other than actions, these should be marked). To use the latest features (which are subject to change or may not work properly) [build from source](#build-from-source).
+The latest release may not include everything in the newest documentation, and you may run into actions or language features of a future release (other than actions; these should be marked). To use the latest features (which are subject to change or may not work properly), [build from source](#build-from-source).
 
 ### Homebrew
 
@@ -28,9 +28,36 @@ brew tap electrikmilk/cherri
 brew install electrikmilk/cherri/cherri
 ```
 
+### Nix
+
+**Install:**
+
+```bash
+nix profile install github:electrikmilk/cherri
+```
+
+**Isolated Installation:**
+
+Alternatively, you can use `nix-direnv` to get an isolated, [effortless dev environment](https://determinate.systems/blog/nix-direnv/) where `cherri` is available based on which directory you're in. Then you would `use_flake` and add Cherri to `flake.nix`:
+
+```nix
+{
+  inputs.cherri.url = "github:electrikmilk/cherri";
+
+
+  { # outputs.packages.${system}.default = pkgs.mkShell etc - omitted for brevity
+    buildInputs = [
+      inputs.cherri.packages.${system}.cherri
+    ]
+  }
+}
+```
+
+Then run `direnv allow` in the directory with the `flake.nix` file.
+
 ### Binaries
 
-<a href="https://github.com/electrikmilk/cherri/releases" class="btn btn-red" target="_blank">Download the Latest Release</a>
+<a href="https://github.com/electrikmilk/cherri/releases" class="btn btn-primary" target="_blank">Download the Latest Release</a>
 
 After downloading and extracting, move the binary to `/usr/local/bin` or execute it in the directory you extracted it from.
 
@@ -46,7 +73,7 @@ I haven't tried to run Cherri on other systems like NetBSD or something, and so 
 
 However, you can also simply use the Cherri Playground site, which allows using the compiler from any platform with a web browser and signs Shortcuts when they are shared.
 
-<a href="https://playground.cherrilang.org/" class="btn btn-red" target="_blank">Use the Cherri Playground</a>
+<a href="https://playground.cherrilang.org/" class="btn btn-primary" target="_blank">Use the Cherri Playground</a>
 
 You can also build from source using the instructions below and use the `--hubsign` option to sign the compiled Shortcut using RoutineHub's HubSign service.
 

@@ -2,7 +2,7 @@
 title: Import Questions
 layout: default
 parent: Documentation
-nav_order: 10
+nav_order: 11
 ---
 
 # Import Questions
@@ -26,6 +26,8 @@ Click on the info circle in the preview and go to the Setup tab to see the defin
 ```ruby
 #question name "Enter Your Name" "Siri"
 
+prompt("Are you sure?")
+
 alert(name, "Hello")
 ```
 
@@ -35,6 +37,8 @@ To store the value of a question in a variable, use the action `text()` to store
 
 ```
 #question store "Question" "Default"
+
+alert("Welcome")
 
 const test = text(store)
 ```

@@ -2,7 +2,7 @@
 title: vCard Menus
 layout: default
 parent: Documentation
-nav_order: 9
+nav_order: 20
 ---
 
 # vCard Menus
@@ -59,7 +59,7 @@ To use a local image file, use the output of the built-in [embedFile()]({{ '/lan
 #include 'actions/device'
 
 /* (Declared for the demo) */
-const batteryIcon = ""
+const batteryIcon = "path/to/image"
 
 /*
 #include 'icons.cherri'
@@ -75,6 +75,6 @@ const batteryLevel = getBatteryLevel()
 
 ## Standard Library Action
 
-You can also use the standard library action [`chooseFromVCard()`]({{ '/language/standard/stdlib#choose-from-vcard' | relative_url }}).
+You can also use the standard library action [`chooseFromVCard()`]({{ '/language/standard/stdfunc#choose-from-vcard' | relative_url }}).
 
 You can use this action in the same way you'd use the `chooseFromList()` action. You just provide it an array of VCards and a prompt.

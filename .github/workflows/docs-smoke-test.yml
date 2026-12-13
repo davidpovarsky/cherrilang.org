@@ -95,7 +95,7 @@ jobs:
         uses: ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4
         with:
           ruby-version: "3.3"
-          bundler: "2.5.11"
+          bundler: "4.1.1"
           bundler-cache: false
 
       - name: Install locked site dependencies

@@ -54,10 +54,10 @@ jobs:
           github_token: ${{ github.token }}
       - name: Setup Ruby
         # https://github.com/ruby/setup-ruby/releases/tag/v1.207.0
-        uses: ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4
+        uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3' # Matches locked dependencies and build-only CI
-          bundler: '2.5.11' # Matches Gemfile.lock and build-only CI
+          bundler: '4.1.1' # Matches Gemfile.lock and build-only CI
           bundler-cache: false # we'll run bundle commands explicitly to enforce lockfile and constraints
       - name: Live Activity · refresh
         uses: davidpovarsky/github-automation/live-refresh@main
