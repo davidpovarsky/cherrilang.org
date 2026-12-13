@@ -1,0 +1,62 @@
+{
+  "schema": "cherri-preview-single-action-source-intake/1",
+  "docsBaseCommit": "4fe3b24b560cbd1d13309113827accec2cd3f4a1",
+  "rendererSourceCommit": "917c2ed2b9b119d006d0d5f304f95438b5f0b0b2",
+  "rendererPreviousCommit": "bc86efc384bc0dd589efe2bd674583c1aa4dfc85",
+  "sourceTreeFiles": 522,
+  "sourceArchiveSHA256": "15766837afe36487cf2d792ec7955b8d38f3bb167d1123c6e7adbb3af578594b",
+  "packageBytes": 2395406,
+  "packageSHA256": "6420eab93d6a2dad8ff212a7780ab5706ab16be8f08ed228dad6bb84cd300ec0",
+  "packageMembers": 102,
+  "phases": {
+    "dependencies01": {
+      "sourceCommit": "917c2ed2b9b119d006d0d5f304f95438b5f0b0b2",
+      "startedEpoch": 1797138461.396836,
+      "completedEpoch": 1797138551.3006973,
+      "exitCode": 0,
+      "timedOut": false,
+      "sourceUnchanged": true,
+      "maxRSSKiB": 238692,
+      "status": "PASS",
+      "receiptSHA256": "02b61c119a39aeb384c55248c9ac33e473a0eed8e518d1a339fae91499181585"
+    },
+    "package01": {
+      "sourceCommit": "917c2ed2b9b119d006d0d5f304f95438b5f0b0b2",
+      "startedEpoch": 1797138559.1525126,
+      "completedEpoch": 1797138567.3584263,
+      "exitCode": 0,
+      "timedOut": false,
+      "sourceUnchanged": true,
+      "maxRSSKiB": 919284,
+      "status": "PASS",
+      "receiptSHA256": "e857daca699a8c881635b36e970992b61623f8c65c5aec45ac7045c3150dd1b4"
+    },
+    "browser_runtime01": {
+      "sourceCommit": "917c2ed2b9b119d006d0d5f304f95438b5f0b0b2",
+      "startedEpoch": 1797138579.2010858,
+      "completedEpoch": 1797138599.760837,
+      "exitCode": 1,
+      "timedOut": false,
+      "sourceUnchanged": true,
+      "maxRSSKiB": 132108,
+      "status": "FAIL",
+      "receiptSHA256": "c9eb1d7937650afe460aaa3fb75229dc223866a2da4bda6c8532bc91a1ead3a9"
+    }
+  },
+  "priorDependencyPinsExact": 9,
+  "stylesheetByteIdentical": true,
+  "licenseByteIdentical": true,
+  "catalog722ByteIdentical": true,
+  "priorWebsiteDriversModified": 0,
+  "priorWebsiteCasesReplayed": 0,
+  "newOneActionBrowserCase": "NOT_RUN",
+  "publicSiteOneActionCase": "NOT_RUN: filechooser tool call interrupted after 2871 seconds, no changed page state or loaded fixture observed",
+  "localBrowserBlockers": [
+    "Playwright official Chromium download returned HTTP403; installer finished with exit1. No external retry.",
+    "Existing /usr/bin/chromium wrapper exits127 because /usr/lib/chromium/chromium is absent."
+  ],
+  "nativeTestsExecuted": 0,
+  "sitePublished": false,
+  "rootAcceptance": "PENDING",
+  "notes": "The immutable package is a real npm pack output from the original source and locked dependencies. Source/package preparation does not claim browser, native, physical or final release acceptance."
+}

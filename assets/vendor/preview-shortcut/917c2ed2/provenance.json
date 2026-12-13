@@ -1,0 +1,48 @@
+{
+  "schema": "cherri-preview-vendored-package/1",
+  "repository": "https://github.com/davidpovarsky/preview-shortcut",
+  "sourceCommit": "917c2ed2b9b119d006d0d5f304f95438b5f0b0b2",
+  "deliveryCommit": "917c2ed2b9b119d006d0d5f304f95438b5f0b0b2",
+  "packageSHA256": "6420eab93d6a2dad8ff212a7780ab5706ab16be8f08ed228dad6bb84cd300ec0",
+  "files": {
+    "main.mjs": "7dad65372d60f2ddd61edef41a4307d4d3155f5444741b0b831b3f43651ed31b",
+    "main.css": "4956d69c4841ca160fd0842986e01024026b0b722749e3c64f6c7492ee0f24ec",
+    "LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
+  },
+  "catalog": {
+    "compilerCommit": "b8a21b96c51008e8250afec42c5723945285fa78",
+    "version": "2",
+    "count": 722,
+    "sha256": "1d7488e4ae9ec9ad83ad72adde3372e6387579bb079697583575ca6718d295d9",
+    "assetPath": "assets/vendor/preview-shortcut/compiler-c4886252/catalog.original.json",
+    "originalAssetCompilerCommit": "c48862524e65682d56b70dbe52d0a8431751ddf3",
+    "freshCLIBytesIdentical": true
+  },
+  "runtimeBase": {
+    "deliveryCommit": "bc86efc384bc0dd589efe2bd674583c1aa4dfc85",
+    "packageSHA256": "2372d731f81293586b8f1a3d288a75173f34f65c92fdf3bf89bbd67b5f70e05e",
+    "stylesheetAndLicenseByteIdentical": true,
+    "sourceDifference": "Only the singular/plural header count in src/main.ts. All other source tree entries match bc86efc3.",
+    "priorProvenancePath": "assets/vendor/preview-shortcut/bc86efc3/provenance.json"
+  },
+  "build": {
+    "command": [
+      "npm",
+      "pack",
+      "--json"
+    ],
+    "dependencyCommand": [
+      "corepack",
+      "yarn@1.22.22",
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts",
+      "--non-interactive"
+    ],
+    "sourceFilesExactBeforeAndAfter": 522,
+    "originalPackageBuildInvocations": 1,
+    "packageReceiptSHA256": "e857daca699a8c881635b36e970992b61623f8c65c5aec45ac7045c3150dd1b4",
+    "packageInventorySHA256": "600172fe6386a8c321ce7a566bbb6b5abe4c011e093a382f461bfdc16c808e2c"
+  },
+  "qualification": "Source-bound package and unchanged stylesheet/license are verified. The original explicit-zero, Between, catalog and prior website cohorts keep their own immutable provenance. The new one-action website-header case, required site CI, publication and native host acceptance remain separate gates."
+}

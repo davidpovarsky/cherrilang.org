@@ -190,3 +190,8 @@ Between corrections; the existing stylesheet and license remain exact. The
 original twelve affected package cases and twelve compiled-export consumer
 cases are separate recorded results. Website integration, required hosted CI,
 publication and formal D03 acceptance remain separate gates.
+
+
+## 2026-12-13 — Single-action Preview header consumer
+
+The website still imported bc86efc3 after the shared renderer singular-count fix was merged as 917c2ed2. Adopt the original source-bound npm package in an immutable vendor directory; keep the canonical 722-action catalog, stylesheet, license, samples and previous qualification bytes unchanged. The new one-action fixture case is separate from the accepted catalog/layout cohorts. Package build and source custody passed, while browser acceptance and site publication remain open until an available browser executor runs that exact case and root accepts the candidate.
