@@ -1,0 +1,53 @@
+# cherrilang.org · main · bd905f792b · 523 tracked paths (synced 2026-12-21)
+
+.github/  (4)
+  .github/workflows/  (4)
+.gitignore
+AGENTS.md
+CLAUDE.md
+CODE_ATLAS.md
+CONTRIBUTING.md
+EVIDENCE_ARCHIVE.md
+Gemfile
+Gemfile.lock
+PROJECT_BOARD.md
+README.md
+_config.yml
+_includes/  (3)
+_sass/  (1)
+  _sass/color_schemes/  (1)
+assets/  (55)
+  assets/shortcut-preview/  (6)
+  assets/vendor/  (39)
+    assets/vendor/preview-shortcut/  (39)
+brand.md
+compiler/  (7)
+decompilation.md
+distribution.md
+docs/  (329)
+  docs/ai-team/  (329)
+    docs/ai-team/catalog717-adoption-20261207/  (116)
+    docs/ai-team/catalog719-site-20261208/  (23)
+    docs/ai-team/catalog722-site-20261208/  (17)
+    docs/ai-team/evidence/  (9)
+    docs/ai-team/preview-catalog-consumer-20261207/  (2)
+    docs/ai-team/preview-consumer-20261206/  (2)
+    docs/ai-team/preview-descriptor-site-20261207/  (9)
+    docs/ai-team/preview-header-site-20261207/  (55)
+    docs/ai-team/preview-single-action-20261213/  (2)
+    docs/ai-team/title-label-adoption-20261207/  (89)
+donate.md
+faq.md
+fork-language/  (6)
+getting-started.md
+index.md
+install.md
+language/  (46)
+  language/standard/  (25)
+migration.md
+scripts/  (51)
+  scripts/fixtures/  (36)
+    scripts/fixtures/preview-catalog717/  (7)
+    scripts/fixtures/preview-catalog719/  (7)
+    scripts/fixtures/preview-catalog722/  (17)
+whats-new.md
