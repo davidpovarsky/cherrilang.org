@@ -1,0 +1,41 @@
+# cherrilang.org · final/preview-consumer-af233cf2 · 3ef66495c7 · 133 tracked paths (synced 2026-12-21)
+
+.github/  (4)
+  .github/workflows/  (4)
+.gitignore
+AGENTS.md
+CLAUDE.md
+CONTRIBUTING.md
+EVIDENCE_ARCHIVE.md
+Gemfile
+Gemfile.lock
+PROJECT_BOARD.md
+README.md
+_config.yml
+_includes/  (3)
+_sass/  (1)
+  _sass/color_schemes/  (1)
+assets/  (20)
+  assets/shortcut-preview/  (6)
+  assets/vendor/  (4)
+    assets/vendor/preview-shortcut/  (4)
+brand.md
+compiler/  (7)
+decompilation.md
+distribution.md
+docs/  (16)
+  docs/ai-team/  (16)
+    docs/ai-team/evidence/  (9)
+    docs/ai-team/preview-consumer-20261206/  (2)
+donate.md
+faq.md
+fork-language/  (6)
+getting-started.md
+index.md
+install.md
+language/  (46)
+  language/standard/  (25)
+migration.md
+scripts/  (10)
+  scripts/fixtures/  (2)
+whats-new.md
