@@ -1,0 +1,37 @@
+# cherrilang.org · final/compiler634-docs-af233cf2 · 9b0a27e7d1 · 119 tracked paths (synced 2026-12-21)
+
+.github/  (4)
+  .github/workflows/  (4)
+.gitignore
+AGENTS.md
+CLAUDE.md
+CONTRIBUTING.md
+EVIDENCE_ARCHIVE.md
+Gemfile
+Gemfile.lock
+PROJECT_BOARD.md
+README.md
+_config.yml
+_includes/  (3)
+_sass/  (1)
+  _sass/color_schemes/  (1)
+assets/  (10)
+brand.md
+compiler/  (7)
+decompilation.md
+distribution.md
+docs/  (14)
+  docs/ai-team/  (14)
+    docs/ai-team/evidence/  (9)
+donate.md
+faq.md
+fork-language/  (5)
+getting-started.md
+index.md
+install.md
+language/  (46)
+  language/standard/  (25)
+migration.md
+scripts/  (9)
+  scripts/fixtures/  (2)
+whats-new.md

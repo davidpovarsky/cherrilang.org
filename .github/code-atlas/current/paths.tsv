@@ -1,0 +1,120 @@
+path	size	category
+.github/workflows/docs-smoke-test.yml	4386	בנייה וכלים
+.github/workflows/evidence-hygiene-guard.yml	3799	בנייה וכלים
+.github/workflows/live-activity-bridge.yml	1234	בנייה וכלים
+.github/workflows/pages.yml	5429	בנייה וכלים
+.gitignore	537	משאבים ונכסים
+AGENTS.md	4263	תיעוד
+CLAUDE.md	2947	תיעוד
+CONTRIBUTING.md	1326	תיעוד
+EVIDENCE_ARCHIVE.md	1264	תיעוד
+Gemfile	555	משאבים ונכסים
+Gemfile.lock	3662	משאבים ונכסים
+PROJECT_BOARD.md	18486	תיעוד
+README.md	615	תיעוד
+_config.yml	2116	בנייה וכלים
+_includes/head_custom.html	399	משאבים ונכסים
+_includes/header_custom.html	458	משאבים ונכסים
+_includes/search_placeholder_custom.html	25	משאבים ונכסים
+_sass/color_schemes/cherri.scss	3017	משאבים ונכסים
+assets/badge.png	62948	משאבים ונכסים
+assets/badge_1x.png	43265	משאבים ונכסים
+assets/badge_dark.png	58284	משאבים ונכסים
+assets/badge_dark_1x.png	40837	משאבים ונכסים
+assets/cherri-brand-kit.zip	6359342	משאבים ונכסים
+assets/cherri_icon.png	23609	משאבים ונכסים
+assets/cherri_logo.png	21623	משאבים ונכסים
+assets/preview.js	1528	מסכים וממשק
+assets/workflows.png	38724	משאבים ונכסים
+assets/workflows_menubar.png	27251	משאבים ונכסים
+brand.md	1694	תיעוד
+compiler/actions.md	10542	תיעוד
+compiler/file-format.md	10517	תיעוד
+compiler/index.md	795	תיעוד
+compiler/metadata.md	594	תיעוד
+compiler/parsing.md	3535	תיעוד
+compiler/plistgen.md	790	תיעוד
+compiler/signing.md	1481	תיעוד
+decompilation.md	1867	תיעוד
+distribution.md	821	תיעוד
+docs/ai-team/consumer-alignment-20261126.md	2312	תיעוד
+docs/ai-team/d10-generation-ci-20261122.md	9767	תיעוד
+docs/ai-team/d9-candidate-20261121.md	3967	תיעוד
+docs/ai-team/evidence/20261121-d9-candidate/bindings.json	26471	משאבים ונכסים
+docs/ai-team/evidence/20261121-d9-candidate/originals.zip	153714	משאבים ונכסים
+docs/ai-team/evidence/20261122-d10-s4-generation/d10-s4-generation-originals-20261122.zip	8820169	משאבים ונכסים
+docs/ai-team/evidence/20261122-d10-s4-generation/independent-intake.json	10854	משאבים ונכסים
+docs/ai-team/evidence/20261122-d10-s4-generation/packet.json	798	משאבים ונכסים
+docs/ai-team/evidence/20261122-d10-s4-generation/root-independent-intake.json	10854	משאבים ונכסים
+docs/ai-team/evidence/20261122-d10-s4-generation/root-readback-evidence.json	1167	משאבים ונכסים
+docs/ai-team/evidence/reference-contract-20261126/manifest.json	10990	מודלים וחוזים
+docs/ai-team/evidence/reference-contract-20261126/originals.zip	94006	מודלים וחוזים
+docs/ai-team/reference-contract-20261126.md	3631	תיעוד
+docs/ai-team/s708-go-inventory-20261126.md	3207	תיעוד
+donate.md	2046	תיעוד
+faq.md	7196	תיעוד
+fork-language/actions.md	351362	תיעוד
+fork-language/guide.md	24742	תיעוד
+fork-language/index.md	2353	תיעוד
+fork-language/migration.md	3314	תיעוד
+fork-language/triggers.md	12872	תיעוד
+getting-started.md	6285	תיעוד
+index.md	2078	תיעוד
+install.md	2983	תיעוד
+language/action-definitions.md	2968	תיעוד
+language/actions.md	899	תיעוד
+language/best-practices.md	4482	תיעוד
+language/comments.md	1168	תיעוד
+language/control-flow.md	4469	תיעוד
+language/copy-paste.md	1701	תיעוד
+language/definitions.md	4377	תיעוד
+language/enums.md	1540	תיעוד
+language/functions.md	7357	תיעוד
+language/import-actions.md	1383	תיעוד
+language/import-questions.md	1140	תיעוד
+language/includes.md	933	תיעוד
+language/index.md	1450	תיעוד
+language/menus.md	1004	תיעוד
+language/operators.md	1429	תיעוד
+language/package-manager.md	5050	תיעוד
+language/raw-actions.md	1939	תיעוד
+language/references.md	3325	תיעוד
+language/standard/a11y.md	4408	תיעוד
+language/standard/basic.md	5352	תיעוד
+language/standard/builtin.md	1786	תיעוד
+language/standard/calendar.md	6595	תיעוד
+language/standard/contacts.md	3831	תיעוד
+language/standard/crypto.md	738	תיעוד
+language/standard/device.md	4934	תיעוד
+language/standard/documents.md	5308	תיעוד
+language/standard/images.md	4193	תיעוד
+language/standard/intelligence.md	4521	תיעוד
+language/standard/location.md	3018	תיעוד
+language/standard/macos-only.md	2963	תיעוד
+language/standard/math.md	3608	תיעוד
+language/standard/media.md	3503	תיעוד
+language/standard/music.md	2587	תיעוד
+language/standard/network.md	1984	תיעוד
+language/standard/pdf.md	1104	תיעוד
+language/standard/photos.md	1329	תיעוד
+language/standard/settings.md	3488	תיעוד
+language/standard/sharing.md	1507	תיעוד
+language/standard/shortcuts.md	1445	תיעוד
+language/standard/stdlib.md	1860	תיעוד
+language/standard/text.md	4134	תיעוד
+language/standard/translation.md	1406	תיעוד
+language/standard/web.md	4023	תיעוד
+language/types.md	10110	תיעוד
+language/variables-constants-globals.md	4429	תיעוד
+language/vcards.md	1935	תיעוד
+migration.md	5857	תיעוד
+scripts/fixtures/generated-reference-s708-go-controls.jsonl	13483	משאבים ונכסים
+scripts/fixtures/generated-reference-s708-go-process.json	1354	משאבים ונכסים
+scripts/smoke_test_snippets.py	15771	מימוש
+scripts/test_generated_reference_contract.py	31723	מודלים וחוזים
+scripts/test_site_artifacts.py	11415	מימוש
+scripts/test_smoke_test_snippets.py	19741	מימוש
+scripts/validate-project-board.sh	500	מימוש
+scripts/verify_generated_reference.py	30954	מימוש
+scripts/verify_site_artifacts.py	18562	מימוש
+whats-new.md	327	תיעוד
