@@ -1,5 +1,61 @@
 # Cherri · אתר התיעוד
 
+<!-- code-atlas-live-sync-20261221 -->
+## קטלוג חי לענף הנוכחי (`sqc/verified-sync-20261213-4af3`)
+
+- **מאגר:** `davidpovarsky/cherrilang.org` · **ענף:** `sqc/verified-sync-20261213-4af3` · **בסיס מסונכרן:** `a3fb2094bc6d` · **תאריך סנכרון:** `2026-12-21`
+- **סה״כ נתיבים במעקב (אחרי ניקיון):** `536` · **תיקיות קוד:** `30`
+- **קבצי הקטלוג החי:** [תיקיות מימוש](.github/code-atlas/current/MODULES.md) · [עץ מלא](.github/code-atlas/current/TREE.txt) · [מפתח נתיבים](.github/code-atlas/current/paths.tsv) · [הצהרות קוד](.github/code-atlas/current/symbols.tsv)
+- **כללי נקיות וראיות:** [`EVIDENCE_ARCHIVE.md`](EVIDENCE_ARCHIVE.md) · [`.github/workflows/evidence-hygiene-guard.yml`](.github/workflows/evidence-hygiene-guard.yml)
+
+### עץ ברמה העליונה (sqc/verified-sync-20261213-4af3)
+
+```text
+  .github/  (4)
+  .gitignore
+  AGENTS.md
+  CLAUDE.md
+  CODE_ATLAS.md
+  CONTRIBUTING.md
+  EVIDENCE_ARCHIVE.md
+  Gemfile
+  Gemfile.lock
+  PROJECT_BOARD.md
+  README.md
+  _config.yml
+  _includes/  (6)
+  _sass/  (3)
+  assets/  (59)
+  brand.md
+  compiler/  (8)
+  decompilation.md
+  distribution.md
+  docs/  (329)
+  donate.md
+  faq.md
+  fork-language/  (6)
+  getting-started.md
+  index.md
+  install.md
+  language/  (49)
+  migration.md
+  scripts/  (51)
+  whats-new.md
+```
+
+### התפלגות נתיבים (sqc/verified-sync-20261213-4af3)
+
+| סוג משוער | כמות | דוגמאות |
+|---|---:|---|
+| משאבים ונכסים | 214 | `.gitignore` · `Gemfile` |
+| מסכים וממשק | 181 | `_includes/components/site_nav.html` · `assets/preview.js` |
+| תיעוד | 101 | `AGENTS.md` · `CLAUDE.md` |
+| מימוש | 22 | `_includes/mermaid_config.js` · `docs/ai-team/catalog717-adoption-20261207/controllers/owned_source_process.original.py` |
+| מודלים וחוזים | 8 | `docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.process.original.json` · `docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.start.original.json` |
+| בנייה וכלים | 5 | `.github/workflows/docs-smoke-test.yml` · `.github/workflows/evidence-hygiene-guard.yml` |
+| שירותים וליבה | 5 | `docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/baseline-dispatch.structured-original.json` · `docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/baseline-terminal.structured-original.json` |
+<!-- /code-atlas-live-sync-20261221 -->
+
 [תיקיות מימוש](.github/code-atlas/MODULES.md) · [עץ מלא](.github/code-atlas/TREE.txt) · [מפתח נתיבים](.github/code-atlas/paths.tsv) · [הצהרות נבחרות](.github/code-atlas/symbols.tsv)
 
 **בחירת גרסה** · המדריך להלן מתייחס לענף ברירת המחדל `main`. לפני עריכה השוו את ענף העבודה ואת מזהה הגרסה. המפה מתעדת את מבנה הפרויקט ואינה מעניקה הרשאות כתיבה.
