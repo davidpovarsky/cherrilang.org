@@ -1,0 +1,524 @@
+path	size	category
+.github/workflows/docs-smoke-test.yml	4386	בנייה וכלים
+.github/workflows/evidence-hygiene-guard.yml	3799	בנייה וכלים
+.github/workflows/live-activity-bridge.yml	1234	בנייה וכלים
+.github/workflows/pages.yml	5429	בנייה וכלים
+.gitignore	537	משאבים ונכסים
+AGENTS.md	4263	תיעוד
+CLAUDE.md	2947	תיעוד
+CODE_ATLAS.md	8134	תיעוד
+CONTRIBUTING.md	1326	תיעוד
+EVIDENCE_ARCHIVE.md	1272	תיעוד
+Gemfile	555	משאבים ונכסים
+Gemfile.lock	3662	משאבים ונכסים
+PROJECT_BOARD.md	27431	תיעוד
+README.md	1806	תיעוד
+_config.yml	2199	בנייה וכלים
+_includes/head_custom.html	399	משאבים ונכסים
+_includes/header_custom.html	554	משאבים ונכסים
+_includes/search_placeholder_custom.html	25	משאבים ונכסים
+_sass/color_schemes/cherri.scss	3017	משאבים ונכסים
+assets/badge.png	62948	משאבים ונכסים
+assets/badge_1x.png	43265	משאבים ונכסים
+assets/badge_dark.png	58284	משאבים ונכסים
+assets/badge_dark_1x.png	40837	משאבים ונכסים
+assets/cherri-brand-kit.zip	6359342	משאבים ונכסים
+assets/cherri_icon.png	23609	משאבים ונכסים
+assets/cherri_logo.png	21623	משאבים ונכסים
+assets/preview.js	1528	מסכים וממשק
+assets/shortcut-preview/index.html	2585	מסכים וממשק
+assets/shortcut-preview/preview.css	2589	מסכים וממשק
+assets/shortcut-preview/preview.js	6425	מסכים וממשק
+assets/shortcut-preview/sample-provenance.json	507	מסכים וממשק
+assets/shortcut-preview/sample.cherri	160	מסכים וממשק
+assets/shortcut-preview/sample.shortcut	7438	מסכים וממשק
+assets/vendor/preview-shortcut/6e346d0e/LICENSE	1070	מסכים וממשק
+assets/vendor/preview-shortcut/6e346d0e/catalog.original.json	396365	מסכים וממשק
+assets/vendor/preview-shortcut/6e346d0e/main.css	2785214	מסכים וממשק
+assets/vendor/preview-shortcut/6e346d0e/main.mjs	1062010	מסכים וממשק
+assets/vendor/preview-shortcut/6e346d0e/provenance.json	1151	מסכים וממשק
+assets/vendor/preview-shortcut/917c2ed2/LICENSE	1070	מסכים וממשק
+assets/vendor/preview-shortcut/917c2ed2/main.css	2785560	מסכים וממשק
+assets/vendor/preview-shortcut/917c2ed2/main.mjs	1060155	מסכים וממשק
+assets/vendor/preview-shortcut/917c2ed2/provenance.json	2301	מסכים וממשק
+assets/vendor/preview-shortcut/9ba2ef13/LICENSE	1070	מסכים וממשק
+assets/vendor/preview-shortcut/9ba2ef13/main.css	2785467	מסכים וממשק
+assets/vendor/preview-shortcut/9ba2ef13/main.mjs	1064428	מסכים וממשק
+assets/vendor/preview-shortcut/9ba2ef13/provenance.json	1370	מסכים וממשק
+assets/vendor/preview-shortcut/a5c9adf8/LICENSE	1070	מסכים וממשק
+assets/vendor/preview-shortcut/a5c9adf8/main.css	2785560	מסכים וממשק
+assets/vendor/preview-shortcut/a5c9adf8/main.mjs	1064428	מסכים וממשק
+assets/vendor/preview-shortcut/a5c9adf8/provenance.json	1862	מסכים וממשק
+assets/vendor/preview-shortcut/ac789b82/LICENSE	1070	מסכים וממשק
+assets/vendor/preview-shortcut/ac789b82/main.css	2785270	מסכים וממשק
+assets/vendor/preview-shortcut/ac789b82/main.mjs	1064428	מסכים וממשק
+assets/vendor/preview-shortcut/ac789b82/provenance.json	1342	מסכים וממשק
+assets/vendor/preview-shortcut/b88415de/LICENSE	1070	מסכים וממשק
+assets/vendor/preview-shortcut/b88415de/main.css	2785214	מסכים וממשק
+assets/vendor/preview-shortcut/b88415de/main.mjs	1054147	מסכים וממשק
+assets/vendor/preview-shortcut/b88415de/provenance.json	1198	מסכים וממשק
+assets/vendor/preview-shortcut/bc86efc3/LICENSE	1070	מסכים וממשק
+assets/vendor/preview-shortcut/bc86efc3/main.css	2785560	מסכים וממשק
+assets/vendor/preview-shortcut/bc86efc3/main.mjs	1060126	מסכים וממשק
+assets/vendor/preview-shortcut/bc86efc3/provenance.json	2151	מסכים וממשק
+assets/vendor/preview-shortcut/compiler-257acc23/catalog.original.json	442323	מסכים וממשק
+assets/vendor/preview-shortcut/compiler-257acc23/provenance.json	729	מסכים וממשק
+assets/vendor/preview-shortcut/compiler-35e3669c/catalog.original.json	440279	מסכים וממשק
+assets/vendor/preview-shortcut/compiler-35e3669c/provenance.json	1083	מסכים וממשק
+assets/vendor/preview-shortcut/compiler-c4886252/catalog.original.json	444811	מסכים וממשק
+assets/vendor/preview-shortcut/compiler-c4886252/provenance.json	772	מסכים וממשק
+assets/vendor/preview-shortcut/e75798ab/LICENSE	1070	מסכים וממשק
+assets/vendor/preview-shortcut/e75798ab/main.css	2785214	מסכים וממשק
+assets/vendor/preview-shortcut/e75798ab/main.mjs	1058879	מסכים וממשק
+assets/vendor/preview-shortcut/e75798ab/provenance.json	966	מסכים וממשק
+assets/workflows.png	38724	משאבים ונכסים
+assets/workflows_menubar.png	27251	משאבים ונכסים
+brand.md	1694	תיעוד
+compiler/actions.md	10542	תיעוד
+compiler/file-format.md	10517	תיעוד
+compiler/index.md	795	תיעוד
+compiler/metadata.md	594	תיעוד
+compiler/parsing.md	3535	תיעוד
+compiler/plistgen.md	790	תיעוד
+compiler/signing.md	1481	תיעוד
+decompilation.md	1867	תיעוד
+distribution.md	821	תיעוד
+docs/ai-team/catalog717-adoption-20261207/README.md	5511	תיעוד
+docs/ai-team/catalog717-adoption-20261207/controllers/owned_source_process.original.py	13465	מימוש
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/admission.original.json	495	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/browser.process.original.json	1491	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/browser.start.original.json	529	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/browser.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/browser.stdout.original	1260	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/plan.original.json	1801	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/producer.original.py	10354	מימוש
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/receipt.original.json	4279	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/source-after.original.json	32048	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01-process/source-before.original.json	32048	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/changed-catalog-voice-site.png	189435	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/failed-1.png	1000137	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/failed-2.png	171190	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/notes-site.png	1000137	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/result.original.json	36107	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/baseline01/voice-site.png	171190	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/browser-fixture-intake.original.json	9181	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/admission.original.json	496	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/browser.process.original.json	1489	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/browser.start.original.json	535	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/browser.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/browser.stdout.original	401	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/plan.original.json	2836	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/producer.original.py	10354	מימוש
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/receipt.original.json	4456	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/source-after.original.json	33557	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01-process/source-before.original.json	33557	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01/changed-catalog-voice-site.png	189435	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01/notes-site.png	509201	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01/result.original.json	32000	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/candidate01/voice-site.png	123762	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/canonical-reference-mismatch01/actions-reference.original.md	437895	תיעוד
+docs/ai-team/catalog717-adoption-20261207/originals/canonical-reference-mismatch01/capabilities.original.json	70598	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/canonical-reference-mismatch01/receipt.json	1299	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/admission.original.json	356	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/capabilities.original.json	70598	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.process.original.json	1584	מודלים וחוזים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.start.original.json	628	מודלים וחוזים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.stderr.original	0	מודלים וחוזים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.stdout.original	3304	מודלים וחוזים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/build-compiler.process.original.json	1639	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/build-compiler.start.original.json	688	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/build-compiler.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/build-compiler.stdout.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/capabilities.process.original.json	1481	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/capabilities.start.original.json	525	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/capabilities.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/catalog.process.original.json	1474	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/catalog.start.original.json	515	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/catalog.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/checkout-successor.process.original.json	1535	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/checkout-successor.start.original.json	578	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/checkout-successor.stderr.original	182	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/checkout-successor.stdout.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/source-object.process.original.json	1545	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/source-object.start.original.json	589	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/source-object.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/source-object.stdout.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/transition-paths.process.original.json	1578	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/transition-paths.start.original.json	623	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/transition-paths.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/transition-paths.stdout.original	38	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/compiler-identity.original.json	261	מודלים וחוזים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/controller.original.py	13783	מימוש
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/process-owner.original.py	13465	מימוש
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/receipt.json	2405	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-source/actions-reference.md	437895	תיעוד
+docs/ai-team/catalog717-adoption-20261207/originals/compiler-source/triggers-reference.md	12752	תיעוד
+docs/ai-team/catalog717-adoption-20261207/originals/docs-remote-before717.original.json	581	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/prepared/catalog717-browser-preparation.json	1090	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/prepared/catalog717-browser-syntax.stderr.original.log	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/prepared/catalog717-browser-syntax.stdout.original.log	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/prepared/preview-catalog717-expectations.frozen.json	19120	מסכים וממשק
+docs/ai-team/catalog717-adoption-20261207/originals/prepared/preview-catalog717-expectations.prepared.json	18951	מסכים וממשק
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/admission.original.json	488	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/compile.process.original.json	1768	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/compile.start.original.json	814	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/compile.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/compile.stdout.original	0	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/plan.original.json	1443	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/previous-sample-provenance.json	507	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/previous-sample.shortcut	7438	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/producer.original.py	8895	מימוש
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/receipt.original.json	3641	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/sample-provenance.json	507	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/sample.cherri	160	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/sample.shortcut	7438	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/source-after.original.json	1657	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/sample01/source-before.original.json	1657	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/plan.original.json	1641	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/producer.original.py	8826	מימוש
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/receipt.original.json	4333	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/source-after.original.json	26841	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/source-before.original.json	26841	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-adoption01/tracked.diff.original	70344	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-01.original.json	227	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-02.original.json	235	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-03.original.json	261	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-04.original.json	421	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-05.original.json	265	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-06.original.json	235	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-07.original.json	234	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-08.original.json	254	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-09.original.json	229	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-10.original.json	11767	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-11.original.json	11321	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/command-12.original.json	259	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/first-local-clone-failure.original.json	2887	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/receipt.json	1053	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/originals/source-preparation01/remote-heads-before.original.txt	6137	תיעוד
+docs/ai-team/catalog717-adoption-20261207/previous/sample-provenance.json	507	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/previous/sample.shortcut	7438	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/verification.json	89555	משאבים ונכסים
+docs/ai-team/catalog717-adoption-20261207/visual-review.json	1967	מסכים וממשק
+docs/ai-team/catalog719-site-20261208/README.md	3318	תיעוד
+docs/ai-team/catalog719-site-20261208/catalog719-source-preparation.json	1449	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/combined-source.json	544	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/docs-evidence-applicability.json	1104	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/docs-generation-report.original.json	89119	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/new-driver-syntax.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/new-driver-syntax.stdout.original	0	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/admission.original.json	488	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/compile.process.original.json	1765	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/compile.start.original.json	810	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/compile.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/compile.stdout.original	0	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/plan.original.json	1150	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/previous-sample-provenance.json	507	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/previous-sample.shortcut	7438	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/producer.original.py	8898	מימוש
+docs/ai-team/catalog719-site-20261208/sample-originals/receipt.original.json	3638	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/sample-provenance.json	507	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/sample.cherri	160	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/sample.shortcut	7438	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/source-after.original.json	1613	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-originals/source-before.original.json	1613	משאבים ונכסים
+docs/ai-team/catalog719-site-20261208/sample-producer-adaptation.json	655	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/README.md	1440	תיעוד
+docs/ai-team/catalog722-site-20261208/sample-originals/admission.original.json	488	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/compile.process.original.json	1774	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/compile.start.original.json	819	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/compile.stderr.original	0	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/compile.stdout.original	0	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/plan.original.json	1212	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/previous-sample-provenance.json	507	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/previous-sample.shortcut	7438	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/producer.original.py	8895	מימוש
+docs/ai-team/catalog722-site-20261208/sample-originals/receipt.original.json	3647	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/sample-provenance.json	507	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/sample.cherri	160	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/sample.shortcut	7438	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/source-after.original.json	1667	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-originals/source-before.original.json	1667	משאבים ונכסים
+docs/ai-team/catalog722-site-20261208/sample-producer-adaptation.json	727	משאבים ונכסים
+docs/ai-team/consumer-alignment-20261126.md	2312	תיעוד
+docs/ai-team/d10-generation-ci-20261122.md	9767	תיעוד
+docs/ai-team/d9-candidate-20261121.md	3967	תיעוד
+docs/ai-team/evidence/20261121-d9-candidate/bindings.json	26471	משאבים ונכסים
+docs/ai-team/evidence/20261121-d9-candidate/originals.zip	153714	משאבים ונכסים
+docs/ai-team/evidence/20261122-d10-s4-generation/d10-s4-generation-originals-20261122.zip	8820169	משאבים ונכסים
+docs/ai-team/evidence/20261122-d10-s4-generation/independent-intake.json	10854	משאבים ונכסים
+docs/ai-team/evidence/20261122-d10-s4-generation/packet.json	798	משאבים ונכסים
+docs/ai-team/evidence/20261122-d10-s4-generation/root-independent-intake.json	10854	משאבים ונכסים
+docs/ai-team/evidence/20261122-d10-s4-generation/root-readback-evidence.json	1167	משאבים ונכסים
+docs/ai-team/evidence/reference-contract-20261126/manifest.json	10990	מודלים וחוזים
+docs/ai-team/evidence/reference-contract-20261126/originals.zip	94006	מודלים וחוזים
+docs/ai-team/preview-catalog-consumer-20261207/README.md	974	תיעוד
+docs/ai-team/preview-catalog-consumer-20261207/qualification.json	3438	מסכים וממשק
+docs/ai-team/preview-consumer-20261206/README.md	3061	תיעוד
+docs/ai-team/preview-consumer-20261206/qualification.json	6301	מסכים וממשק
+docs/ai-team/preview-descriptor-site-20261207/README.md	4021	תיעוד
+docs/ai-team/preview-descriptor-site-20261207/baseline-process.original.json	487	מסכים וממשק
+docs/ai-team/preview-descriptor-site-20261207/browser-baseline.original.json	7080	מסכים וממשק
+docs/ai-team/preview-descriptor-site-20261207/browser-candidate.original.json	11867	מסכים וממשק
+docs/ai-team/preview-descriptor-site-20261207/candidate-process.original.json	487	מסכים וממשק
+docs/ai-team/preview-descriptor-site-20261207/capacity-admission-refusal.original.json	297	מסכים וממשק
+docs/ai-team/preview-descriptor-site-20261207/site-descriptors-mobile-rtl.png	145473	מסכים וממשק
+docs/ai-team/preview-descriptor-site-20261207/site-unknown-descriptors-mobile-rtl.png	99528	מסכים וממשק
+docs/ai-team/preview-descriptor-site-20261207/verification.json	8835	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/README.md	5327	תיעוד
+docs/ai-team/preview-header-site-20261207/controllers/browser-controller.py	4815	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/controllers/browser-controller02.py	5364	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/controllers/browser-restore-controller.py	5304	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/controllers/owned_source_process.original.py	13465	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/admission.original.json	335	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/browser.process.original.json	1475	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/browser.start.original.json	512	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/browser.stderr.original	0	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/browser.stdout.original	167	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/receipt.original.json	2723	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/source-after.original.json	17764	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline01-process/source-before.original.json	17764	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline01/result.original.json	5091	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/admission.original.json	335	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/browser.process.original.json	1473	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/browser.start.original.json	511	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/browser.stderr.original	0	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/browser.stdout.original	368	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/receipt.original.json	6643	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/source-after.original.json	17764	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02-process/source-before.original.json	17764	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02/result.original.json	29421	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02/site-header-320-ltr.png	139764	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02/site-header-320-rtl-opaque.png	143813	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/baseline02/site-header-390-rtl.png	140780	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/browser-restore-plan.original.json	1321	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/admission.original.json	286	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/cache-manifest.original.json	59870	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/dependency-pins.after.original.json	748	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/dependency-pins.before.original.json	748	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/official-install.process.original.json	1548	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/official-install.start.original.json	595	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/official-install.stderr.original	0	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/official-install.stdout.original	683	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/browser-restore01/receipt.original.json	2913	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/admission.original.json	335	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/browser.process.original.json	1465	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/browser.start.original.json	513	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/browser.stderr.original	0	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/browser.stdout.original	368	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/receipt.original.json	3290	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/source-after.original.json	17764	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01-process/source-before.original.json	17764	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01/result.original.json	29361	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01/site-header-320-ltr.png	157811	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01/site-header-320-rtl-opaque.png	154676	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/candidate01/site-header-390-rtl.png	156988	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/implementation-commit-message.txt	652	תיעוד
+docs/ai-team/preview-header-site-20261207/originals/implementation-source.original.json	2952	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/source-fetch.original.json	571	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/source-preparation.original.json	889	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/visual-review.original.json	1636	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/originals/worktree.original.json	1544	מסכים וממשק
+docs/ai-team/preview-header-site-20261207/verification.json	34047	מסכים וממשק
+docs/ai-team/preview-single-action-20261213/bundled-header-delta.json	770	מסכים וממשק
+docs/ai-team/preview-single-action-20261213/qualification.json	2669	מסכים וממשק
+docs/ai-team/reference-contract-20261126.md	3631	תיעוד
+docs/ai-team/s708-go-inventory-20261126.md	3207	תיעוד
+docs/ai-team/title-label-adoption-20261207/README.md	5394	תיעוד
+docs/ai-team/title-label-adoption-20261207/controllers/owned_source_process.original.py	13465	מימוש
+docs/ai-team/title-label-adoption-20261207/intake-20261208.json	1227	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/admission.original.json	508	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/browser.process.original.json	1509	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/browser.start.original.json	548	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/browser.stderr.original	0	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/browser.stdout.original	398	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/external-after.original.json	1781	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/external-before.original.json	1781	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/independent-cause-readback.json	620	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/plan.original.json	103854	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/producer.original.py	10284	מימוש
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/receipt.original.json	5005	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/source-after.original.json	99705	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01-process/source-before.original.json	99705	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01/result.original.json	153709	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01/site-title-label-shortcuts-320-ltr.png	157864	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01/site-title-label-shortcuts-320-rtl.png	157901	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/baseline01/site-title-label-voice-390-rtl.png	123762	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/admission.original.json	509	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/browser.process.original.json	1501	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/browser.start.original.json	548	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/browser.stderr.original	0	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/browser.stdout.original	398	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/external-after.original.json	1781	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/external-before.original.json	1781	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/plan.original.json	103866	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/producer.original.py	10284	מימוש
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/receipt.original.json	4166	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/source-after.original.json	99705	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01-process/source-before.original.json	99705	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01/result.original.json	150581	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01/site-title-label-shortcuts-320-ltr.png	159404	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01/site-title-label-shortcuts-320-rtl.png	159211	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/candidate01/site-title-label-voice-390-rtl.png	123974	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/dispatch-admission01/receipt.json	675	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/dispatch-admission01/root-source-review.original.json	2087	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/evidence/proof-seal-command01/review-cause.json	590	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/evidence/proof-seal-command01/stderr.original	387	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/proof-seal-command01/stdout.original	0	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/baseline-dispatch.structured-original.json	775	שירותים וליבה
+docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/baseline-terminal.structured-original.json	2813	שירותים וליבה
+docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/candidate-dispatch.structured-original.json	775	שירותים וליבה
+docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/candidate-terminal.structured-original.json	1420	שירותים וליבה
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/initial-object-lookup.original.json	101	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/local-fetch.stderr.original	149	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/local-fetch.stdout.original	0	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/receipt.json	1426	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/refs-before.original.txt	915	תיעוד
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/remote-heads-before.original.txt	6217	תיעוד
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/source-before.original.json	65307	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/worktree-add.stderr.original	73	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/worktree-add.stdout.original	76	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-preparation01/worktrees-before.original.txt	530	תיעוד
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-proposal01/driver-parse.stderr.original	0	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-proposal01/driver-parse.stdout.original	0	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-proposal01/proposal.json	3907	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-proposal01/runtime-imports.patch	1370	שירותים וליבה
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/component-root-acceptance.original.json	1779	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/driver-before.original.mjs	15903	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/driver-summary-only.diff	4242	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/provenance-before.original.json	1720	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/provenance.diff	1646	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/receipt.json	2390	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/source-after.original.json	48353	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/evidence/source-review02/source-before.original.json	48353	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/evidence/summary-pixel-readback01/analysis.original.py	8235	מימוש
+docs/ai-team/title-label-adoption-20261207/originals/evidence/summary-pixel-readback01/pixels.original.json	48309	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/summary-pixel-readback01/stderr.original	0	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/summary-pixel-readback01/stdout.original	1552	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/visual-readback01/receipt.json	2931	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/evidence/visual-readback01/truncated-review-parse.original.json	385	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/baseline01-plan.json	103854	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/browser-controller.py	10284	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/candidate01-plan.json	103866	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/driver.full.mjs	19355	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/imports-only.diff	1370	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/provenance.current.json	1862	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/review-packet.json	3352	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/summary-only.diff	4242	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/originals/prepared/seal-site-proof01.py	13918	מימוש
+docs/ai-team/title-label-adoption-20261207/originals/prepared/seal-site-proof02.py	13971	מימוש
+docs/ai-team/title-label-adoption-20261207/originals/prepared/summary-visibility-source01/proposal.json	2743	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/prepared/summary-visibility-source01/summary-only.diff	4237	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/prepared/summary-visibility-source01/syntax.stderr.original	0	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/prepared/summary-visibility-source01/syntax.stdout.original	0	משאבים ונכסים
+docs/ai-team/title-label-adoption-20261207/originals/prepared/summary-visibility-source01/test_preview_title_labels_with_summaries.mjs	19355	מסכים וממשק
+docs/ai-team/title-label-adoption-20261207/verification.json	62022	משאבים ונכסים
+donate.md	2046	תיעוד
+faq.md	7196	תיעוד
+fork-language/actions.md	442277	תיעוד
+fork-language/guide.md	24742	תיעוד
+fork-language/index.md	2353	תיעוד
+fork-language/migration.md	3314	תיעוד
+fork-language/preview.md	1590	תיעוד
+fork-language/triggers.md	12872	תיעוד
+getting-started.md	6285	תיעוד
+index.md	2078	תיעוד
+install.md	2983	תיעוד
+language/action-definitions.md	2968	תיעוד
+language/actions.md	899	תיעוד
+language/best-practices.md	4482	תיעוד
+language/comments.md	1168	תיעוד
+language/control-flow.md	4469	תיעוד
+language/copy-paste.md	1701	תיעוד
+language/definitions.md	4377	תיעוד
+language/enums.md	1540	תיעוד
+language/functions.md	7357	תיעוד
+language/import-actions.md	1383	תיעוד
+language/import-questions.md	1140	תיעוד
+language/includes.md	933	תיעוד
+language/index.md	1450	תיעוד
+language/menus.md	1004	תיעוד
+language/operators.md	1429	תיעוד
+language/package-manager.md	5050	תיעוד
+language/raw-actions.md	1939	תיעוד
+language/references.md	3325	תיעוד
+language/standard/a11y.md	4408	תיעוד
+language/standard/basic.md	5352	תיעוד
+language/standard/builtin.md	1786	תיעוד
+language/standard/calendar.md	6595	תיעוד
+language/standard/contacts.md	3831	תיעוד
+language/standard/crypto.md	738	תיעוד
+language/standard/device.md	4934	תיעוד
+language/standard/documents.md	5308	תיעוד
+language/standard/images.md	4193	תיעוד
+language/standard/intelligence.md	4521	תיעוד
+language/standard/location.md	3018	תיעוד
+language/standard/macos-only.md	2963	תיעוד
+language/standard/math.md	3608	תיעוד
+language/standard/media.md	3503	תיעוד
+language/standard/music.md	2587	תיעוד
+language/standard/network.md	1984	תיעוד
+language/standard/pdf.md	1104	תיעוד
+language/standard/photos.md	1329	תיעוד
+language/standard/settings.md	3488	תיעוד
+language/standard/sharing.md	1507	תיעוד
+language/standard/shortcuts.md	1445	תיעוד
+language/standard/stdlib.md	1860	תיעוד
+language/standard/text.md	4134	תיעוד
+language/standard/translation.md	1406	תיעוד
+language/standard/web.md	4023	תיעוד
+language/types.md	10110	תיעוד
+language/variables-constants-globals.md	4429	תיעוד
+language/vcards.md	1935	תיעוד
+migration.md	5857	תיעוד
+scripts/fixtures/generated-reference-s708-go-controls.jsonl	13483	משאבים ונכסים
+scripts/fixtures/generated-reference-s708-go-process.json	1354	משאבים ונכסים
+scripts/fixtures/preview-catalog-shortcuts.shortcut	8075	מסכים וממשק
+scripts/fixtures/preview-catalog717/expectations.json	19120	מסכים וממשק
+scripts/fixtures/preview-catalog717/notes/legacy.cherri	1747	מסכים וממשק
+scripts/fixtures/preview-catalog717/notes/legacy.shortcut	30559	מסכים וממשק
+scripts/fixtures/preview-catalog717/notes/receipt.original.json	86098	מסכים וממשק
+scripts/fixtures/preview-catalog717/voice/legacy.cherri	273	מסכים וממשק
+scripts/fixtures/preview-catalog717/voice/legacy.shortcut	4827	מסכים וממשק
+scripts/fixtures/preview-catalog717/voice/receipt.original.json	78662	מסכים וממשק
+scripts/fixtures/preview-catalog719/expectations.json	3904	מסכים וממשק
+scripts/fixtures/preview-catalog719/legacy/original.cherri	305	מסכים וממשק
+scripts/fixtures/preview-catalog719/legacy/original.shortcut	3445	מסכים וממשק
+scripts/fixtures/preview-catalog719/legacy/producer.process.original.json	1719	מסכים וממשק
+scripts/fixtures/preview-catalog719/v2/original.cherri	392	מסכים וממשק
+scripts/fixtures/preview-catalog719/v2/original.shortcut	4208	מסכים וממשק
+scripts/fixtures/preview-catalog719/v2/producer.process.original.json	1702	מסכים וממשק
+scripts/fixtures/preview-catalog722/changeBookTextSize-legacy/original.cherri	71	מסכים וממשק
+scripts/fixtures/preview-catalog722/changeBookTextSize-legacy/original.shortcut	3046	מסכים וממשק
+scripts/fixtures/preview-catalog722/changeBookTextSize-v2/original.cherri	57	מסכים וממשק
+scripts/fixtures/preview-catalog722/changeBookTextSize-v2/original.shortcut	3158	מסכים וממשק
+scripts/fixtures/preview-catalog722/changeBookTextSize.json	5700	מסכים וממשק
+scripts/fixtures/preview-catalog722/expectations.json	7376	מסכים וממשק
+scripts/fixtures/preview-catalog722/openBookTableOfContents-legacy/original.cherri	61	מסכים וממשק
+scripts/fixtures/preview-catalog722/openBookTableOfContents-legacy/original.shortcut	2805	מסכים וממשק
+scripts/fixtures/preview-catalog722/openBookTableOfContents-v2/original.cherri	39	מסכים וממשק
+scripts/fixtures/preview-catalog722/openBookTableOfContents-v2/original.shortcut	2917	מסכים וממשק
+scripts/fixtures/preview-catalog722/openBookTableOfContents.json	4754	מסכים וממשק
+scripts/fixtures/preview-catalog722/qualification.original.json	89685	מסכים וממשק
+scripts/fixtures/preview-catalog722/setAudiobookSleepTimer-legacy/original.cherri	60	מסכים וממשק
+scripts/fixtures/preview-catalog722/setAudiobookSleepTimer-legacy/original.shortcut	2805	מסכים וממשק
+scripts/fixtures/preview-catalog722/setAudiobookSleepTimer-v2/original.cherri	38	מסכים וממשק
+scripts/fixtures/preview-catalog722/setAudiobookSleepTimer-v2/original.shortcut	2917	מסכים וממשק
+scripts/fixtures/preview-catalog722/setAudiobookSleepTimer.json	5871	מסכים וממשק
+scripts/fixtures/preview-descriptor-unknown.json	1562	מסכים וממשק
+scripts/fixtures/preview-header-unknown.json	6980	מסכים וממשק
+scripts/smoke_test_snippets.py	15771	מימוש
+scripts/test_generated_reference_contract.py	31723	מודלים וחוזים
+scripts/test_preview_catalog717.mjs	18270	מסכים וממשק
+scripts/test_preview_catalog719.mjs	18430	מסכים וממשק
+scripts/test_preview_catalog722.mjs	19676	מסכים וממשק
+scripts/test_preview_consumer.mjs	18911	מסכים וממשק
+scripts/test_preview_descriptors.mjs	12844	מסכים וממשק
+scripts/test_preview_header_wrap.mjs	12201	מסכים וממשק
+scripts/test_preview_single_action.mjs	7701	מסכים וממשק
+scripts/test_preview_title_labels.mjs	19355	מסכים וממשק
+scripts/test_site_artifacts.py	14990	מימוש
+scripts/test_smoke_test_snippets.py	19741	מימוש
+scripts/validate-project-board.sh	500	מימוש
+scripts/verify_generated_reference.py	30954	מימוש
+scripts/verify_site_artifacts.py	21994	מימוש
+whats-new.md	327	תיעוד
