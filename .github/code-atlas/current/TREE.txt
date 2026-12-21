@@ -1,0 +1,33 @@
+# cherrilang.org · agent/action-docs-sync · 0978eb354a · 91 tracked paths (synced 2026-12-21)
+
+.github/  (2)
+  .github/workflows/  (2)
+.gitignore
+AGENTS.md
+CLAUDE.md
+CNAME
+CONTRIBUTING.md
+EVIDENCE_ARCHIVE.md
+Gemfile
+Gemfile.lock
+PROJECT_BOARD.md
+README.md
+_config.yml
+_includes/  (3)
+_sass/  (1)
+  _sass/color_schemes/  (1)
+assets/  (10)
+brand.md
+compiler/  (7)
+decompilation.md
+distribution.md
+donate.md
+faq.md
+getting-started.md
+index.md
+install.md
+language/  (46)
+  language/standard/  (25)
+migration.md
+scripts/  (1)
+whats-new.md

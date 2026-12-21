@@ -1,0 +1,92 @@
+path	size	category
+.github/workflows/evidence-hygiene-guard.yml	3799	בנייה וכלים
+.github/workflows/pages.yml	4542	בנייה וכלים
+.gitignore	537	משאבים ונכסים
+AGENTS.md	4263	תיעוד
+CLAUDE.md	2947	תיעוד
+CNAME	14	משאבים ונכסים
+CONTRIBUTING.md	1326	תיעוד
+EVIDENCE_ARCHIVE.md	1255	תיעוד
+Gemfile	555	משאבים ונכסים
+Gemfile.lock	3662	משאבים ונכסים
+PROJECT_BOARD.md	1330	תיעוד
+README.md	615	תיעוד
+_config.yml	1747	בנייה וכלים
+_includes/head_custom.html	376	משאבים ונכסים
+_includes/header_custom.html	187	משאבים ונכסים
+_includes/search_placeholder_custom.html	44	משאבים ונכסים
+_sass/color_schemes/cherri.scss	3017	משאבים ונכסים
+assets/badge.png	62948	משאבים ונכסים
+assets/badge_1x.png	43265	משאבים ונכסים
+assets/badge_dark.png	58284	משאבים ונכסים
+assets/badge_dark_1x.png	40837	משאבים ונכסים
+assets/cherri-brand-kit.zip	6359342	משאבים ונכסים
+assets/cherri_icon.png	23609	משאבים ונכסים
+assets/cherri_logo.png	21623	משאבים ונכסים
+assets/preview.js	1528	מסכים וממשק
+assets/workflows.png	38724	משאבים ונכסים
+assets/workflows_menubar.png	27251	משאבים ונכסים
+brand.md	1694	תיעוד
+compiler/actions.md	10427	תיעוד
+compiler/file-format.md	10471	תיעוד
+compiler/index.md	795	תיעוד
+compiler/metadata.md	594	תיעוד
+compiler/parsing.md	3535	תיעוד
+compiler/plistgen.md	790	תיעוד
+compiler/signing.md	1481	תיעוד
+decompilation.md	1867	תיעוד
+distribution.md	821	תיעוד
+donate.md	2046	תיעוד
+faq.md	7127	תיעוד
+getting-started.md	6032	תיעוד
+index.md	4786	תיעוד
+install.md	2983	תיעוד
+language/action-definitions.md	2853	תיעוד
+language/actions.md	876	תיעוד
+language/best-practices.md	4482	תיעוד
+language/comments.md	1168	תיעוד
+language/control-flow.md	4469	תיעוד
+language/copy-paste.md	1678	תיעוד
+language/definitions.md	4331	תיעוד
+language/enums.md	1494	תיעוד
+language/functions.md	7303	תיעוד
+language/import-actions.md	1383	תיעוד
+language/import-questions.md	1140	תיעוד
+language/includes.md	933	תיעוד
+language/index.md	1189	תיעוד
+language/menus.md	1004	תיעוד
+language/operators.md	1406	תיעוד
+language/package-manager.md	5050	תיעוד
+language/raw-actions.md	1893	תיעוד
+language/references.md	3325	תיעוד
+language/standard/a11y.md	4408	תיעוד
+language/standard/basic.md	5170	תיעוד
+language/standard/builtin.md	1694	תיעוד
+language/standard/calendar.md	6393	תיעוד
+language/standard/contacts.md	3730	תיעוד
+language/standard/crypto.md	738	תיעוד
+language/standard/device.md	4934	תיעוד
+language/standard/documents.md	5432	תיעוד
+language/standard/images.md	4193	תיעוד
+language/standard/intelligence.md	4521	תיעוד
+language/standard/location.md	2673	תיעוד
+language/standard/macos-only.md	2963	תיעוד
+language/standard/math.md	3581	תיעוד
+language/standard/media.md	3503	תיעוד
+language/standard/music.md	2370	תיעוד
+language/standard/network.md	1984	תיעוד
+language/standard/pdf.md	1104	תיעוד
+language/standard/photos.md	1329	תיעוד
+language/standard/settings.md	3488	תיעוד
+language/standard/sharing.md	1507	תיעוד
+language/standard/shortcuts.md	1322	תיעוד
+language/standard/stdlib.md	1791	תיעוד
+language/standard/text.md	4134	תיעוד
+language/standard/translation.md	1406	תיעוד
+language/standard/web.md	4023	תיעוד
+language/types.md	10018	תיעוד
+language/variables-constants-globals.md	3959	תיעוד
+language/vcards.md	1889	תיעוד
+migration.md	5696	תיעוד
+scripts/validate-project-board.sh	500	מימוש
+whats-new.md	327	תיעוד
