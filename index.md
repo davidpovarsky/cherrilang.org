@@ -2,17 +2,9 @@
 title: Cherri Fork V2
 nav_exclude: true
 search_exclude: false
-layout: default
+layout: home
 nav_order: 1
 ---
-
-<div class="hero">
-  <img src="{{ '/assets/cherri_icon.png' | relative_url }}" width="96" height="96" alt="Cherri"/>
-  <h1>Write Apple Shortcuts with Cherri V2.</h1>
-  <p>The active authoring guide for the davidpovarsky fork of Cherri.</p>
-  <p><a id="start-authoring" href="{{ '/fork-language/guide' | relative_url }}" class="btn btn-red">Start with the V2 guide</a>
-  <a href="{{ '/fork-language/actions' | relative_url }}" class="btn">Find an action</a></p>
-</div>
 
 ## Your first program
 
@@ -41,6 +33,7 @@ established separately. See each feature's documented constraints.
 The [reference archive]({{ '/language/' | relative_url }}) retains upstream
 material and previously migrated pages. It is outside this site's default
 search and navigation. Use the current guide above when writing new code.
+[What's new in upstream Cherri 3]({{ '/whats-new' | relative_url }}) is part of the archive.
 Compile a Legacy program with `cherri compile example.cherri --mode=legacy`.
 For an unsigned local validation build, add `--skip-sign`.
 

@@ -47,7 +47,7 @@ flowchart TD
 
 1. Install and include packages, if there is an `info.plist` in the current directory.
 2. Add `#include 'actions/basic'` to the top.
-3. Resolve every `#include`.
+3. Resolve every `#include`. See [Includes and packages]({{ '/compiler/includes-and-packages' | relative_url }}).
 4. Collect [import actions]({{ '/language/import-actions' | relative_url }}).
 5. Expand [copy and paste]({{ '/language/copy-paste' | relative_url }}) macros.
 6. Collect [action definitions]({{ '/language/action-definitions' | relative_url }}).

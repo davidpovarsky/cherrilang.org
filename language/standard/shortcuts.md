@@ -28,9 +28,10 @@ nav_order: 19
 
 Create an iCloud link to a Shortcut.
 
-```
+```cherri
 createShortcutLink(variable shortcut)
 ```
+{: .no-preview }
 
 ---
 
@@ -38,9 +39,10 @@ createShortcutLink(variable shortcut)
 
 Get a detail about an App Store app.
 
-```
+```cherri
 getAppStoreDetail(variable app, text detail)
 ```
+{: .no-preview }
 
 ---
 
@@ -48,7 +50,7 @@ getAppStoreDetail(variable app, text detail)
 
 Get a detail about a Shortcut.
 
-```
+```cherri
 enum shortcutDetail {
     'Folder',
     'Icon',
@@ -62,6 +64,7 @@ enum shortcutDetail {
 
 getShortcutDetail(variable shortcut, shortcutDetail detail)
 ```
+{: .no-preview }
 
 ---
 
@@ -69,9 +72,10 @@ getShortcutDetail(variable shortcut, shortcutDetail detail)
 
 Get all of the Shortcuts on the device.
 
-```
+```cherri
 getShortcuts(): array
 ```
+{: .no-preview }
 
 ---
 
@@ -79,11 +83,12 @@ getShortcuts(): array
 
 Create a shortcut.
 
-```
+```cherri
 makeShortcut(text name, bool ?open = true)
 ```
+{: .no-preview }
 
-**Requires version 16.4 or later.**
+Requires version 16.4 or later.
 
 ---
 
@@ -91,9 +96,10 @@ makeShortcut(text name, bool ?open = true)
 
 Open a shortcut in the Shortcuts app.
 
-```
+```cherri
 openShortcut(text shortcutName)
 ```
+{: .no-preview }
 
 ---
 
@@ -101,19 +107,21 @@ openShortcut(text shortcutName)
 
 Run the current Shortcut with optional output.
 
-```
+```cherri
 runSelf(variable output)
 ```
+{: .no-preview }
 
 ---
 
 ### Run Shortcut
 
-Run a shortcut from this shortcut, with optional input.
+Run Shortcut with name `shortcutName`, providing it with `input`.
 
-```
+```cherri
 run(text shortcutName, variable ?input)
 ```
+{: .no-preview }
 
 ---
 
@@ -121,8 +129,9 @@ run(text shortcutName, variable ?input)
 
 Search the users Shortcuts.
 
-```
+```cherri
 searchShortcuts(text query)
 ```
+{: .no-preview }
 
-**Requires version 16.4 or later.**
+Requires version 16.4 or later.

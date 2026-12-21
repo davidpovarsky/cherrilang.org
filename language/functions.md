@@ -34,6 +34,7 @@ function add(op1: Number, op2: Number) -> Number {
 
 let sum = add(2, 2)
 ```
+{: .no-preview }
 
 Keep in mind that if a function is used, the compiler will inject some actions at the top of your Shortcut to support this feature.
 
@@ -46,6 +47,7 @@ function myAction(message: Text) {
     show(message)
 }
 ```
+{: .no-preview }
 
 Read the [types](types) reference for all types you can use for arguments.
 
@@ -62,6 +64,7 @@ function myAction(message?: Text) {
     show("Executed")
 }
 ```
+{: .no-preview }
 
 ### Literal Parameters
 
@@ -76,6 +79,7 @@ function myAction(message: Text = "Hello, World!") {
     show(message)
 }
 ```
+{: .no-preview }
 
 ## Function Behavior
 
@@ -92,6 +96,7 @@ function myFunc() -> Text {
 
 let result = myFunc()
 ```
+{: .no-preview }
 
 ### Output Type
 
@@ -102,6 +107,7 @@ function sum(op1: Number, op2: Number) -> Number {
     return op1 + op2
 }
 ```
+{: .no-preview }
 
 ### Output Type Coercion
 
@@ -124,6 +130,7 @@ function greet(name: Text) {
 
 greet("World")
 ```
+{: .no-preview }
 
 ### Recursion
 
@@ -149,6 +156,7 @@ function fibonacci(n: Number) -> Number {
 let output = fibonacci(7)
 show(f"{output}") // 13
 ```
+{: .no-preview }
 
 ## Prioritization of Instructional or Contact Comments
 
@@ -156,7 +164,7 @@ Note that when the compiler reaches your first explicit comment action, if you a
 
 This is primarily to still be able to add an instructional or contact comment at the top of a Shortcut while also using the functions abstraction.
 
-```ruby
+```cherri
 #include 'stdfunc'
 
 function greet(name: Text) -> Text {
@@ -166,6 +174,7 @@ function greet(name: Text) -> Text {
 let message = greet("World")
 show(message)
 ```
+{: .no-preview }
 
 ## How Do They Work?
 
@@ -200,6 +209,7 @@ if ShortcutInput {
     }
 }
 ```
+{: .no-preview }
 
 The compiler will generate this syntax and inject it into the top of the resulting Shortcut.
 
@@ -219,6 +229,7 @@ function add(op1: Number, op2: Number) -> Number {
 
 let sum = add(2, 2)
 ```
+{: .no-preview }
 
 It will create tokens in the compiler for a **Dictionary** and a **Run Shortcut** action equivalent to this:
 
@@ -231,3 +242,4 @@ let addCherriCall = {
 
 runSelf(addCherriCall)
 ```
+{: .no-preview }

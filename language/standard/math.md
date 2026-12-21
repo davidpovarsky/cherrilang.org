@@ -28,17 +28,17 @@ nav_order: 11
 
 Perform various calculation operations using one or two operands.
 
-```
+```cherri
 enum calculationOperation {
     'x^2',
-    'Ñ…^3',
-    'x^Ñƒ',
+    'х^3',
+    'x^у',
     'e^x',
     '10^x',
     'In(x)',
     'log(x)',
-    'âˆšx',
-    'âˆ›x',
+    '√x',
+    '∛x',
     'x!',
     'sin(x)',
     'cos(X)',
@@ -49,6 +49,7 @@ enum calculationOperation {
 
 calculate(calculationOperation operation, number operandOne, number ?operandTwo): number
 ```
+{: .no-preview }
 
 ---
 
@@ -56,7 +57,7 @@ calculate(calculationOperation operation, number operandOne, number ?operandTwo)
 
 Perform a statistical operation on `input`.
 
-```
+```cherri
 enum statisticOperations {
     'Average',
     'Minimum',
@@ -70,72 +71,7 @@ enum statisticOperations {
 
 statistic(statisticOperations operation, variable input)
 ```
-
-## Measurement
-
-### Convert Measurement
-
-```
-enum measurementUnitType {
-    'Acceleration',
-    'Angle',
-    'Area',
-    'Concentration Mass',
-    'Dispersion',
-    'Duration',
-    'Electric Charge',
-    'Electric Current',
-    'Electric Potential Difference',
-    'V Electric Resistance',
-    'Energy',
-    'Frequency',
-    'Fuel Efficiency',
-    'Illuminance',
-    'Information Storage',
-    'Length',
-    'Mass',
-    'Power',
-    'Pressure',
-    'Speed',
-    'Temperature',
-    'Volume',
-}
-
-convertMeasurement(variable measurement, measurementUnitType unitType, text unit)
-```
-
----
-
-### Create Measurement
-
-```
-enum measurementUnitType {
-    'Acceleration',
-    'Angle',
-    'Area',
-    'Concentration Mass',
-    'Dispersion',
-    'Duration',
-    'Electric Charge',
-    'Electric Current',
-    'Electric Potential Difference',
-    'V Electric Resistance',
-    'Energy',
-    'Frequency',
-    'Fuel Efficiency',
-    'Illuminance',
-    'Information Storage',
-    'Length',
-    'Mass',
-    'Power',
-    'Pressure',
-    'Speed',
-    'Temperature',
-    'Volume',
-}
-
-measurement(text magnitude, measurementUnitType unitType, text unit)
-```
+{: .no-preview }
 
 ## Rounding
 
@@ -143,7 +79,7 @@ measurement(text magnitude, measurementUnitType unitType, text unit)
 
 Rounds number to specified rounding place.
 
-```
+```cherri
 enum roundingPlace {
     'Millions',
     'Hundred Thousands',
@@ -166,6 +102,7 @@ enum roundingPlace {
 
 round(number number, roundingPlace ?roundTo = "Integer"): number
 ```
+{: .no-preview }
 
 ---
 
@@ -173,7 +110,7 @@ round(number number, roundingPlace ?roundTo = "Integer"): number
 
 Always round a number down to a specified rounding place.
 
-```
+```cherri
 enum roundingPlace {
     'Millions',
     'Hundred Thousands',
@@ -196,6 +133,7 @@ enum roundingPlace {
 
 floor(number number, roundingPlace ?roundTo = "Integer"): number
 ```
+{: .no-preview }
 
 ---
 
@@ -203,7 +141,7 @@ floor(number number, roundingPlace ?roundTo = "Integer"): number
 
 Always round a number up to a specified rounding place.
 
-```
+```cherri
 enum roundingPlace {
     'Millions',
     'Hundred Thousands',
@@ -226,11 +164,12 @@ enum roundingPlace {
 
 ceil(number number, roundingPlace ?roundTo = "Integer"): number
 ```
+{: .no-preview }
 ## Measurement
 
 ### Convert Measurement
 
-```
+```cherri
 enum measurementUnitType {
     'Acceleration',
     'Angle',
@@ -258,12 +197,13 @@ enum measurementUnitType {
 
 convertMeasurement(variable measurement, measurementUnitType unitType, text unit)
 ```
+{: .no-preview }
 
 ---
 
 ### Create Measurement
 
-```
+```cherri
 enum measurementUnitType {
     'Acceleration',
     'Angle',
@@ -291,3 +231,4 @@ enum measurementUnitType {
 
 measurement(text magnitude, measurementUnitType unitType, text unit)
 ```
+{: .no-preview }
