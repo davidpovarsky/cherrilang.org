@@ -1,16 +1,17 @@
-# cherrilang.org · מפת תיקיות מימוש חיה (sqc/verified-sync-20261213-4af3)
+# cherrilang.org · מפת תיקיות מימוש חיה (upstream-sync/cherrilang.org-20261222)
 
-[חזרה ל־CODE_ATLAS](../../../CODE_ATLAS.md) · ענף `sqc/verified-sync-20261213-4af3` · גרסה `a3fb2094bc` · סונכרן `2026-12-21`
+[חזרה ל־CODE_ATLAS](../../../CODE_ATLAS.md) · ענף `upstream-sync/cherrilang.org-20261222` · גרסה `86151741a5` · סונכרן `2026-12-21`
 
 | תיקייה | קובצי קוד | תחומים | דוגמה |
 |---|---:|---|---|
 | `scripts` | 15 | מודלים וחוזים · מימוש · מסכים וממשק | `scripts/smoke_test_snippets.py` |
 | `docs/ai-team/preview-header-site-20261207/controllers` | 4 | מסכים וממשק | `docs/ai-team/preview-header-site-20261207/controllers/browser-controller.py` |
+| `assets` | 2 | מימוש · מסכים וממשק | `assets/preview.js` |
 | `docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02` | 2 | מימוש | `docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/controller.original.py` |
 | `docs/ai-team/title-label-adoption-20261207/originals/prepared` | 2 | מימוש | `docs/ai-team/title-label-adoption-20261207/originals/prepared/seal-site-proof01.py` |
 | `docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01` | 2 | מסכים וממשק | `docs/ai-team/title-label-adoption-20261207/originals/prepared/browser-source-review01/browser-controller.py` |
 | `_includes` | 1 | מימוש | `_includes/mermaid_config.js` |
-| `assets` | 1 | מסכים וממשק | `assets/preview.js` |
+| `_plugins` | 1 | מימוש | `_plugins/cherri_lexer.rb` |
 | `assets/shortcut-preview` | 1 | מסכים וממשק | `assets/shortcut-preview/preview.js` |
 | `assets/vendor/preview-shortcut/692c5938` | 1 | מסכים וממשק | `assets/vendor/preview-shortcut/692c5938/main.mjs` |
 | `assets/vendor/preview-shortcut/6e346d0e` | 1 | מסכים וממשק | `assets/vendor/preview-shortcut/6e346d0e/main.mjs` |

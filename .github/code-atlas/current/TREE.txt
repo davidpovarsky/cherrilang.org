@@ -1,4 +1,4 @@
-# cherrilang.org · sqc/verified-sync-20261213-4af3 · a3fb2094bc · 536 tracked paths (synced 2026-12-21)
+# cherrilang.org · upstream-sync/cherrilang.org-20261222 · 86151741a5 · 556 tracked paths (synced 2026-12-21)
 
 .github/  (4)
   .github/workflows/  (4)
@@ -13,17 +13,21 @@ Gemfile.lock
 PROJECT_BOARD.md
 README.md
 _config.yml
-_includes/  (6)
-  _includes/components/  (1)
+_data/  (2)
+_includes/  (13)
+  _includes/components/  (2)
+  _includes/icons/  (3)
+_layouts/  (1)
+_plugins/  (1)
 _sass/  (3)
   _sass/color_schemes/  (1)
   _sass/custom/  (2)
-assets/  (59)
+assets/  (64)
   assets/shortcut-preview/  (6)
   assets/vendor/  (43)
     assets/vendor/preview-shortcut/  (43)
 brand.md
-compiler/  (8)
+compiler/  (10)
 decompilation.md
 distribution.md
 docs/  (329)
@@ -44,8 +48,8 @@ fork-language/  (6)
 getting-started.md
 index.md
 install.md
-language/  (49)
-  language/standard/  (27)
+language/  (51)
+  language/standard/  (28)
 migration.md
 scripts/  (51)
   scripts/fixtures/  (36)

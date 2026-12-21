@@ -1,14 +1,14 @@
 # Cherri · אתר התיעוד
 
 <!-- code-atlas-live-sync-20261221 -->
-## קטלוג חי לענף הנוכחי (`sqc/verified-sync-20261213-4af3`)
+## קטלוג חי לענף הנוכחי (`upstream-sync/cherrilang.org-20261222`)
 
-- **מאגר:** `davidpovarsky/cherrilang.org` · **ענף:** `sqc/verified-sync-20261213-4af3` · **בסיס מסונכרן:** `a3fb2094bc6d` · **תאריך סנכרון:** `2026-12-21`
-- **סה״כ נתיבים במעקב (אחרי ניקיון):** `536` · **תיקיות קוד:** `30`
+- **מאגר:** `davidpovarsky/cherrilang.org` · **ענף:** `upstream-sync/cherrilang.org-20261222` · **בסיס מסונכרן:** `86151741a5ab` · **תאריך סנכרון:** `2026-12-21`
+- **סה״כ נתיבים במעקב (אחרי ניקיון):** `556` · **תיקיות קוד:** `31`
 - **קבצי הקטלוג החי:** [תיקיות מימוש](.github/code-atlas/current/MODULES.md) · [עץ מלא](.github/code-atlas/current/TREE.txt) · [מפתח נתיבים](.github/code-atlas/current/paths.tsv) · [הצהרות קוד](.github/code-atlas/current/symbols.tsv)
 - **כללי נקיות וראיות:** [`EVIDENCE_ARCHIVE.md`](EVIDENCE_ARCHIVE.md) · [`.github/workflows/evidence-hygiene-guard.yml`](.github/workflows/evidence-hygiene-guard.yml)
 
-### עץ ברמה העליונה (sqc/verified-sync-20261213-4af3)
+### עץ ברמה העליונה (upstream-sync/cherrilang.org-20261222)
 
 ```text
   .github/  (4)
@@ -23,11 +23,14 @@
   PROJECT_BOARD.md
   README.md
   _config.yml
-  _includes/  (6)
+  _data/  (2)
+  _includes/  (13)
+  _layouts/  (1)
+  _plugins/  (1)
   _sass/  (3)
-  assets/  (59)
+  assets/  (64)
   brand.md
-  compiler/  (8)
+  compiler/  (10)
   decompilation.md
   distribution.md
   docs/  (329)
@@ -37,20 +40,20 @@
   getting-started.md
   index.md
   install.md
-  language/  (49)
+  language/  (51)
   migration.md
   scripts/  (51)
   whats-new.md
 ```
 
-### התפלגות נתיבים (sqc/verified-sync-20261213-4af3)
+### התפלגות נתיבים (upstream-sync/cherrilang.org-20261222)
 
 | סוג משוער | כמות | דוגמאות |
 |---|---:|---|
-| משאבים ונכסים | 214 | `.gitignore` · `Gemfile` |
-| מסכים וממשק | 181 | `_includes/components/site_nav.html` · `assets/preview.js` |
-| תיעוד | 101 | `AGENTS.md` · `CLAUDE.md` |
-| מימוש | 22 | `_includes/mermaid_config.js` · `docs/ai-team/catalog717-adoption-20261207/controllers/owned_source_process.original.py` |
+| משאבים ונכסים | 227 | `.gitignore` · `Gemfile` |
+| מסכים וממשק | 182 | `_includes/components/aux_nav.html` · `_includes/components/site_nav.html` |
+| תיעוד | 105 | `AGENTS.md` · `CLAUDE.md` |
+| מימוש | 24 | `_includes/mermaid_config.js` · `_plugins/cherri_lexer.rb` |
 | מודלים וחוזים | 8 | `docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.process.original.json` · `docs/ai-team/catalog717-adoption-20261207/originals/compiler-build02/commands/binary-identity-1.start.original.json` |
 | בנייה וכלים | 5 | `.github/workflows/docs-smoke-test.yml` · `.github/workflows/evidence-hygiene-guard.yml` |
 | שירותים וליבה | 5 | `docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/baseline-dispatch.structured-original.json` · `docs/ai-team/title-label-adoption-20261207/originals/evidence/provider-originals01/baseline-terminal.structured-original.json` |
