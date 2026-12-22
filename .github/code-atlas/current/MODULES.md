@@ -1,6 +1,6 @@
 # cherrilang.org · מפת תיקיות מימוש חיה (upstream-sync/cherrilang.org-20261222)
 
-[חזרה ל־CODE_ATLAS](../../../CODE_ATLAS.md) · ענף `upstream-sync/cherrilang.org-20261222` · גרסה `86151741a5` · סונכרן `2026-12-21`
+[חזרה ל־CODE_ATLAS](../../../CODE_ATLAS.md) · ענף `upstream-sync/cherrilang.org-20261222` · גרסה `1877f078b2` · סונכרן `2026-12-22`
 
 | תיקייה | קובצי קוד | תחומים | דוגמה |
 |---|---:|---|---|

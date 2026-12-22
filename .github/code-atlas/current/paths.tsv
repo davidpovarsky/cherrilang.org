@@ -6,7 +6,7 @@ path	size	category
 .gitignore	559	משאבים ונכסים
 AGENTS.md	4263	תיעוד
 CLAUDE.md	2947	תיעוד
-CODE_ATLAS.md	10771	תיעוד
+CODE_ATLAS.md	10799	תיעוד
 CONTRIBUTING.md	1326	תיעוד
 EVIDENCE_ARCHIVE.md	1525	תיעוד
 Gemfile	656	משאבים ונכסים
@@ -21,7 +21,7 @@ _includes/components/aux_nav.html	578	מסכים וממשק
 _includes/components/site_nav.html	2508	מסכים וממשק
 _includes/footer_custom.html	121	משאבים ונכסים
 _includes/head_custom.html	712	משאבים ונכסים
-_includes/header_custom.html	650	משאבים ונכסים
+_includes/header_custom.html	636	משאבים ונכסים
 _includes/home_hero.html	488	משאבים ונכסים
 _includes/icons/github.html	771	משאבים ונכסים
 _includes/icons/icons.html	500	משאבים ונכסים
@@ -461,7 +461,7 @@ language/copy-paste.md	1726	תיעוד
 language/definitions.md	4714	תיעוד
 language/enums.md	2542	תיעוד
 language/expressions.md	6894	תיעוד
-language/functions.md	7561	תיעוד
+language/functions.md	7514	תיעוד
 language/import-actions.md	1448	תיעוד
 language/import-questions.md	1668	תיעוד
 language/includes.md	2453	תיעוד
