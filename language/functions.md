@@ -164,7 +164,7 @@ Note that when the compiler reaches your first explicit comment action, if you a
 
 This is primarily to still be able to add an instructional or contact comment at the top of a Shortcut while also using the functions abstraction.
 
-```cherri
+```ruby
 #include 'stdfunc'
 
 function greet(name: Text) -> Text {
@@ -174,7 +174,6 @@ function greet(name: Text) -> Text {
 let message = greet("World")
 show(message)
 ```
-{: .no-preview }
 
 ## How Do They Work?
 
@@ -194,16 +193,16 @@ if ShortcutInput {
         let identifier = getValue(input, "cherri_functions")
         let valid = number(identifier)
         if valid == true {
-            const function_name = getValue(input, "function")
-            const function = "{function_name}"
-            const args = getValue(input, "arguments")
-            if function == "add" {
-                const arg1 = getListItem(args, 0)
-                const arg2 = getListItem(args, 1)
-                const op1 = number(arg1)
-                const op2 = number(arg2)
-                const result = op1 + op2
-                output("{result}")
+            let function_name = getValue(input, "function")
+            let fn = f"{function_name}"
+            let args = getValue(input, "arguments")
+            if fn == "add" {
+                let arg1 = getListItem(args, 0)
+                let arg2 = getListItem(args, 1)
+                let op1 = number(arg1)
+                let op2 = number(arg2)
+                let result = op1 + op2
+                show(f"{result}")
             }
         }
     }
